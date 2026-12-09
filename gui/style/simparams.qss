@@ -1,0 +1,6 @@
+/* Simulationsparameter: the form look is param_form.qss (shared with the
+   optimization parameters). */
+
+QDialog#simParamsDialog {
+    background: @canvas;
+}

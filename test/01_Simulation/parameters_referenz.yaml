@@ -1,0 +1,33 @@
+# Fluid Parameters
+fluid:
+  specific_heat_capacity_fluid: "4019 J/kg/K"
+  density_fluid: "1026 kg/m**3"
+  flow_rate_fluid: "10.340094 kg/s" 
+  thermal_conductivity_fluid: "0.468 W/(m*K)"
+  viscosity_fluid: "0.00337 kg/(m*s)"
+
+# Borehole Heat Exchanger (BHE) Parameters
+bhe:
+  length: "100 m"
+  borehole_diameter: "150 mm"      # 75 * 2
+  pipe_distance: "83 mm"
+  outer_diameter_pipe_in: "33.4 mm"  # 16.7 * 2
+  outer_diameter_pipe_out: "33.4 mm" # 16.7 * 2
+  pipe_wall_thickness_in: "3.7 mm"
+  pipe_wall_thickness_out: "3.7 mm"
+  volumetric_heat_capacity_grout: "3900 kJ/m**3/K"
+  conductivity_grout: "0.69 W/(m*K)"
+  thermal_conductivity_walls_in: "0.4 W/(m*K)"
+  thermal_conductivity_walls_out: "0.4 W/(m*K)"
+
+# Soil Parameters
+soil:
+  soil_temperature_boundary: "15 degC"
+  initial_inlet_temperature: "15 degC"
+  thermal_conductivity_soil: "1.9 W/(m*K)"
+  thermal_diffusivity_soil: "0.08 m**2/day"
+  volumetric_heat_capacity_soil: "2052 kJ/m**3/K"
+  geothermal_gradient: "0 K/m"
+  advection:
+    velocity: "0.0000001 m/s" #"0.0000001 m/s"
+    direction: [1, 0]

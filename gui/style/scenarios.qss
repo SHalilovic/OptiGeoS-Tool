@@ -1,0 +1,138 @@
+/* Szenarien: green + black. Logic stays in Python. */
+
+QDialog#scenariosDialog {
+    background: @canvas;
+}
+
+QLabel#pageTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLabel#detailValue {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+
+QLabel#hintLabel {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QLabel#badgeLabel {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: 1px solid @brand-chip-line;
+    border-radius: 8px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+QFrame#detailsCard,
+QFrame#compareCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QTableWidget#scenariosTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 12px;
+    gridline-color: @mute-fill;
+    selection-background-color: @chip;
+    selection-color: @ink;
+}
+QTableWidget#scenariosTable QHeaderView::section {
+    background: @canvas;
+    color: @ink;
+    border: none;
+    border-bottom: 1px solid @line;
+    border-right: 1px solid @line;
+    padding: 8px 10px;
+    font-weight: 700;
+}
+
+QTextEdit#diffView {
+    background: @canvas;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 12px;
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+
+QPushButton#dialogPrimary {
+    background: @brand;
+    color: @surface;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 700;
+}
+QPushButton#dialogPrimary:hover {
+    background: @brand-dark;
+    border: 1px solid @brand-dark;
+}
+
+QPushButton#dialogCancel {
+    background: @surface;
+    color: @ink-2;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 600;
+}
+QPushButton#dialogCancel:hover {
+    background: @mute-fill;
+}
+
+QPushButton#dangerButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+QPushButton#dangerButton:hover {
+    background: @canvas;
+    border: 1px solid @ink;
+}

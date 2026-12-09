@@ -1,0 +1,54 @@
+# OptiGeoS default parameter template (nested parameters.yaml schema).
+#
+# Used by the GUI as a baseline for simulation/optimization runs until every
+# physics parameter is captured by the input dialogs.  The service layer
+# (backend.adapters.params_builder) flattens this and converts each unit string
+# to SI base units via Pint, with the loader of the computation core
+# (optigeos_v2.src.helpers.load_parameters).
+#
+# Values as Pint unit strings (e.g. "38 degC", "8 m").
+
+# Fluid Parameters
+fluid:
+  specific_heat_capacity_fluid: "4019 J/kg/K"
+  density_fluid: "1026 kg/m**3"
+  flow_rate_fluid: "10.340094 kg/s"
+  thermal_conductivity_fluid: "0.468 W/(m*K)"
+  viscosity_fluid: "0.00337 kg/(m*s)"
+
+# Borehole Heat Exchanger (BHE) Parameters
+bhe:
+  length: "100 m"
+  borehole_diameter: "150 mm"
+  pipe_distance: "53 mm"
+  outer_diameter_pipe_in: "33.4 mm"
+  outer_diameter_pipe_out: "33.4 mm"
+  pipe_wall_thickness_in: "3.7 mm"
+  pipe_wall_thickness_out: "3.7 mm"
+  volumetric_heat_capacity_grout: "3900 kJ/m**3/K"
+  conductivity_grout: "0.69 W/(m*K)"
+  thermal_conductivity_walls_in: "0.4 W/(m*K)"
+  thermal_conductivity_walls_out: "0.4 W/(m*K)"
+
+# Permit / operational constraints (also used to validate simulation KPIs)
+constraints:
+  d_min: "8 m"
+  Delta_T_max_border: "5 K"
+  T_min: "0 degC"
+  T_max: "38 degC"
+  L_min: "50 m"
+  L_max: "150 m"
+
+# Soil Parameters
+soil:
+  soil_temperature_boundary: "15 degC"
+  initial_inlet_temperature: "15 degC"
+  thermal_conductivity_soil: "1.9 W/(m*K)"
+  thermal_diffusivity_soil: "0.08 m**2/day"
+  volumetric_heat_capacity_soil: "2052 kJ/m**3/K"
+  geothermal_gradient: "0 K/m"
+  advection:
+    # No groundwater flow by default: pure conduction, symmetric soil field.
+    # Enable it in Untergrund -> Grundwasser (velocity + direction).
+    velocity: "0 m/s"
+    direction: [1, 0]

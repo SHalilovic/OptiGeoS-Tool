@@ -1,0 +1,266 @@
+QMainWindow#startWindow {
+    background: @surface;
+    color: @ink;
+}
+
+QWidget#startPage {
+    background: @surface;
+}
+
+/* Menu bar, toolbar box and gear: the same as in project_window.qss (both are pages
+   of one window; the logo and the content must not jump when the page changes). */
+QMenuBar {
+    background: @surface;
+    color: @ink;
+    border-bottom: 1px solid @line-gray;
+}
+
+QToolBar#startToolBar {
+    background: @surface;
+    border: none;
+    border-bottom: 1px solid @line-gray;
+    spacing: 8px;
+    padding: 8px 16px;
+    min-height: 48px;
+}
+
+#brandLogo,
+QWidget#toolbarSpacer {
+    background: transparent;
+}
+
+QLabel#brandTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 16px;
+    font-weight: 700;
+    padding-left: 4px;
+}
+
+QWidget#startBody {
+    background: @surface;
+}
+
+QFrame#heroBanner {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+QWidget#cardsHost {
+    background: transparent;
+}
+
+QWidget#recentBar {
+    background: @surface;
+}
+
+QLabel#heroLogo {
+    background: transparent;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+QLabel#heroWelcome,
+QLabel#heroTitle,
+QLabel#heroTag,
+QLabel#heroSub {
+    background: transparent;
+    color: @ink;
+}
+
+QLabel#heroTag {
+    font-size: 16px;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+QLabel#heroSub {
+    font-size: 13px;
+    color: @slate;
+}
+
+QPushButton#actionCard {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @mist;
+    border-radius: 16px;
+    text-align: left;
+    min-height: 76px;
+    min-width: 300px;
+}
+
+
+/* QPushButton#actionCard:pressed {
+    background: @brand-soft;
+} */
+
+QPushButton#actionCard QWidget#cardText,
+QPushButton#actionCard QLabel#cardTitle,
+QPushButton#actionCard QLabel#cardSub,
+QPushButton#actionCard QLabel#cardChevron,
+QPushButton#actionCard QLabel#cardIcon,
+QPushButton#actionCard QLabel#cardIconFilled {
+    background: transparent;
+    border: none;
+}
+
+QLabel#cardTitle {
+    color: @ink;
+    font-size: 15px;
+    font-weight: 700;
+    background: transparent;
+}
+
+QLabel#cardSub {
+    color: @muted;
+    font-size: 12px;
+    background: transparent;
+}
+
+QLabel#cardChevron {
+    color: @brand;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+QLabel#recentHeader {
+    background: transparent;
+    color: @ink;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+QWidget#projectSearchHost {
+    background: @surface;
+    border: 1px solid @line-gray;
+    border-radius: 18px;
+    min-height: 36px;
+    max-height: 36px;
+}
+
+QWidget#projectSearchHost[focused="true"] {
+    border: 1px solid @brand;
+}
+
+QLabel#projectSearchIcon {
+    background: transparent;
+    border: none;
+}
+
+QLineEdit#projectSearch {
+    background: transparent;
+    color: @ink;
+    border: none;
+    padding: 0;
+    min-height: 20px;
+}
+
+QLineEdit#projectSearch:focus {
+    border: none;
+}
+
+QTableWidget#recentTable {
+    background: @surface;
+    color: @ink;
+    border: none;
+    border-top: 1px solid @line-gray;
+    alternate-background-color: @canvas;
+    gridline-color: transparent;
+    outline: none;
+    text-align: left;
+}
+
+QTableWidget#recentTable::item {
+    padding: 8px;
+    border: none;
+}
+
+QTableWidget#recentTable::item:selected {
+    background: @chip;
+    color: @ink;
+}
+
+QTableWidget#recentTable QHeaderView::section {
+    background: @surface;
+    color: @black;
+    border: none;
+    border-bottom: 1px solid @line-gray;
+    padding: 10px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+}
+
+QLabel#recentEmpty {
+    background: transparent;
+    color: @muted;
+    font-size: 13px;
+}
+
+QPushButton#openRowButton {
+    background: transparent;
+    color: @brand;
+    border: none;
+    font-weight: 600;
+    padding: 4px 10px;
+}
+
+QPushButton#openRowButton:hover {
+    color: @brand-ink;
+    text-decoration: underline;
+}
+
+QWidget#pagerBar {
+    background: @surface;
+    border-top: 1px solid @line-gray;
+}
+
+QLabel#pageHint {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QPushButton#pageButton,
+QPushButton#pageButtonActive {
+    min-width: 28px;
+    max-width: 36px;
+    min-height: 28px;
+    border-radius: 6px;
+    border: 1px solid @line-gray;
+    background: @surface;
+    color: @ink;
+    font-weight: 600;
+}
+
+QPushButton#pageButton:hover {
+    border: 1px solid @brand;
+    color: @brand;
+}
+
+QPushButton#pageButton:disabled {
+    color: @line-hover;
+    border: 1px solid @mute-fill;
+}
+
+QPushButton#pageButtonActive {
+    background: @brand;
+    border: 1px solid @brand;
+    color: @surface;
+}
+
+QToolButton#settingsMenuButton,
+QToolButton#settingsMenuButton:hover,
+QToolButton#libraryMenuButton,
+QToolButton#libraryMenuButton:hover {
+    border: none;
+    background: transparent;
+    padding: 4px 8px;
+}
+
+QStatusBar {
+    background: @surface;
+    color: @muted;
+    border-top: 1px solid @line-gray;
+}

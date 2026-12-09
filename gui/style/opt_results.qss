@@ -1,0 +1,214 @@
+/* Ergebnisse Optimierung: green + black. Layout and logic stay in Python. */
+
+QDialog#optResultsDialog {
+    background: @canvas;
+}
+
+QWidget#pageHeading {
+    background: transparent;
+    border: none;
+}
+
+QLabel#pageTitle {
+    background: transparent;
+    border: none;
+    color: @ink;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QLabel#sectionTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+QLabel#kpiValue {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+QLabel#hintLabel {
+    background: transparent;
+    color: @brand-ink;
+    font-size: 12px;
+}
+
+QFrame#infoChip {
+    background: @brand-soft;
+    border: 1px solid @brand-chip-line;
+    border-radius: 10px;
+}
+
+/* a result that breaks a limit */
+QFrame#infoChip[state="error"] {
+    background: @danger-bg;
+    border: 1px solid @danger-line;
+}
+
+QLabel#hintLabel[state="error"],
+QLabel#kpiValue[state="error"] {
+    color: @danger-dark;
+}
+
+QTabWidget#resultsTabs::pane {
+    border: 1px solid @line;
+    border-radius: 10px;
+    background: @surface;
+    top: -1px;
+    padding: 8px;
+}
+QTabWidget#resultsTabs QTabBar::tab {
+    background: @surface;
+    color: @ink-2;
+    border: 1px solid @line;
+    border-bottom: none;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-right: 4px;
+}
+QTabWidget#resultsTabs QTabBar::tab:selected {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: 1px solid @brand;
+    border-bottom: 1px solid @brand-soft;
+}
+QTabWidget#resultsTabs QTabBar::tab:hover:!selected {
+    background: @canvas;
+}
+
+QFrame#summaryCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QFrame#kpiRow {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 8px;
+}
+
+QPushButton#exportButton {
+    background: @kpi;
+    color: @brand-ink;
+    border: 1px solid @brand-mid;
+    border-radius: 8px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#exportButton:hover {
+    background: @kpi-hot;
+    border: 1px solid @brand;
+    color: @brand-ink;
+}
+
+/* the ground temperature tab: recompute the map at another depth / extent */
+QPushButton#mapButton {
+    background: @surface;
+    color: @brand-ink;
+    border: 1px solid @brand-mid;
+    border-radius: 8px;
+    padding: 4px 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#mapButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+QPushButton#mapButton:disabled {
+    color: @muted;
+    border: 1px solid @line;
+}
+
+/* the run shown: the current results or a scenario's stored run */
+QComboBox#versionRunSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 13px;
+    min-height: 22px;
+}
+QComboBox#versionRunSelect:focus {
+    border: 1px solid @brand;
+}
+
+/* a joint run: all its systems or one of them (SystemSwitch, in the header) */
+QFrame#systemSwitch {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 9px;
+}
+QPushButton#systemSegment {
+    background: transparent;
+    color: @ink-2;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#systemSegment:hover {
+    background: @canvas;
+    color: @ink;
+}
+QPushButton#systemSegment:checked {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: 1px solid @brand;
+}
+
+/* the summary of a joint run: a block per system (its colour at the left, set in Python)
+   and one of the joint values */
+QFrame#systemBlock {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 8px;
+}
+QWidget#systemHeading,
+QWidget#blockRow {
+    background: transparent;
+}
+QLabel#systemName {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+}
+QLabel#blockLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 12px;
+}
+QLabel#blockValue {
+    background: transparent;
+    color: @ink;
+    font-size: 12px;
+    font-weight: 800;
+}
+QLabel#blockValue[state="error"] {
+    color: @danger-dark;
+}

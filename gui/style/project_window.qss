@@ -1,0 +1,378 @@
+/* Project overview page: green + black, card based.
+   Scoped by object name so the dialogs opened from here keep their own look. */
+
+/* the overview: header bar (projectTop), scrolling middle part (projectBody) and the
+   action buttons (projectBottom) on one background */
+QWidget#projectTop,
+QWidget#projectBody,
+QWidget#projectBottom {
+    background: @canvas;
+}
+
+/* --- page header ------------------------------------------------------ */
+QWidget#projectHeaderBar {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QWidget#projectTitleBox,
+QWidget#projectActionsBox {
+    background: transparent;
+}
+
+QLabel#projectName {
+    background: transparent;
+    color: @ink;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+QLabel#projectBadge {
+    background: @chip;
+    color: @brand-ink;
+    border-radius: 10px;
+    padding: 3px 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* "Not saved" next to "Active", and the amber mark of Save project, while the project
+   has changes its file does not hold (batch P1, PE-14c; gui/widgets/project_header.py) */
+QLabel#unsavedBadge {
+    background: @warn-pale;
+    color: @warn-brown;
+    border: 1px solid @warn-line;
+    border-radius: 10px;
+    padding: 2px 11px;
+    font-size: 11px;
+    font-weight: 700;
+}
+QPushButton#detailsButton[dirty="true"] {
+    border: 1px solid @warn-line;
+}
+QPushButton#detailsButton[dirty="true"]:hover {
+    background: @warn-pale;
+    border: 1px solid @warn-line;
+    color: @ink;
+}
+
+QLabel#sectionHeading {
+    background: transparent;
+    color: @ink;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+QPushButton#qgisImportButton {
+    background: @surface;
+    color: @brand-ink;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+QPushButton#qgisImportButton:hover {
+    background: @brand-soft;
+}
+
+/* --- panels ----------------------------------------------------------- */
+QFrame#panelCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QWidget#panelHeader {
+    background: transparent;
+}
+
+QLabel#panelTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QScrollArea#arraysScroll,
+QScrollArea#arraysScroll > QWidget > QWidget {
+    background: @surface;
+    border: none;
+}
+
+/* --- array cards ------------------------------------------------------ */
+QFrame#arrayPanel {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 10px;
+}
+/* an active panel (tone "active") has the system's colour as its fill and border:
+   set on the panel itself from gui/core/system_colors.py (ArrayPanel.apply_color) */
+QFrame#arrayPanel[tone="idle"] {
+    background: @canvas;
+    border: 1px solid @line;
+}
+
+QFrame#arrayPanel QLabel,
+QFrame#arrayPanel QCheckBox {
+    background: transparent;
+    border: none;
+}
+
+QLabel#arrayName {
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+}
+QLabel#arrayName[tone="idle"] {
+    color: @muted;
+}
+
+QToolButton#arrayEdit,
+QToolButton#arrayColor,
+QToolButton#arrayMore,
+QToolButton#mapFitAll {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 3px;
+}
+QToolButton#arrayColor::menu-indicator,
+QToolButton#arrayMore::menu-indicator {
+    image: none;
+    width: 0px;
+}
+/* the system's menu (Rename…, Duplicate…): three dots in the brand colour, an icon as wide as
+   the colour button (ProjectWindow dots_icon) */
+QToolButton#arrayMore {
+    min-width: 16px;
+}
+QToolButton#arrayEdit:hover,
+QToolButton#arrayColor:hover,
+QToolButton#arrayMore:hover,
+QToolButton#mapFitAll:hover {
+    background: @chip;
+}
+
+QFrame#arrayPanel QCheckBox {
+    color: @ink-2;
+    font-size: 12px;
+    spacing: 8px;
+}
+QFrame#arrayPanel QCheckBox:disabled {
+    color: @muted-2;
+}
+QFrame#arrayPanel QCheckBox::indicator {
+    width: 15px;
+    height: 15px;
+    border: 1px solid @line-hover;
+    border-radius: 4px;
+    background: @surface;
+}
+QFrame#arrayPanel QCheckBox::indicator:checked {
+    /* green tick on white — the box itself stays unfilled */
+    border: 1px solid @brand;
+    image: url("@images/check.png");
+}
+QFrame#arrayPanel QCheckBox::indicator:disabled {
+    background: @mute-fill;
+    border: 1px solid @line;
+}
+
+/* --- simulation duration panel ---------------------------------------- */
+QFrame#panelCard QLabel {
+    background: transparent;
+}
+
+QFrame#panelCard QLineEdit {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 6px;
+    padding: 3px 4px;
+    font-size: 12px;
+}
+QFrame#panelCard QLineEdit:focus {
+    border: 1px solid @brand;
+}
+QFrame#panelCard QLineEdit:disabled {
+    background: @canvas;
+    color: @muted-2;
+    border: 1px solid @line;
+}
+
+QLabel#columnCaption {
+    color: @ink;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* --- footer actions --------------------------------------------------- */
+QWidget#footerBar {
+    background: transparent;
+}
+
+QPushButton#primaryAction,
+QPushButton#secondaryAction {
+    border-radius: 12px;
+    text-align: left;
+    min-height: 56px;
+}
+
+QPushButton#primaryAction {
+    background: @brand;
+    border: 1px solid @brand;
+}
+QPushButton#primaryAction:hover {
+    background: @brand-dark;
+    border: 1px solid @brand-dark;
+}
+QPushButton#primaryAction:disabled {
+    background: @mute-fill;
+    border: 1px solid @line;
+}
+/* the Calculation card while the summary has inputs that block it: it looks disabled but
+   a click lists those inputs (batch P1, ProjectWindow._show_blocking_problems) */
+QPushButton#primaryAction[blocked="true"],
+QPushButton#primaryAction[blocked="true"]:hover {
+    background: @mute-fill;
+    border: 1px solid @line;
+}
+
+QPushButton#secondaryAction {
+    background: @surface;
+    border: 1px solid @line;
+}
+QPushButton#secondaryAction:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+QPushButton#secondaryAction[done="true"] {
+    background: @ok-mint;
+    border: 1px solid @brand;
+}
+/* the Summary card (ProjectWindow._show_summary_state): red while an input blocks the
+   calculation, amber while the summary has notes only (as the plant dashboard cards) */
+QPushButton#secondaryAction[check="error"] {
+    background: @error-fill;
+    border: 1px solid @error-soft;
+}
+QPushButton#secondaryAction[check="error"]:hover {
+    background: @error-mid;
+    border: 1px solid @error-soft;
+}
+QPushButton#secondaryAction[check="warn"] {
+    background: @warn;
+    border: 1px solid @warn-line;
+}
+QPushButton#secondaryAction[check="warn"]:hover {
+    background: @warn-soft;
+    border: 1px solid @warn-line;
+}
+
+QPushButton#primaryAction QLabel,
+QPushButton#secondaryAction QLabel {
+    background: transparent;
+}
+
+QLabel#actionTitle {
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+}
+QLabel#actionTitle[tone="onGreen"] {
+    color: @surface;
+}
+/* a disabled or blocked card: its labels get tone "muted" from Python
+   (ProjectWindow._set_card_tone; batch P1): a pseudo-state of the card in a descendant
+   selector ("QPushButton:disabled QLabel") matched always, so the enabled green card had
+   a grey title */
+QLabel#actionTitle[tone="muted"] {
+    color: @muted-2;
+}
+
+QLabel#actionSubtitle {
+    color: @muted;
+    font-size: 11px;
+}
+QLabel#actionSubtitle[tone="onGreen"] {
+    color: @chip;
+}
+QLabel#actionSubtitle[tone="muted"] {
+    color: @line-hover;
+}
+
+/* --- menu bar: locked while a form / results page is shown --------------- */
+QMenuBar::item:disabled {
+    color: @muted-2;
+}
+
+/* --- status bar: shows the live optimization page again ------------------ */
+QPushButton#liveRunButton {
+    background: transparent;
+    border: none;
+    padding: 0 8px;
+    color: @brand;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+QPushButton#liveRunButton:hover {
+    color: @brand-dark;
+}
+QPushButton#liveRunButton:disabled {
+    color: @muted;
+    text-decoration: none;
+}
+
+/* --- menu bar and project toolbar -------------------------------------- */
+/* The same box as the start page's (start_window.qss): both are pages of one window,
+   so the logo and the content must not jump when the page changes. */
+QMenuBar {
+    background: @surface;
+    color: @ink;
+    border-bottom: 1px solid @line-gray;
+}
+QToolBar#projectToolBar {
+    background: @surface;
+    border: none;
+    border-bottom: 1px solid @line-gray;
+    spacing: 8px;
+    padding: 8px 16px;
+    min-height: 48px;
+}
+QToolBar#projectToolBar QToolButton {
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 5px 12px;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+}
+QToolBar#projectToolBar QToolButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+QToolBar#projectToolBar QToolButton#settingsMenuButton,
+QToolBar#projectToolBar QToolButton#libraryMenuButton {
+    border: none;
+    background: transparent;
+    padding: 4px 8px;
+}
+QToolBar#projectToolBar QToolButton#settingsMenuButton:hover,
+QToolBar#projectToolBar QToolButton#libraryMenuButton:hover {
+    background: transparent;
+    border: none;
+}
+QToolBar#projectToolBar #brandLogo,
+QToolBar#projectToolBar QWidget#toolbarSpacer {
+    background: transparent;
+}
+QToolBar#projectToolBar QLabel#brandTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 15px;
+    font-weight: 800;
+    padding-left: 8px;
+}

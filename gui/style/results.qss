@@ -1,0 +1,348 @@
+/* Simulations-Ergebnisse: green + black chrome. Layout and logic stay in Python. */
+
+QDialog#resultsDialog {
+    background: @canvas;
+}
+
+QWidget#pageHeading {
+    background: transparent;
+    border: none;
+}
+
+QLabel#pageTitle {
+    background: transparent;
+    border: none;
+    color: @ink;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QLabel#pageSubtitle {
+    background: transparent;
+    border: none;
+    color: @muted;
+    font-size: 13px;
+}
+
+QLabel#sectionTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+QLabel#hintLabel,
+QLabel#kpiLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 12px;
+    padding-bottom: 6px;
+}
+
+/* the key figures (batch P1, B-07a): a two-line block per figure, the name above, the
+   value with its verdict chip and the limit below (sizes of the value in its text) */
+QFrame#kpiBlock {
+    background: transparent;
+    border: none;
+    padding-bottom: 4px;
+}
+QLabel#kpiName {
+    background: transparent;
+    color: @ink-2;
+    font-size: 12px;
+}
+QLabel#kpiValue {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+QLabel#kpiSub {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+/* a warning of the key figures (laminar flow, frost, peak step): an amber chip, red when
+   the fluid freezes */
+QLabel#kpiWarning {
+    background: @warn-pale;
+    color: @warn-brown;
+    border: 1px solid @warn-gold;
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 12px;
+}
+QLabel#kpiWarning[state="error"] {
+    background: @danger-bg;
+    color: @danger-dark;
+    border: 1px solid @danger-line;
+}
+
+/* the temperatures of the fluid chart (FluidChoice): 13 px like the field labels */
+QCheckBox#fluidKindCheck {
+    background: transparent;
+    font-size: 13px;
+    spacing: 6px;
+}
+
+QTabWidget#resultsTabs::pane {
+    border: 1px solid @line;
+    border-radius: 10px;
+    background: @surface;
+    top: -1px;
+    padding: 8px;
+}
+QTabWidget#resultsTabs QTabBar::tab {
+    background: @surface;
+    color: @ink-2;
+    border: 1px solid @line;
+    border-bottom: none;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-right: 4px;
+}
+QTabWidget#resultsTabs QTabBar::tab:selected {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: 1px solid @brand;
+    border-bottom: 1px solid @brand-soft;
+}
+QTabWidget#resultsTabs QTabBar::tab:hover:!selected {
+    background: @canvas;
+    color: @ink;
+}
+
+QComboBox#zeitraumCombo::drop-down {
+    border: none;
+    width: 20px;
+}
+QComboBox#zeitraumCombo::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+
+QCheckBox#versionCheck {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QCheckBox#versionCheck::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    background: @surface;
+}
+QCheckBox#versionCheck::indicator:checked {
+    border: 1px solid @brand;
+    background: @surface;
+    image: url("@images/check.png");
+}
+
+QLineEdit#versionSearch {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 13px;
+    min-height: 22px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+QLineEdit#versionSearch:focus {
+    border: 1px solid @brand;
+}
+
+QFrame#versionsCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QPushButton#permitButton {
+    background: @danger;
+    color: @surface;
+    border: 1px solid @danger;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
+}
+QPushButton#permitButton:hover {
+    background: @danger-dark;
+    border: 1px solid @danger-dark;
+}
+QPushButton#permitButton[state="pass"] {
+    background: @brand;
+    color: @surface;
+    border: 1px solid @brand;
+}
+QPushButton#permitButton[state="fail"] {
+    background: @danger;
+    color: @surface;
+    border: 1px solid @danger;
+}
+QPushButton#permitButton[state="pass"]:hover {
+    background: @brand-dark;
+    border: 1px solid @brand-dark;
+}
+/* no limits to check (batch P1, WF-06c): neutral grey, not red like "not met" */
+QPushButton#permitButton[state="idle"] {
+    background: @mute-fill;
+    color: @slate;
+    border: 1px solid @line-cool;
+}
+QPushButton#permitButton[state="idle"]:hover {
+    background: @line;
+    border: 1px solid @line-hover;
+}
+
+QPushButton#softGreenButton {
+    background: transparent;
+    color: @brand-alt;
+    border: none;
+    padding: 4px 0;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+}
+QPushButton#softGreenButton:hover {
+    background: transparent;
+    color: @brand;
+    text-decoration: underline;
+}
+
+QRadioButton#hpRadio {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QRadioButton#hpRadio::indicator {
+    width: 16px;
+    height: 16px;
+    border: none;
+    image: url("@images/radio_off.png");
+}
+QRadioButton#hpRadio::indicator:checked {
+    image: url("@images/radio_on.png");
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+
+/* Save results: a new scenario or over a saved one */
+QDialog#saveResultsDialog {
+    background: @canvas;
+}
+QLineEdit#versionName,
+QComboBox#versionSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 13px;
+    min-height: 22px;
+}
+QLineEdit#versionName:focus,
+QComboBox#versionSelect:focus {
+    border: 1px solid @brand;
+}
+QLineEdit#versionName:disabled,
+QComboBox#versionSelect:disabled {
+    color: @muted;
+}
+
+/* the ground temperature tab: recompute the map at another depth / extent */
+QPushButton#mapButton {
+    background: @surface;
+    color: @brand-ink;
+    border: 1px solid @brand-mid;
+    border-radius: 8px;
+    padding: 4px 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#mapButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+QPushButton#mapButton:disabled {
+    color: @muted;
+    border: 1px solid @line;
+}
+
+/* between the chart choice and the scenarios of the right-hand panel */
+QFrame#versionsRule {
+    color: @line;
+    background: @line;
+    max-height: 1px;
+    border: none;
+}
+
+/* a joint run: all its systems or one of them (SystemSwitch, above the columns) */
+QFrame#systemSwitch {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 9px;
+}
+QPushButton#systemSegment {
+    background: transparent;
+    color: @ink-2;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#systemSegment:hover {
+    background: @canvas;
+    color: @ink;
+}
+QPushButton#systemSegment:checked {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: 1px solid @brand;
+}
+
+/* the colour chip and the name of a system above its key figures */
+QWidget#systemHeading {
+    background: transparent;
+}
+QLabel#systemName {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+}

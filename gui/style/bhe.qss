@@ -1,0 +1,215 @@
+/* Erdwärmesonde dialog: green + black cards. Logic stays in the Python file. */
+
+QDialog#bheDialog {
+    background: @canvas;
+}
+
+QFrame#hpCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel,
+QLabel#unitLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+
+QLineEdit#formInput,
+QComboBox#formSelect {
+    background-color: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 13px;
+    min-height: 22px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+
+QComboBox#formSelect {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+QComboBox#formSelect QLineEdit {
+    background-color: @surface;
+    border: none;
+    padding: 0px; /* the name starts where the text of the other drop-downs does */
+}
+
+QPushButton#saveAttach {
+    background: @surface;
+    border: 1px solid @line;
+    border-left: none;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    padding: 0;
+    margin: 0;
+    min-width: 36px;
+    min-height: 34px;
+}
+QPushButton#saveAttach:hover {
+    background: @canvas;
+}
+
+QComboBox#formSelect:editable,
+QComboBox#formSelect:editable:hover,
+QComboBox#formSelect:editable:on,
+QComboBox#formSelect:editable:focus {
+    background-color: @surface;
+}
+
+QLineEdit#formInput:hover {
+    border: 1px solid @line-hover;
+}
+QLineEdit#formInput:focus {
+    border: 1px solid @brand;
+}
+QComboBox#formSelect:hover,
+QComboBox#formSelect:focus,
+QComboBox#formSelect:on {
+    border: 1px solid @line;
+}
+QFrame#hpCard QWidget {
+    background: transparent;
+}
+
+QFrame#unitField {
+    background: transparent;
+    border: 1px solid @line;
+    border-radius: 8px;
+}
+QFrame#unitField QLineEdit#formInput {
+    background: transparent;
+    border: none;
+    padding-left: 10px;
+}
+QFrame#unitField[state="warn"] {
+    border: 1px solid #CA8A04;
+    background: #FFF9C4;
+}
+QFrame#unitField[state="error"] {
+    border: 1px solid #DC2626;
+    background: #FFCDD2;
+}
+QFrame#unitField QLineEdit#formInput[state="warn"],
+QFrame#unitField QLineEdit#formInput[state="error"] {
+    background: transparent;
+    border: none;
+}
+QLineEdit#formInput:disabled {
+    background: @mute-fill;
+    color: @muted-2;
+}
+QLineEdit#formInput[state="warn"] {
+    border: 1px solid #CA8A04;
+    background: #FFF9C4;
+}
+QLineEdit#formInput[state="error"] {
+    border: 1px solid #DC2626;
+    background: #FFCDD2;
+}
+QLabel#fieldNote {
+    background: transparent;
+    font-size: 11px;
+}
+QLabel#fieldNote[state="warn"] { color: #854D0E; }
+QLabel#fieldNote[state="error"] { color: #DC2626; }
+
+QComboBox#formSelect::drop-down {
+    border: none;
+    background-color: @surface;
+    width: 28px;
+}
+QComboBox#formSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+QComboBox#formSelect QAbstractItemView {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 0;
+    padding: 0;
+    outline: none;
+    selection-background-color: @brand-soft;
+    selection-color: @ink;
+}
+QComboBox#formSelect QAbstractItemView::item {
+    border: 1px solid transparent;
+    padding: 6px 10px;
+}
+QComboBox#formSelect QAbstractItemView::item:selected {
+    border: 1px solid @brand;
+    background: @brand-soft;
+    color: @ink;
+}
+
+QPushButton#libraryButton {
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 0px;
+    min-width: 36px;
+    min-height: 34px;
+    margin-left:5px;
+}
+
+QPushButton#libraryButton:hover {
+    background-color: @brand-soft
+}
+QPushButton#libraryButton:disabled {
+    background: @canvas;
+    border: 1px solid @line;
+}
+
+QPushButton#groutImportButton {
+    background: @surface;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 0;
+    margin: 0;
+}
+
+QPushButton#groutImportButton:hover {
+    background: @brand-soft;
+}
+
+QLabel#hpWarningText {
+    background: @danger-bg;
+    color: @danger-dark;
+    border: 1px solid @danger-line;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+QRadioButton#hpRadio {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    spacing: 8px;
+}
+QRadioButton#hpRadio::indicator {
+    width: 16px;
+    height: 16px;
+    border: none;
+    image: url("@images/radio_off.png");
+}
+QRadioButton#hpRadio::indicator:checked {
+    image: url("@images/radio_on.png");
+}

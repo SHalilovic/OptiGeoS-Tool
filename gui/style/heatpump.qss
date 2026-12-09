@@ -1,0 +1,128 @@
+/* Wärmepumpe dialog: green + black cards. Logic stays in the Python file. */
+
+QDialog#heatPumpDialog {
+    background: @canvas;
+}
+
+QWidget#heatPumpBody {
+    background: @canvas;
+}
+
+QFrame#hpCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel,
+QLabel#unitLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+QLineEdit#formInput,
+QComboBox#formSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 3px 10px;
+    font-size: 13px;
+    min-height: 20px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+
+QComboBox#formSelect {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+/* no library button next to the list yet (heatpump_dialog._LIBRARY_BUTTON): round corners */
+QComboBox#formSelect[libraryButton="false"] {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+QComboBox#formSelect QLineEdit {
+    background-color: @surface;
+    border: none;
+}
+
+QComboBox#formSelect:editable,
+QComboBox#formSelect:editable:hover,
+QComboBox#formSelect:editable:on,
+QComboBox#formSelect:editable:focus {
+    background-color: @surface;
+}
+
+QComboBox#formSelect::drop-down {
+    border: none;
+    background-color: @surface;
+    width: 28px;
+}
+QComboBox#formSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+
+QPushButton#searchAttach {
+    background: @surface;
+    border: 1px solid @line;
+    border-left: none;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    padding: 0;
+    margin: 0;
+    min-width: 36px;
+    min-height: 34px;
+}
+QPushButton#searchAttach:hover {
+    background: @canvas;
+}
+QLineEdit#formInput:hover {
+    border: 1px solid @line-hover;
+}
+QLineEdit#formInput:focus {
+    border: 1px solid @brand;
+}
+
+QPushButton#libraryButton {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px;
+    min-width: 34px;
+    min-height: 32px;
+}
+QPushButton#libraryButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+
+QRadioButton#hpRadio {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    spacing: 8px;
+}
+QRadioButton#hpRadio::indicator {
+    width: 16px;
+    height: 16px;
+    border: none;
+    image: url("@images/radio_off.png");
+}
+QRadioButton#hpRadio::indicator:checked {
+    image: url("@images/radio_on.png");
+}
+

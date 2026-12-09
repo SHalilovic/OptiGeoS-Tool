@@ -1,0 +1,60 @@
+Third-party web libraries of the OptiGeoS maps
+================================================
+
+The web maps of OptiGeoS (project map, System configuration, Project location window,
+"Borehole layout") are folium pages.  They load the libraries below from this folder
+instead of the internet (gui/core/web_assets.py).  The files are unchanged copies of the
+pinned sources; scripts/fetch_web_assets.py downloads them again and checks each against
+its SHA-256 ("--check" verifies this folder).  Each library's own licence text lies next
+to its files.
+
+leaflet-1.9.3/
+    Leaflet 1.9.3 (leaflet.js, leaflet.css, images/)
+    Source: https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/
+    Licence: BSD-2-Clause (LICENSE)
+    Copyright (c) 2010-2022, Vladimir Agafonkin; Copyright (c) 2010-2011, CloudMade
+
+jquery-3.7.1/
+    jQuery 3.7.1 (jquery-3.7.1.min.js)
+    Source: https://code.jquery.com/jquery-3.7.1.min.js
+    Licence: MIT (LICENSE.txt)
+    Copyright OpenJS Foundation and other contributors, https://openjsf.org/
+
+bootstrap-5.2.2/
+    Bootstrap 5.2.2 (js/bootstrap.bundle.min.js with Popper, css/bootstrap.min.css)
+    Source: https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/
+    Licence: MIT (LICENSE; the bundled Popper is MIT as well)
+    Copyright (c) 2011-2022 Twitter, Inc.; Copyright (c) 2011-2022 The Bootstrap Authors
+
+leaflet.awesome-markers-2.0.2/
+    Leaflet.awesome-markers 2.0.2 (.js, .css, images/markers-{soft,shadow}{,@2x}.png)
+    Source: https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/
+            (licence: https://raw.githubusercontent.com/lvoogdt/Leaflet.awesome-markers/v2.0.2/LICENSE)
+    Licence: MIT (LICENSE)
+    Copyright (C) 2013 L. Voogdt
+
+fontawesome-free-6.2.0/
+    Font Awesome Free 6.2.0 (css/all.min.css, webfonts/*.woff2 and *.ttf)
+    Source: https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/
+    Licence: icons CC BY 4.0, fonts SIL OFL 1.1, code MIT (LICENSE.txt)
+    Copyright Fonticons, Inc. (https://fontawesome.com)
+
+folium-0.20.0/
+    folium 0.20.0: leaflet.awesome.rotate.css (the stylesheet folium links for rotated
+    markers)
+    Source: https://raw.githubusercontent.com/python-visualization/folium/v0.20.0/folium/templates/
+    Licence: MIT (LICENSE.txt)
+    Copyright (C) 2013-, Folium developers
+
+leaflet-geoman-free-2.17.0/
+    Leaflet-Geoman Free 2.17.0 (leaflet-geoman.js, leaflet-geoman.css)
+    Source: https://unpkg.com/@geoman-io/leaflet-geoman-free@2.17.0/dist/
+    Licence: MIT (LICENSE)
+    Copyright (c) 2017 Sumit Kumar
+
+Not bundled: bootstrap-glyphicons 3.0.0 (folium links it by default; the maps do not use
+it, so the app drops that link).
+
+The map tiles are not bundled: they come from tile.openstreetmap.org ("Map data
+(c) OpenStreetMap contributors", ODbL) and are kept only in the browser cache of the app
+as the OpenStreetMap tile usage policy allows.

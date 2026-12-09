@@ -1,0 +1,152 @@
+/* Parameter forms (Simulation parameters, Optimization parameters): one look.
+   Cards with a title; the caption above a full-width input, its unit on the right,
+   notes and hints below. Each form's own file adds its root and extras. */
+
+QLabel#pageTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QFrame#hpCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel,
+QLabel#unitLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 12px;
+    font-weight: 600;
+}
+/* the inputs of a card end at the same x whatever their unit (m, °C, K) */
+QLabel#unitLabel {
+    min-width: 18px;
+}
+QLabel#fieldLabel:disabled,
+QLabel#unitLabel:disabled {
+    color: @muted-2;
+}
+
+QLabel#sectionHint {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QLineEdit#formInput,
+QSpinBox#formSpin,
+QDoubleSpinBox#formSpin,
+QComboBox#formSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13px;
+    min-height: 22px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+
+QLineEdit#formInput:focus,
+QSpinBox#formSpin:focus,
+QDoubleSpinBox#formSpin:focus,
+QComboBox#formSelect:focus,
+QComboBox#formSelect:on {
+    border: 1px solid @brand;
+}
+/* a field that is not used at the moment (e.g. ΔT_max with its check off) */
+QLineEdit#formInput:disabled,
+QSpinBox#formSpin:disabled,
+QDoubleSpinBox#formSpin:disabled,
+QComboBox#formSelect:disabled {
+    background: @canvas;
+    color: @muted-2;
+}
+QLineEdit#formInput[state="warn"],
+QSpinBox#formSpin[state="warn"],
+QDoubleSpinBox#formSpin[state="warn"] {
+    border: 1px solid #CA8A04;
+    background: #FFF9C4;
+}
+QLineEdit#formInput[state="error"],
+QSpinBox#formSpin[state="error"],
+QDoubleSpinBox#formSpin[state="error"] {
+    border: 1px solid #DC2626;
+    background: #FFCDD2;
+}
+QLabel#fieldNote {
+    background: transparent;
+    font-size: 11px;
+}
+QLabel#fieldNote[state="warn"] { color: #854D0E; }
+QLabel#fieldNote[state="error"] { color: #DC2626; }
+
+QSpinBox#formSpin::up-button,
+QSpinBox#formSpin::down-button,
+QDoubleSpinBox#formSpin::up-button,
+QDoubleSpinBox#formSpin::down-button {
+    width: 16px;
+    border: none;
+    background: transparent;
+}
+QSpinBox#formSpin::up-arrow,
+QDoubleSpinBox#formSpin::up-arrow {
+    image: url("@images/spin_up.png");
+    width: 8px;
+    height: 5px;
+}
+QSpinBox#formSpin::down-arrow,
+QDoubleSpinBox#formSpin::down-arrow {
+    image: url("@images/spin_down.png");
+    width: 8px;
+    height: 5px;
+}
+
+QComboBox#formSelect::drop-down {
+    border: none;
+    width: 28px;
+}
+QComboBox#formSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+QComboBox#formSelect QAbstractItemView {
+    background: @surface;
+    border: 1px solid @line;
+    outline: none;
+    selection-background-color: @brand-soft;
+    selection-color: @ink;
+}
+
+QCheckBox#formCheck {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QCheckBox#formCheck::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid @brand;
+    border-radius: 4px;
+    background: @surface;
+}
+QCheckBox#formCheck::indicator:checked {
+    border: 1px solid @brand;
+    background: @surface;
+    image: url("@images/check.png");
+}

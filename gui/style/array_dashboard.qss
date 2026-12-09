@@ -1,0 +1,159 @@
+/* Array dashboard page: green + black card grid.
+   Every rule is scoped to an object name so child dialogs stay untouched. */
+
+QWidget#arrayPage,
+QWidget#arrayContent {
+    background: @canvas;
+}
+
+QPushButton#backPill:hover {
+    background: @mute-fill;
+    border: 1px solid @brand;
+}
+
+QLabel#arrayTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+QLabel#arraySubtitle {
+    background: transparent;
+    color: @muted;
+    font-size: 13px;
+}
+
+/* --- cards ------------------------------------------------------------ */
+QWidget#arrayCardHost {
+    background: transparent;
+}
+
+QPushButton#arrayCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+    text-align: left;
+}
+QPushButton#arrayCard:hover {
+    border: 1px solid @brand;
+    background: @ok-mint;
+}
+QPushButton#arrayCard:pressed {
+    background: @ok-wash;
+}
+QPushButton#arrayCard:disabled {
+    background: @canvas;
+    border: 1px solid @line;
+}
+QPushButton#arrayCard[state="ok"] {
+    border: 1px solid @brand;
+    background: @ok-mint;
+}
+QPushButton#arrayCard[state="warn"] {
+    background: @warn;
+    border: 1px solid @warn-line;
+}
+QPushButton#arrayCard[state="warn"]:hover {
+    background: @warn-soft;
+    border: 1px solid @warn-line;
+}
+QPushButton#arrayCard[state="error"] {
+    background: @error-fill;
+    border: 1px solid @error-soft;
+}
+QPushButton#arrayCard[state="error"]:hover {
+    background: @error-mid;
+    border: 1px solid @error-soft;
+}
+
+QPushButton#arrayCard QLabel {
+    background: transparent;
+}
+
+QLabel#cardIconTile {
+    background: @chip;
+    border-radius: 10px;
+}
+QLabel#cardIconTile[state="idle"] {
+    background: @mute-fill;
+}
+QLabel#cardIconTile[state="locked"] {
+    background: @line;
+}
+QLabel#cardIconTile[state="warn"] {
+    background: @warn-soft;
+}
+QLabel#cardIconTile[state="error"] {
+    background: @error-mid;
+}
+
+QLabel#cardTitle {
+    color: @ink;
+    font-size: 16px;
+    font-weight: 700;
+}
+QLabel#cardTitle[state="locked"] {
+    color: @muted;
+}
+
+QLabel#cardSubtitle {
+    color: @muted;
+    font-size: 13px;
+}
+
+QLabel#cardChevron {
+    background: transparent;
+}
+
+QLabel#cardWarning {
+    background: transparent;
+    color: @danger;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* --- project details popup -------------------------------------------- */
+QDialog#detailsDialog {
+    background: @surface;
+}
+
+QLabel#detailsHeading {
+    background: transparent;
+    color: @ink;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+QLabel#detailsKey {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLabel#detailsValue {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+
+QFrame#detailsRule {
+    background: @line;
+    border: none;
+    max-height: 1px;
+}
+
+QPushButton#detailsClose {
+    background: @brand;
+    color: @surface;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 7px 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+QPushButton#detailsClose:hover {
+    background: @brand-dark;
+    border: 1px solid @brand-dark;
+}

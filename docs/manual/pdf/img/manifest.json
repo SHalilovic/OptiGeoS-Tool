@@ -1,0 +1,1267 @@
+{
+  "path": "img/<lang>/<file>",
+  "pictures": [
+    {
+      "no": 1,
+      "file": "01_start_page.png",
+      "chapter": "2",
+      "title_de": "Startseite mit zuletzt verwendeten Projekten",
+      "title_en": "Start page with recent projects",
+      "shows": "The start page in the app window (1440 x 900): the welcome banner with the cards 'New project' and 'Open project'; below 'Recent projects' with one row: Beispiel – 25 Sonden (Garching), client Testkunde GmbH, location 48.2620, 11.6680, last modified (the date of the run), button 'Open'; the search box top right; menus File and Help; toolbar with the Library (list icon) and Settings (gear) buttons; status bar 'Ready'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "New project",
+          "label_de": "Neues Projekt"
+        },
+        {
+          "n": 2,
+          "label_en": "Open project (a project file)",
+          "label_de": "Projekt öffnen (eine Projektdatei)"
+        },
+        {
+          "n": 3,
+          "label_en": "Recent projects",
+          "label_de": "Letzte Projekte"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 2,
+      "file": "02_new_project.png",
+      "chapter": "2",
+      "title_de": "Neues Projekt",
+      "title_en": "New project",
+      "shows": "The 'New project' form, filled in with the example's details: Project name 'Beispiel – 25 Sonden (Garching)' (required, red *), Project number TEST-001, Customer Testkunde GmbH, Address Garching b. München; Project location: Latitude 48.262, Longitude 11.668 (required), the button 'Choose on map…' and an (i) icon; Project description (optional, empty); Cancel / Create project.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Project name (required)",
+          "label_de": "Projektname (Pflichtfeld)"
+        },
+        {
+          "n": 2,
+          "label_en": "Latitude and longitude (WGS 84, decimal degrees)",
+          "label_de": "Breiten- und Längengrad (WGS 84, Dezimalgrad)"
+        },
+        {
+          "n": 3,
+          "label_en": "Choose on map…",
+          "label_de": "Auf der Karte wählen…"
+        }
+      ],
+      "size_px": {
+        "de": [
+          700,
+          700
+        ],
+        "en": [
+          700,
+          700
+        ]
+      }
+    },
+    {
+      "no": 3,
+      "file": "03_project_overview.png",
+      "chapter": "3",
+      "title_de": "Projektübersicht",
+      "title_en": "Project overview",
+      "shows": "The project overview of the example: header with 'Start page', the project name, the badge 'Active' and the buttons Project details / Save project / Scenarios; left 'BHE systems' with three cards: BHE system 1 (green; Active and Optimization ticked), BHE system 2 (yellow; Active and Simulation ticked), BHE system 3 (grey; not active, its ticks greyed); middle the map (OpenStreetMap) with the areas and boreholes of systems 1 and 2 and the project pin; right 'Simulation period' with start and end year 0 / 10 for systems 1 and 2; footer cards Summary ('Notes to check', amber), Calculation ('Start joint optimization'), Results and Report (greyed: no results yet); status bar with the project name and C:\\Projekte\\Beispielprojekt.optigeos.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "BHE systems (one card per system)",
+          "label_de": "EWS-Anlagen (eine Karte je Anlage)"
+        },
+        {
+          "n": 2,
+          "label_en": "Active, Simulation, Optimization",
+          "label_de": "Aktiv, Simulation, Optimierung"
+        },
+        {
+          "n": 3,
+          "label_en": "Map (the pin button shows all systems)",
+          "label_de": "Karte (die Stecknadel zeigt alle Anlagen)"
+        },
+        {
+          "n": 4,
+          "label_en": "Simulation period: start and end year per system",
+          "label_de": "Simulationsdauer: Start- und Endjahr je Anlage"
+        },
+        {
+          "n": 5,
+          "label_en": "Summary (check the inputs)",
+          "label_de": "Zusammenfassung (Eingaben prüfen)"
+        },
+        {
+          "n": 6,
+          "label_en": "Calculation (start)",
+          "label_de": "Berechnung (starten)"
+        },
+        {
+          "n": 7,
+          "label_en": "Results",
+          "label_de": "Ergebnisse"
+        },
+        {
+          "n": 8,
+          "label_en": "Report",
+          "label_de": "Bericht"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 4,
+      "file": "04_system_menu.png",
+      "chapter": "3",
+      "title_de": "Menü einer EWS-Anlage",
+      "title_en": "Menu of a BHE system",
+      "shows": "Crop of the 'BHE systems' column with the menu of BHE system 1 open (the '⋯' button next to the colour and Edit buttons): 'Rename…'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "The '⋯' button of the card",
+          "label_de": "Die Schaltfläche „⋯“ der Karte"
+        },
+        {
+          "n": 2,
+          "label_en": "Rename… (also a double-click on the name)",
+          "label_de": "Umbenennen… (auch Doppelklick auf den Namen)"
+        }
+      ],
+      "size_px": {
+        "de": [
+          358,
+          572
+        ],
+        "en": [
+          321,
+          572
+        ]
+      }
+    },
+    {
+      "no": 5,
+      "file": "05_not_saved_badge.png",
+      "chapter": "3",
+      "title_de": "„Nicht gespeichert“ in der Kopfzeile",
+      "title_en": "'Not saved' in the header",
+      "shows": "Crop of the project header after a change: the amber badge 'Not saved' next to 'Active', and the 'Save project' button with an amber mark.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Not saved",
+          "label_de": "Nicht gespeichert"
+        },
+        {
+          "n": 2,
+          "label_en": "Save project (Ctrl+S)",
+          "label_de": "Projekt speichern (Strg+S)"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1424,
+          102
+        ],
+        "en": [
+          1424,
+          102
+        ]
+      }
+    },
+    {
+      "no": 6,
+      "file": "06_system_configuration.png",
+      "chapter": "4",
+      "title_de": "Anlagenkonfiguration",
+      "title_en": "System configuration",
+      "shows": "System configuration of BHE system 1: left column Property (Import area polygon, Draw/Edit area, the menu button 'Drilling area (optional)'; no drilling area), Borehole field (Import BHE layout, BHE layout templates, Edit BHE layout, Set pilot boreholes, Initial layout for optimization; the line '25 BHEs (random start + CVT), BHE distance 5 m, β = 0.24 1/m'), Borehole depth 120 m, BHE distance 5 m, Property distance blank (2.5 m), Sensor locations (cut at the bottom: the column scrolls); middle the map (OpenStreetMap) with the property (green area), the 25 BHEs (red) along its south edge, the groundwater arrow and the cells of the initial layout, and the layer box 'Background map: OpenStreetMap' with 'Regions'; right the BHE table (Name, X [m], Y [m]) and 'Table'; Cancel / Save.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Property, borehole field, depth and distances",
+          "label_de": "Grundstück, Sondenfeld, Tiefe und Abstände"
+        },
+        {
+          "n": 2,
+          "label_en": "Background map and own map layers",
+          "label_de": "Hintergrundkarte und eigene Kartenebenen"
+        },
+        {
+          "n": 3,
+          "label_en": "BHE table (X / Y from the project location)",
+          "label_de": "EWS-Tabelle (X / Y ab dem Projektstandort)"
+        },
+        {
+          "n": 4,
+          "label_en": "BHE distance d_min",
+          "label_de": "Sondenabstand d_min"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 7,
+      "file": "07_layout_editor.png",
+      "chapter": "4",
+      "title_de": "EWS-Layout bearbeiten",
+      "title_en": "Editing the BHE layout",
+      "shows": "System configuration after 'Edit BHE layout': the map zoomed to the BHEs, the metric grid over the background map, the tool menu top left (Select / move, Add BHE, Delete BHE, Finish editing) and the hint 'Drag a BHE to move it. Click a BHE to select it.' at the bottom; the left column is locked while the editor is open.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Tool menu of the editor",
+          "label_de": "Werkzeugmenü des Editors"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 8,
+      "file": "08_layout_overlap.png",
+      "chapter": "4",
+      "title_de": "Zu nahe und überlappende EWS",
+      "title_en": "BHEs too close and overlapping",
+      "shows": "System configuration with two problems made in the copy: BHE-2 0.1 m from BHE-1 (overlapping: closer than the borehole diameter) and BHE-3 4 m from BHE-1 (closer than d_min = 5 m). The map is zoomed to them (red rings, a red dashed line), the table rows 1–3 are marked red / pink, the left column says '2 BHEs overlap: move or delete one' and '3 BHE pair(s) closer than 5 m (smallest distance 0.10 m)'. The copy has no initial layout ('No initial layout yet. The system design needs one…').",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Marked rows of the table",
+          "label_de": "Markierte Zeilen der Tabelle"
+        },
+        {
+          "n": 2,
+          "label_en": "The lines on overlapping and close BHEs",
+          "label_de": "Die Zeilen zu überlappenden und zu nahen EWS"
+        },
+        {
+          "n": 3,
+          "label_en": "The pair on the map",
+          "label_de": "Das Paar auf der Karte"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 9,
+      "file": "09_layout_templates.png",
+      "chapter": "4",
+      "title_de": "Layout-Vorlagen: Maximum in Fläche",
+      "title_en": "Layout templates: maximum in area",
+      "shows": "System configuration after 'BHE layout templates' with 'Maximum in area' chosen and calculated: the template panel (Single, Line, Rectangle, Open rectangle, L-shape, U-shape, Staggered, Circle, Maximum in area; 'Keep pilot boreholes'; 'BHE distance 5 m, property distance 2.5 m (half the BHE distance)'; Calculate; Finish editing) and the result on the map: '921 BHEs with at least 5 m distance, at least 2.5 m from the property boundary'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Template panel",
+          "label_de": "Vorlagenfeld"
+        },
+        {
+          "n": 2,
+          "label_en": "Maximum in area",
+          "label_de": "Maximum in der Fläche"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 11,
+      "file": "11_subsurface_page.png",
+      "chapter": "5",
+      "title_de": "Untergrund",
+      "title_en": "Subsurface",
+      "shows": "The whole Subsurface page of BHE system 1 (taller than the window: grabbed as a whole, without menu and status bar): Library (materials, + Material, Import, Edit…, Delete); Geological profile with three layers (0–30 m Ton/Schluff, wassergesättigt; 30–70 m Sandstein; 70–120 m Granit), the Aquifer column (all three layers filled = water-bearing), the measured T-log (red) and the temperature the calculation uses (blue dashed), '+ Layer' and 'Layer table'; right: T-Log (Table, Import, '25 points (tlog.csv) 8.9 … 14.1 °C'), Groundwater (Include groundwater flow ticked, v 1e-7 m/s, k_f / i / Darcy q optional, flow direction 0° (azimuth) with compass N), Ground temperature (Reference depth (optimization), T0 10.5 °C, qGEO 0.065 W/m², gradient per layer, effective values λ = 2.61 W/mK, α = 1.077·10⁻⁶ m²/s); the note on shared values; Cancel / Save.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Library of materials",
+          "label_de": "Materialbibliothek"
+        },
+        {
+          "n": 2,
+          "label_en": "Geological profile",
+          "label_de": "Geologisches Profil"
+        },
+        {
+          "n": 3,
+          "label_en": "Layer table",
+          "label_de": "Schichttabelle"
+        },
+        {
+          "n": 4,
+          "label_en": "T-log",
+          "label_de": "T-Log"
+        },
+        {
+          "n": 5,
+          "label_en": "Groundwater flow",
+          "label_de": "Grundwasserströmung"
+        },
+        {
+          "n": 6,
+          "label_en": "Ground temperature (heat flux)",
+          "label_de": "Untergrundtemperatur (Wärmestrom)"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1426,
+          1213
+        ],
+        "en": [
+          1426,
+          1161
+        ]
+      }
+    },
+    {
+      "no": 12,
+      "file": "12_profile_menu.png",
+      "chapter": "5",
+      "title_de": "Kontextmenü des Profils",
+      "title_en": "Right-click menu of the profile",
+      "shows": "Crop of the geological profile with the right-click menu on layer 2 (Sandstein) at 50 m: 'Split layer here (at 50 m)', 'Delete layer 2 (Sandstein)', 'Add layer below (+10 m)', 'Unmark as aquifer', 'Assign material ▸'.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          836,
+          938
+        ],
+        "en": [
+          836,
+          886
+        ]
+      }
+    },
+    {
+      "no": 13,
+      "file": "13_ground_temperature.png",
+      "chapter": "5",
+      "title_de": "Bodentemperatur: T0 und Wärmestrom",
+      "title_en": "Ground temperature: T0 and heat flux",
+      "shows": "Crop of the block 'Ground temperature' of the Subsurface page: Reference depth (optimization) blank, T0 10.5 °C, qGEO 0.065 W/m², 'Gradient per layer (qGEO/λ): 3.8 / 2.8 / 1.9 K/100 m'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "T0",
+          "label_de": "T0"
+        },
+        {
+          "n": 2,
+          "label_en": "Heat flux qGEO",
+          "label_de": "Wärmestrom qGEO"
+        }
+      ],
+      "size_px": {
+        "de": [
+          280,
+          222
+        ],
+        "en": [
+          280,
+          222
+        ]
+      }
+    },
+    {
+      "no": 14,
+      "file": "14_groundwater.png",
+      "chapter": "5",
+      "title_de": "Grundwasser",
+      "title_en": "Groundwater",
+      "shows": "Crop of the block 'Groundwater' after typing k_f = 5e-3 m/s and i = 0.003: Darcy q = 1.5e-05 m/s and v = 2.59e-05 m/s are filled in (v yellow: high), the amber note on the high velocity (Péclet number at the borehole about 0.91; flow over the whole borehole length; a numerical model is recommended), the lines 'q = k_f · i = …' and 'v = 1.73 · q (ρc of water 4.18, of the ground 2.42 MJ/(m³·K))', flow direction 0° (azimuth) with the compass N; no aquifer note (every layer of the example is marked as aquifer).",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "v: the velocity the calculation uses",
+          "label_de": "v: die Geschwindigkeit der Berechnung"
+        },
+        {
+          "n": 2,
+          "label_en": "k_f and i (optional, fill in q and v)",
+          "label_de": "k_f und i (optional, ergeben q und v)"
+        },
+        {
+          "n": 3,
+          "label_en": "Flow direction as azimuth (0° = north)",
+          "label_de": "Fließrichtung als Azimut (0° = Nord)"
+        },
+        {
+          "n": 4,
+          "label_en": "The conversion q = k_f · i → v",
+          "label_de": "Die Umrechnung q = k_f · i → v"
+        }
+      ],
+      "size_px": {
+        "de": [
+          311,
+          477
+        ],
+        "en": [
+          311,
+          459
+        ]
+      }
+    },
+    {
+      "no": 15,
+      "file": "15_bhe_empty_field.png",
+      "chapter": "6",
+      "title_de": "Erdwärmesonde mit einem leeren Feld",
+      "title_en": "BHE window with an empty field",
+      "shows": "Crop of the card 'Grout' of the BHE page of system 1 after clearing 'Heat capacity': the field red, under it 'Grout heat capacity is empty. Please enter a value (template value: c · ρ = 3.9 MJ/(m³·K)).'; Material 'Please select …', Thermal conductivity 2.0 W/(m·K), Density 1500 kg/m³.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Empty field: marked red, blocks the calculation",
+          "label_de": "Leeres Feld: rot markiert, blockiert die Berechnung"
+        }
+      ],
+      "size_px": {
+        "de": [
+          701,
+          296
+        ],
+        "en": [
+          468,
+          287
+        ]
+      }
+    },
+    {
+      "no": 16,
+      "file": "16_demand_window.png",
+      "chapter": "7",
+      "title_de": "Heiz- / Kühlbedarf",
+      "title_en": "Heating / cooling demand",
+      "shows": "The demand window of system 1 after the template of picture 17 (residential building, 120 MWh/a, heating peaks 60 kW) and 'Add domestic hot water' (15 MWh/a): left 'Load data' ('Template: Residential building', monthly values, 1 year used for every operating year) and 'Conversion to ground load' (COP 4.5, cooling 'No cooling', …); right Show Building load / Ground load / Both (Both chosen), Resolution Monthly, Period One year, Table (on), Export; the chart with building heating + hot water (red area), ground extraction (red dashed) and the monthly peaks (red triangles); the monthly table (MWh) with energy, peak incl. hot water, duration, position and base load for heating and cooling. At this window size the app cuts the chart's y-axis title and one column title.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1386,
+          1151
+        ],
+        "en": [
+          1386,
+          1086
+        ]
+      }
+    },
+    {
+      "no": 17,
+      "file": "17_demand_template.png",
+      "chapter": "7",
+      "title_de": "Lastvorlage mit Monatsverteilung",
+      "title_en": "Load template with monthly distribution",
+      "shows": "The window 'From template' (button 'From template' of the demand window): the totals are 'Building load (heating / cooling demand)'; Load curve 'Residential building'; Building heating demand 120 MWh/a; Building cooling demand 0; Heating peak of the building, without hot water 60 kW; Cooling peak empty; Duration 6 h; right 'Monthly distribution [%]' (heating 21.0 / 18.0 / 16.0 / 0 … / 20.0 / 25.0 %, cooling shares) with 'Scale to 100 %' and 'Save as load template…'; Cancel / Apply. (Shown at its size hint, taller than its default 740 px: at 740 px the app cuts the hint texts.)",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "What the totals are: building or ground load",
+          "label_de": "Art der Summen: Gebäude- oder Erdlast"
+        },
+        {
+          "n": 2,
+          "label_en": "Load curve",
+          "label_de": "Lastkurve"
+        },
+        {
+          "n": 3,
+          "label_en": "Annual totals",
+          "label_de": "Jahressummen"
+        },
+        {
+          "n": 4,
+          "label_en": "Monthly distribution (editable)",
+          "label_de": "Monatsverteilung (änderbar)"
+        }
+      ],
+      "size_px": {
+        "de": [
+          820,
+          830
+        ],
+        "en": [
+          820,
+          796
+        ]
+      }
+    },
+    {
+      "no": 18,
+      "file": "18_demand_conversion.png",
+      "chapter": "7",
+      "title_de": "Umrechnung in Erdlast",
+      "title_en": "Conversion to ground load",
+      "shows": "The card 'Conversion to ground load' of the same demand (the card alone): Heating: COP (SCOP) 4.5 and 'Monthly…'; Cooling: 'No cooling' (chosen), Free cooling (passive), Chiller / reversible heat pump, Both with free-cooling share 50 %, EER 5.2, Max. temperature for free cooling; 'Add domestic hot water' ticked with Annual total 15 MWh/a and COP hot water 3.2; 'Heating peaks include hot water (heat-pump capacity, as in EED)' ticked; the explanation line; 'Ground, year 1: extraction 103.6 · injection 0.0 MWh/a'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "No cooling",
+          "label_de": "Keine Kühlung"
+        },
+        {
+          "n": 2,
+          "label_en": "Add domestic hot water",
+          "label_de": "Warmwasser hinzufügen"
+        },
+        {
+          "n": 3,
+          "label_en": "Heating peaks include hot water",
+          "label_de": "Heizspitzen enthalten Warmwasser"
+        }
+      ],
+      "size_px": {
+        "de": [
+          322,
+          673
+        ],
+        "en": [
+          322,
+          608
+        ]
+      }
+    },
+    {
+      "no": 19,
+      "file": "19_simulation_parameters.png",
+      "chapter": "8",
+      "title_de": "Simulationsparameter",
+      "title_en": "Simulation parameters",
+      "shows": "The whole page Simulation parameters of BHE system 2 (without menu and status bar): Numerical settings (Simulation duration 10 years, Time step 1 h, Computation model Coupled 1D (recommended)); Fluid temperature limits ('Limits apply to: BHE inlet (heat pump outlet)', Min. / Max. fluid temperature at the BHE inlet 0 / 38 °C entered); Soil temperature limit (check at the property boundary unticked, max. change 5 K default); Ground temperature field (ticked, mesh 12 m, buffer 30 m); Cancel / Save.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Limits apply to",
+          "label_de": "Grenzwerte gelten für"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 20,
+      "file": "20_optimization_settings.png",
+      "chapter": "9",
+      "title_de": "Optimierungsparameter",
+      "title_en": "Optimization parameters",
+      "shows": "The whole page Optimization parameters of BHE system 1 (without menu and status bar): Optimization goal (Length (depth only); System design (position + depth) chosen; Max. coverage and Cost not available yet); Constraints (Min. depth 50 m, Max. depth 150 m, round up to whole metres ticked, Limits apply to BHE inlet (heat pump outlet), Min. / Max. fluid temperature at the BHE inlet -3 / 40 °C, limit the soil temperature change at the property boundary ticked with 2 K, Depth of the soil constraint 'Worst depth…'); Numerical settings (Simulation duration 10 years, Max. iterations 20, convergence thresholds 0.5 m / 0.1 m (defaults), Time step 1 h, Coupled 1D); Ground temperature map (final layout) ticked, mesh 12 m, buffer 30 m.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1426,
+          1177
+        ],
+        "en": [
+          1426,
+          1138
+        ]
+      }
+    },
+    {
+      "no": 21,
+      "file": "21_summary_blocking.png",
+      "chapter": "10",
+      "title_de": "Zusammenfassung mit einer blockierenden Eingabe",
+      "title_en": "Summary with an input that blocks",
+      "shows": "The Summary window (made with the grout heat capacity of system 1 cleared in the copy), scrolled to '2. BHE' of BHE system 1: the rows Borehole type … Fluid freezing point, the row 'Grout heat capacity / density' with the red message 'Grout heat capacity is empty. Please enter a value (template value: c · ρ = 3.9 MJ/(m³·K)).'; the badges ('1 note', 'OK') and 'Open' buttons of the sections; Close / Export.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "The input that blocks the calculation",
+          "label_de": "Die Eingabe, die die Berechnung blockiert"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1100,
+          760
+        ],
+        "en": [
+          1100,
+          760
+        ]
+      }
+    },
+    {
+      "no": 22,
+      "file": "22_blocked_start.png",
+      "chapter": "10",
+      "title_de": "Die Berechnung kann noch nicht starten",
+      "title_en": "The calculation cannot start yet",
+      "shows": "The box after a click on Calculation while an input blocks: 'The calculation cannot start yet. Please correct these inputs:' • BHE system 1 – BHE: Grout heat capacity / density: Grout heat capacity is empty. Please enter a value (template value: c · ρ = 3.9 MJ/(m³·K)).; buttons Open summary / Close.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          500,
+          126
+        ],
+        "en": [
+          500,
+          105
+        ]
+      }
+    },
+    {
+      "no": 23,
+      "file": "23_optimization_running.png",
+      "chapter": "11",
+      "title_de": "Optimierung läuft",
+      "title_en": "Optimization in progress",
+      "shows": "The page 'Run optimization' of BHE system 1 while a length optimization runs (iteration 2): left 'Optimization is running…' and the Optimization configuration (Goal Length (depth only), 25 boreholes, duration 10 years, own operating years 1–10, max. iterations 20, thresholds, depths 50–150 m, T_min / T_max -3 / 40 °C, d_min 5 m, property distance 2.5 m, ΔT_max 2 K); middle 'Borehole layout (live)' (L = 100.0 m) and 'Optimization progress' (borehole length, min. and max. fluid temperature at the BHE inlet, soil ΔT at the property boundary, each with its limit); right the BHE table; Close.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 24,
+      "file": "24_error_details.png",
+      "chapter": "11",
+      "title_de": "Fehlermeldung mit „Details einblenden“",
+      "title_en": "Error message with 'Show details'",
+      "shows": "The error box of a run that cannot start (window title 'Simulation failed', not in the picture): 'The calculation cannot start because of these inputs: - Volume flow: must be greater than 0 (is -1 kg/s)'; buttons 'Show Details…' and Close. Made for the picture: the script set the flow of the run to -1 kg/s. The details (technical text) are not shown.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          494,
+          105
+        ],
+        "en": [
+          447,
+          105
+        ]
+      }
+    },
+    {
+      "no": 25,
+      "file": "25_simulation_results.png",
+      "chapter": "12",
+      "title_de": "Simulationsergebnisse",
+      "title_en": "Simulation results",
+      "shows": "The page 'Simulation results' right after the simulation of BHE system 1 (alone, 10 years, hourly): Key figures (last calculation; Min. fluid temperature at the BHE inlet (heat pump outlet) 7.7 °C ✓ met, limit -3.0 °C, BHE outlet 9.6 °C; Max. 26.5 °C ✓ met, limit 40.0 °C, BHE outlet 22.4 °C; Max. ΔT in the ground temperature field 3.37 K; Extraction / injection 18.2 / 193.1 MWh/a; Peak extraction / injection 64.9 / 139.7 kW; Specific 46.6 W/m, 64 kWh/(m a); …); tabs Fluid temperature (chosen) and Ground temperature; Period 'Entire period' with from / to and the chart tools; the fluid temperature chart over 10 years with the lines T_max / T_min '(BHE inlet)'; right 'Fluid temperature chart' (Mean fluid temperature, Borehole inlet (heat pump outlet), Borehole outlet (heat pump inlet)) and Scenarios ('No scenarios.'); Cancel / Save.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Key figures (scroll for more)",
+          "label_de": "Kennwerte (weitere beim Blättern)"
+        },
+        {
+          "n": 2,
+          "label_en": "Period of the chart",
+          "label_de": "Zeitraum des Diagramms"
+        },
+        {
+          "n": 3,
+          "label_en": "Tab Ground temperature",
+          "label_de": "Registerkarte Untergrundtemperatur"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 26,
+      "file": "26_ground_temperature_map.png",
+      "chapter": "12",
+      "title_de": "Karte der Untergrundtemperatur (Temperatur)",
+      "title_en": "Ground temperature map (temperature)",
+      "shows": "Tab 'Ground temperature' of the Simulation results: the map 'Ground temperature [°C], section at z = 60 m' over a muted OpenStreetMap background ('Background map' ticked), with the available area (green outline), the BHEs (black dots) and the colour bar about 12.4 … 15.9 °C (ticks 12.4 … 15.6); controls Section depth z 60.0 m, Buffer 30 m, Mesh 12.0 m, 'Recompute map'; the quantity 'Temperature [°C]'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Temperature or change ΔT",
+          "label_de": "Temperatur oder Änderung ΔT"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 27,
+      "file": "27_optimization_results.png",
+      "chapter": "12",
+      "title_de": "Ergebnisse Optimierung mit „In das Projekt übernehmen“",
+      "title_en": "Optimization results with 'Adopt into the project'",
+      "shows": "The page 'Optimization results' (Results card after the length optimization): Results of 'Current results'; tabs Borehole layout (the map with the 25 BHEs, chosen), Fluid temperature, Thermal model; right the summary card scrolled down: Peak extraction / injection 64.9 / 139.7 kW, Specific 41.7 W/m, 58 kWh/(m a), Fluid temperature at the BHE inlet (heat pump outlet) min. / max. 8.3 / 25.3 °C (BHE outlet 10.1 / 21.2 °C), ΔT at the property boundary 2.00 K, Rounded up +0.34 m, Length correction 135 → 134 m, 'Re-optimize fully', 'Adopt into the project'; Export, Cancel / Save; status bar 'Optimization finished – show'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Adopt into the project",
+          "label_de": "In das Projekt übernehmen"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 28,
+      "file": "28_last_year_chart.png",
+      "chapter": "12",
+      "title_de": "Fluidtemperatur im letzten Simulationsjahr",
+      "title_en": "Fluid temperature in the last simulation year",
+      "shows": "Crop of the tab 'Fluid temperature' with Period 'Last simulation year': the fluid temperatures of year 10 over the months 1–12 (x axis 'Month of year 10'), the legend (Current · Borehole outlet / Mean fluid temperature / Borehole inlet) and the lines T_max (BHE inlet) 40 °C and T_min (BHE inlet) -3 °C.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          792,
+          578
+        ],
+        "en": [
+          792,
+          578
+        ]
+      }
+    },
+    {
+      "no": 29,
+      "file": "29_permit_criteria.png",
+      "chapter": "12",
+      "title_de": "Genehmigungskriterien",
+      "title_en": "Permit criteria",
+      "shows": "The permit button of the Simulation results after a click: 'Permit criteria: met' (green; in German on two lines 'Genehmigungskriterien:' / 'eingehalten'). It turns red 'not met' when a limit is broken and grey 'no limits' without limits.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          280,
+          89
+        ],
+        "en": [
+          280,
+          83
+        ]
+      }
+    },
+    {
+      "no": 30,
+      "file": "30_report_window.png",
+      "chapter": "13",
+      "title_de": "Berichtsfenster",
+      "title_en": "Report window",
+      "shows": "The report window ('Report preview'): left Document (Report / Short report), Report language (Deutsch / English), Recommended variant 'Current results', 'Report details…' ('Draft · version 1.0 · 6 texts missing'), Chapters (a tree with tick boxes); middle the A4 preview of the printed PDF (100 %, Fit width; 16 pages in German, 17 in English); right Report options (Report format PDF / HTML / DOCX, Refresh preview, Generate report); Close.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 31,
+      "file": "31_report_pages.png",
+      "chapter": "13",
+      "title_de": "Erste Seiten des Berichts",
+      "title_en": "First pages of the report",
+      "shows": "The first two pages of the report the report window prints (rendered from its PDF, on a dark background): title 'Bericht zur geothermischen Dimensionierung' / 'Report on the geothermal design' with the placeholder [Firma] / [Company], the release table (Version 1.0, Draft), the project table, chapter 1 with the result block; page 2 with the system parameters, the site plan of the BHEs (Figure 1) and chapter 2 with placeholders '[Angaben ergänzen: …]' / '[To be completed: …]'; the running footer with 'Seite n von 16' / 'Page n of 17'.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1592,
+          1123
+        ],
+        "en": [
+          1592,
+          1123
+        ]
+      }
+    },
+    {
+      "no": 32,
+      "file": "32_library_materials.png",
+      "chapter": "14",
+      "title_de": "Bibliothek: Bodenmaterialien",
+      "title_en": "Library: ground materials",
+      "shows": "The Library window (toolbar button or File > Library…), category 'Ground materials': Name, Thermal conductivity [W/(m·K)], Volumetric heat capacity [MJ/(m³·K)], Source ('Supplied with the program'); Add / Edit / Delete / Close. Shown 1040 px wide (default 860 px, where the app cuts the column titles).",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Category (materials, grouts, fluids, BHE types, load templates)",
+          "label_de": "Kategorie (Materialien, Verfüllungen, Fluide, Sondentypen, Lastvorlagen)"
+        },
+        {
+          "n": 2,
+          "label_en": "Add an own entry",
+          "label_de": "Eigenen Eintrag hinzufügen"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1040,
+          600
+        ],
+        "en": [
+          1040,
+          600
+        ]
+      }
+    },
+    {
+      "no": 33,
+      "file": "33_settings.png",
+      "chapter": "14",
+      "title_de": "Einstellungen",
+      "title_en": "Settings",
+      "shows": "The Settings window (gear button): Language (English / Deutsch), Text size '100 % (default)'; Cancel / Save.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Language",
+          "label_de": "Sprache"
+        },
+        {
+          "n": 2,
+          "label_en": "Text size",
+          "label_de": "Textgröße"
+        }
+      ],
+      "size_px": {
+        "de": [
+          560,
+          480
+        ],
+        "en": [
+          560,
+          480
+        ]
+      }
+    },
+    {
+      "no": 34,
+      "file": "34_project_location.png",
+      "chapter": "2",
+      "title_de": "Projektstandort auf der Karte",
+      "title_en": "Project location on the map",
+      "shows": "The window 'Project location' (button 'Choose on map…'): the search field with 'Garching b. München' and 'Search'; the OpenStreetMap map of the Garching research campus with the blue pin at 48.262 / 11.668; Latitude 48.262000 / Longitude 11.668000; the line 'ETRS89 / UTM zone 32N (EPSG:25832): E 698002.9 m, N 5348862.3 m'; Cancel / Use this location.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Search a place",
+          "label_de": "Ort suchen"
+        },
+        {
+          "n": 2,
+          "label_en": "The pin (click or drag)",
+          "label_de": "Die Stecknadel (klicken oder ziehen)"
+        },
+        {
+          "n": 3,
+          "label_en": "Use this location",
+          "label_de": "Standort übernehmen"
+        }
+      ],
+      "size_px": {
+        "de": [
+          980,
+          720
+        ],
+        "en": [
+          980,
+          720
+        ]
+      }
+    },
+    {
+      "no": 35,
+      "file": "35_rename_system.png",
+      "chapter": "3",
+      "title_de": "EWS-Anlage umbenennen",
+      "title_en": "Rename a BHE system",
+      "shows": "The question 'Rename BHE system' (title not in the picture): 'Name of BHE system 1 (empty: “BHE system 1”, at most 40 characters):' with a typed name ('BHE field north' / 'Erdwärmesonden Nord'); OK / Cancel.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          515,
+          117
+        ],
+        "en": [
+          510,
+          117
+        ]
+      }
+    },
+    {
+      "no": 38,
+      "file": "38_help_menu.png",
+      "chapter": "1, 14",
+      "title_de": "Menü Hilfe",
+      "title_en": "Help menu",
+      "shows": "The Help menu of the project window: 'User manual' (F1), 'User manual (PDF)', 'About OptiGeoS'.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "User manual (PDF)",
+          "label_de": "Benutzerhandbuch (PDF)"
+        }
+      ],
+      "size_px": {
+        "de": [
+          613,
+          127
+        ],
+        "en": [
+          553,
+          127
+        ]
+      }
+    },
+    {
+      "no": 39,
+      "file": "39_layer_table.png",
+      "chapter": "5",
+      "title_de": "Schichttabelle",
+      "title_en": "Layer table",
+      "shows": "The pop-up 'Layer table' of the Subsurface page: columns Final depth (m), Material, λ [W/(m·K)], c_v [MJ/(m³·K)] with the rows 30 / Ton/Schluff, … / 1.7 / 2.5, 70 / Sandstein / 2.3 / 2.2, 120 / Granit / 3.4 / 2.55 and an empty row 4; the hint 'Ctrl+V pastes cells copied from a spreadsheet, Ctrl+C copies the selected rows; right-click for more. Save applies the changes and closes the table.'; buttons Open…, Insert row, Delete rows, Save, Close.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          760,
+          460
+        ],
+        "en": [
+          760,
+          460
+        ]
+      }
+    },
+    {
+      "no": 40,
+      "file": "40_bhe_new_window.png",
+      "chapter": "6",
+      "title_de": "Erdwärmesonde einer neuen Anlage",
+      "title_en": "BHE window of a new system",
+      "shows": "The whole BHE page of a system without inputs (BHE system 3 ticked Active; the app window made taller so nothing scrolls): BHE type and geometry with five empty fields marked yellow 'Value is missing', the grout and heat-carrier fields red with their messages and template values (e.g. 'Volume flow is empty. Please enter a value (template value: 1.45 m³/h per borehole).'), the cross-section drawing (152 mm / 70 mm) and bottom left '13 fields need attention'.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1440,
+          1470
+        ],
+        "en": [
+          1440,
+          1216
+        ]
+      }
+    },
+    {
+      "no": 41,
+      "file": "41_footer_blocked.png",
+      "chapter": "10",
+      "title_de": "Karten Zusammenfassung und Berechnung mit einer zu korrigierenden Eingabe",
+      "title_en": "Summary and Calculation cards with an input to fix",
+      "shows": "Crop of the overview's footer while an input blocks: the card Summary red 'Inputs to fix', the card Calculation grey ('Start simulation'; it stays clickable and lists the inputs, picture 22), Results and Report greyed.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Summary: inputs to fix",
+          "label_de": "Zusammenfassung: Eingaben korrigieren"
+        },
+        {
+          "n": 2,
+          "label_en": "Calculation: lists the inputs",
+          "label_de": "Berechnung: nennt die Eingaben"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1408,
+          90
+        ],
+        "en": [
+          1408,
+          90
+        ]
+      }
+    },
+    {
+      "no": 42,
+      "file": "42_bhe_distance_question.png",
+      "chapter": "11",
+      "title_de": "EWS näher als d_min",
+      "title_en": "BHEs closer than d_min",
+      "shows": "The question 'BHE distance' at the start of a calculation (setting 'Ask before calculating'; made with BHE-2 moved 3 m from BHE-1): 'BHE system 1: 1 pair of boreholes is closer than the BHE distance d_min (5 m), 3.00 m apart. Calculate anyway?' with the explanation and the buttons Calculate / Cancel (default).",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          500,
+          245
+        ],
+        "en": [
+          500,
+          224
+        ]
+      }
+    },
+    {
+      "no": 43,
+      "file": "43_adopt_question.png",
+      "chapter": "12",
+      "title_de": "Optimiertes Design übernehmen",
+      "title_en": "Adopt the optimized design",
+      "shows": "The question 'Adopt into the project': 'Adopt the optimized design into the project?' • BHE system 1: borehole length 120 m → 134 m; the calculation choice becomes Simulation. 'Nothing is written to the project file until you save the project.' The tick box 'Save the current inputs and these results as a scenario first (to undo: load this scenario)' ticked; Adopt / Cancel.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          877,
+          200
+        ],
+        "en": [
+          714,
+          221
+        ]
+      }
+    },
+    {
+      "no": 44,
+      "file": "44_results_borehole_layout.png",
+      "chapter": "12",
+      "title_de": "Ergebnisse und Sondenanordnung",
+      "title_en": "Results and borehole layout",
+      "shows": "The page of the Results card after the simulation, titled 'Results and borehole layout': Results of 'Current results'; tabs Borehole layout (the map with the 25 BHEs, chosen), Fluid temperature, Thermal model; right 'Borehole field configuration' (Number of boreholes 25 pcs., Borehole depth 120 m, Extraction / injection 18.2 / 193.1 MWh/a, Peak 64.9 / 139.7 kW, Specific 46.6 W/m, 64 kWh/(m a), Fluid temperature at the BHE inlet (heat pump outlet) min. / max. 7.7 / 26.5 °C, BHE outlet 9.6 / 22.4 °C, soil values averaged down to 120 m, the laminar-flow note); Export, Cancel / Save.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 45,
+      "file": "45_library_templates.png",
+      "chapter": "14",
+      "title_de": "Bibliothek: Lastvorlagen",
+      "title_en": "Library: load templates",
+      "shows": "The Library window, category 'Load templates': Residential building, Office building, School with their twelve monthly heating and cooling shares; Source 'Supplied with the program'.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1040,
+          600
+        ],
+        "en": [
+          1040,
+          600
+        ]
+      }
+    },
+    {
+      "no": 46,
+      "file": "46_system_page.png",
+      "chapter": "3",
+      "title_de": "Seite einer EWS-Anlage",
+      "title_en": "Page of a BHE system",
+      "shows": "The page of BHE system 1 (Edit on its card): title 'BHE system 1' with its colour; the cards Subsurface ('Shared by all BHE systems (last edited in BHE system 1)'), BHE, System configuration, Heating / cooling demand, Heat pump (greyed: 'Heat pump not available yet'), Simulation parameters (greyed: 'Not used by the optimization – see Optimization parameters', system 1 has Optimization ticked), Image documentation, Optimization parameters, Sensitivity analysis (greyed); Back and Project details.",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Subsurface",
+          "label_de": "Untergrund"
+        },
+        {
+          "n": 2,
+          "label_en": "BHE",
+          "label_de": "EWS"
+        },
+        {
+          "n": 3,
+          "label_en": "System configuration",
+          "label_de": "Anlagenkonfiguration"
+        },
+        {
+          "n": 4,
+          "label_en": "Heating / cooling demand",
+          "label_de": "Wärme-/Kältebedarf"
+        },
+        {
+          "n": 5,
+          "label_en": "Optimization parameters",
+          "label_de": "Optimierungsparameter"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 47,
+      "file": "47_key_figures.png",
+      "chapter": "12",
+      "title_de": "Kennwerte",
+      "title_en": "Key figures",
+      "shows": "The column 'Key figures' of the Simulation results as a whole (it scrolls on its own): the values of picture 25, then 'Soil values averaged over the borehole length: 120 m', the amber note on laminar flow (Re = 2126 per pipe at 0.350 kg/s per borehole; turbulent from about 2300; Rb = 0.089 m·K/W), 'Notes (9)' and the permit button 'Permit criteria: met' (green, after a click).",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Permit criteria",
+          "label_de": "Genehmigungskriterien"
+        }
+      ],
+      "size_px": {
+        "de": [
+          280,
+          700
+        ],
+        "en": [
+          280,
+          674
+        ]
+      }
+    },
+    {
+      "no": 48,
+      "file": "48_ground_temperature_change.png",
+      "chapter": "12",
+      "title_de": "Karte der Untergrundtemperatur (Änderung ΔT)",
+      "title_en": "Ground temperature map (change ΔT)",
+      "shows": "The map of picture 26 with the quantity 'Change ΔT [K]': 'Ground temperature change ΔT [K], section at z = 60 m', colour bar about 0.0 … 3.4 K (ticks 0.0 … 3.2).",
+      "callouts": [
+        {
+          "n": 1,
+          "label_en": "Temperature or change ΔT",
+          "label_de": "Temperatur oder Änderung ΔT"
+        }
+      ],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "no": 49,
+      "file": "49_optimization_finished.png",
+      "chapter": "11",
+      "title_de": "Optimierung abgeschlossen",
+      "title_en": "Optimization finished",
+      "shows": "The page of picture 23 after the run: 'Optimization converged', 'BHE system 1: 134 m, 25 boreholes (corrected from 135 m)', 'Details and notes (15)'; 'Optimal layout' L = 134.0 m; the progress charts with the grey band 'Final check'; 'Export layout (GeoJSON)' enabled.",
+      "callouts": [],
+      "size_px": {
+        "de": [
+          1440,
+          900
+        ],
+        "en": [
+          1440,
+          900
+        ]
+      }
+    }
+  ]
+}

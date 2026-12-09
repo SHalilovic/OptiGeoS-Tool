@@ -1,0 +1,298 @@
+/* Thermal demand: green + black. Layout and logic stay in Python. */
+
+QDialog#demandDialog {
+    background: @canvas;
+}
+
+QLabel#fieldLabel,
+QLabel#unitLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+QLabel#hintLabel {
+    background: transparent;
+    color: @muted;
+    font-size: 11px;
+}
+
+QLineEdit#formInput {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 13px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+QLineEdit#formInput:focus {
+    border: 1px solid @brand;
+}
+QLineEdit#formInput:disabled {
+    background: @mute-fill;
+    color: @muted-2;
+}
+QComboBox#formSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 13px;
+    min-height: 22px;
+}
+QComboBox#formSelect:focus,
+QComboBox#formSelect:on {
+    border: 1px solid @brand;
+}
+QComboBox#formSelect::drop-down {
+    border: none;
+    width: 28px;
+}
+QComboBox#formSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+QComboBox#formSelect QAbstractItemView {
+    background: @surface;
+    border: 1px solid @line;
+    outline: none;
+    selection-background-color: @brand-soft;
+    selection-color: @ink;
+}
+QLineEdit#formInput[state="warn"] {
+    border: 1px solid #CA8A04;
+    background: #FFF9C4;
+}
+QLineEdit#formInput[state="error"] {
+    border: 1px solid #DC2626;
+    background: #FFCDD2;
+}
+QLabel#fieldNote {
+    background: transparent;
+    font-size: 11px;
+}
+QLabel#fieldNote[state="warn"] { color: #854D0E; }
+QLabel#fieldNote[state="error"] { color: #DC2626; }
+
+QRadioButton#hpRadio {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QLabel#hpRadioText {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+}
+QRadioButton#hpRadio::indicator {
+    width: 16px;
+    height: 16px;
+    border: none;
+    image: url("@images/radio_off.png");
+}
+QRadioButton#hpRadio::indicator:checked {
+    image: url("@images/radio_on.png");
+}
+
+QPushButton#linkButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 12px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#linkButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+    color: @brand-ink;
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+
+QFrame#chartFrame {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+/* the load tables, and the monthly distribution of the template window (batch P1, U8) */
+QTableWidget#demandTable,
+QTableWidget#distributionTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    gridline-color: @line;
+    selection-background-color: @chip;
+    selection-color: @ink;
+}
+QTableWidget#demandTable QHeaderView::section,
+QTableWidget#distributionTable QHeaderView::section {
+    background: @canvas;
+    color: @ink;
+    border: none;
+    border-bottom: 1px solid @line;
+    border-right: 1px solid @line;
+    padding: 6px 8px;
+    font-weight: 700;
+}
+/* the template window sizes its 13 rows before the style applies: a header as high as the
+   plain one keeps every row visible without a scroll bar */
+QTableWidget#distributionTable QHeaderView::section {
+    padding: 0px 8px;
+}
+
+
+/* T2: the cards of the left column, the view bar, the load table, the import dialogs */
+QFrame#demandCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+/* the plain boxes in a card (building conversion, hot water, the table's load type) are
+   white like the card: app.qss paints every QWidget in the window colour (as hpCard) */
+QFrame#demandCard QWidget {
+    background: transparent;
+}
+QFrame#demandCard QFrame#cardRule {
+    background: @line;
+    color: @line;
+    border: none;
+    max-height: 1px;
+}
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+QLabel#sectionTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+    padding-top: 4px;
+}
+QLabel#dataLine {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+}
+QLabel#dataMuted {
+    background: transparent;
+    color: @muted;
+    font-size: 11px;
+}
+QLabel#resultLine {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+}
+QLabel#totalsLine {
+    background: transparent;
+    color: @ink-2;
+    font-size: 12px;
+}
+QLabel#totalsLine[state="warn"] { color: #854D0E; }
+QLabel#fieldLabel:disabled,
+QRadioButton#hpRadio:disabled,
+QLabel#hpRadioText:disabled {
+    color: @muted-2;
+}
+
+QPushButton#segButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line-hover;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+QPushButton#segButton:hover {
+    background: @brand-soft;
+}
+QPushButton#segButton:checked {
+    background: #E8F0DD;
+    border: 1px solid @brand;
+    color: @brand-ink;
+}
+QPushButton#segButton:disabled {
+    color: @muted-2;
+}
+QPushButton#outlineButton:disabled {
+    color: @muted-2;
+    border: 1px solid @line;
+}
+QPushButton#outlineButton::menu-indicator {
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+    right: 6px;
+}
+
+QCheckBox#hpCheck {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QCheckBox#hpCheck:disabled {
+    color: @muted-2;
+}
+QCheckBox#hpCheck::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid @brand;
+    border-radius: 4px;
+    background: @surface;
+}
+QCheckBox#hpCheck::indicator:checked {
+    image: url("@images/check.png");
+}
+QCheckBox#hpCheck::indicator:disabled {
+    border: 1px solid @line-hover;
+    background: @mute-fill;
+}
+
+QTableView#profileTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    gridline-color: @line;
+    selection-background-color: @chip;
+    selection-color: @ink;
+}
+QTableView#profileTable QHeaderView::section {
+    background: @canvas;
+    color: @ink;
+    border: none;
+    border-bottom: 1px solid @line;
+    border-right: 1px solid @line;
+    padding: 6px 8px;
+    font-weight: 700;
+}

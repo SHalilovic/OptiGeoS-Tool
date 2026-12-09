@@ -1,0 +1,19 @@
+{
+  "_comment": "Curated subsurface material thermal properties (typical VDI 4640 Blatt 2 ranges). conductivity in W/(m*K); volumetric_heat_capacity in MJ/(m**3*K). Diffusivity is derived as lambda / C by the app.",
+  "materials": {
+    "Ton": {"conductivity": 1.5, "volumetric_heat_capacity": 2.3},
+    "Schluff": {"conductivity": 1.8, "volumetric_heat_capacity": 2.4},
+    "Sand (trocken)": {"conductivity": 0.4, "volumetric_heat_capacity": 1.4},
+    "Sand (wassergesättigt)": {"conductivity": 2.4, "volumetric_heat_capacity": 2.5},
+    "Kies (trocken)": {"conductivity": 0.4, "volumetric_heat_capacity": 1.4},
+    "Kies (wassergesättigt)": {"conductivity": 1.8, "volumetric_heat_capacity": 2.4},
+    "Sandstein": {"conductivity": 2.3, "volumetric_heat_capacity": 2.1},
+    "Tonstein": {"conductivity": 2.2, "volumetric_heat_capacity": 2.3},
+    "Kalkstein": {"conductivity": 2.8, "volumetric_heat_capacity": 2.3},
+    "Mergel": {"conductivity": 2.1, "volumetric_heat_capacity": 2.3},
+    "Granit": {"conductivity": 3.2, "volumetric_heat_capacity": 2.2},
+    "Gneis": {"conductivity": 2.9, "volumetric_heat_capacity": 2.1},
+    "Basalt": {"conductivity": 1.7, "volumetric_heat_capacity": 2.6},
+    "Quarzit": {"conductivity": 6.0, "volumetric_heat_capacity": 2.1}
+  }
+}

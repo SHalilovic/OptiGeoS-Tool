@@ -1,0 +1,279 @@
+/* Bericht: green + black. Preview/export logic stays in Python. */
+
+QDialog#reportDialog {
+    background: @canvas;
+}
+
+QWidget#pageHeading {
+    background: transparent;
+    border: none;
+}
+
+QLabel#pageTitle,
+QLabel#sectionTitle {
+    background: transparent;
+    border: none;
+    color: @ink;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QLabel#sectionTitle {
+    font-size: 16px;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#hintLabel {
+    background: transparent;
+    color: @muted;
+    font-size: 11px;
+}
+
+QFrame#sideCard,
+QWidget#sideCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+/* the run reported: the current results or a scenario's stored run */
+QComboBox#versionRunSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 13px;
+    min-height: 22px;
+}
+QComboBox#versionRunSelect:focus {
+    border: 1px solid @brand;
+}
+
+/* the document: two segment buttons (Report / Short report) */
+QPushButton#segmentLeft,
+QPushButton#segmentRight {
+    background: @surface;
+    color: @ink-2;
+    border: 1px solid @line-hover;
+    padding: 4px 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#segmentLeft {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+QPushButton#segmentRight {
+    border-left: none;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+QPushButton#segmentLeft:hover,
+QPushButton#segmentRight:hover {
+    background: @brand-soft;
+}
+QPushButton#segmentLeft:checked,
+QPushButton#segmentRight:checked {
+    background: @brand;
+    color: @surface;
+    border-color: @brand;
+}
+
+/* the chapters of the document: chapters with their tables, figures and annexes */
+QTreeWidget#chapterTree {
+    background: transparent;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px;
+    font-size: 13px;
+    outline: none;
+}
+QTreeWidget#chapterTree::item {
+    padding: 2px 2px;
+}
+QTreeWidget#chapterTree::item:disabled {
+    color: @muted-2;
+}
+/* the boxes as the app's other check boxes: white with a border, a green tick when
+   ticked, greyed when locked (a required part) or disabled (its chapter unticked) */
+QTreeWidget#chapterTree::indicator {
+    width: 15px;
+    height: 15px;
+    border: 1px solid @line-hover;
+    border-radius: 4px;
+    background: @surface;
+}
+QTreeWidget#chapterTree::indicator:checked {
+    border: 1px solid @brand;
+    image: url("@images/check.png");
+}
+QTreeWidget#chapterTree::indicator:disabled {
+    background: @mute-fill;
+    border: 1px solid @line;
+}
+
+/* report details */
+QDialog#reportDetailsDialog {
+    background: @canvas;
+}
+QTabWidget#detailsTabs::pane {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 8px;
+    top: -1px;
+}
+QTabWidget#detailsTabs QTabBar::tab {
+    background: @canvas;
+    color: @ink-2;
+    border: 1px solid @line;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    padding: 6px 12px;
+    margin-right: 2px;
+    font-size: 13px;
+}
+QTabWidget#detailsTabs QTabBar::tab:selected {
+    background: @surface;
+    color: @ink;
+    font-weight: 700;
+}
+QLabel#fieldCaption {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+    font-weight: 600;
+}
+QLineEdit#detailsLine,
+QPlainTextEdit#detailsText,
+QComboBox#detailsStatus {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line-hover;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 13px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+QLineEdit#detailsLine:focus,
+QPlainTextEdit#detailsText:focus,
+QComboBox#detailsStatus:focus {
+    border: 1px solid @brand;
+}
+QTableWidget#detailsTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line-hover;
+    border-radius: 6px;
+    font-size: 13px;
+    gridline-color: @line;
+}
+
+QFrame#optionSection {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid @line;
+}
+
+QFrame#optionSectionLast {
+    background: transparent;
+    border: none;
+}
+
+QRadioButton#hpRadio {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QRadioButton#hpRadio::indicator {
+    width: 16px;
+    height: 16px;
+    border: none;
+    image: url("@images/radio_off.png");
+}
+QRadioButton#hpRadio::indicator:checked {
+    image: url("@images/radio_on.png");
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+
+QPushButton#generateButton,
+QPushButton#dialogPrimary {
+    background: @brand;
+    color: @surface;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 700;
+}
+QPushButton#generateButton:hover,
+QPushButton#dialogPrimary:hover {
+    background: @brand-dark;
+    border: 1px solid @brand-dark;
+}
+
+QPushButton#cancelButton,
+QPushButton#dialogCancel {
+    background: @surface;
+    color: @ink-2;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#cancelButton:hover,
+QPushButton#dialogCancel:hover {
+    background: @mute-fill;
+}
+
+QFrame#infoChip {
+    background: @brand-soft;
+    border: 1px solid @brand-chip-line;
+    border-radius: 10px;
+}
+QFrame#infoChip QLabel#hintLabel {
+    color: @brand-ink;
+    font-size: 12px;
+}
+
+
+/* T3: the PDF preview (report_dialog: QPdfView; its dark stage is the palette's Dark role,
+   report_print.stage_palette) and the state chip on it ("Updating the preview...") */
+QPdfView#reportPdfView {
+    border: none;
+    qproperty-pageSpacing: 12;
+}
+QLabel#previewState {
+    background: rgba(26, 29, 33, 0.85);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}

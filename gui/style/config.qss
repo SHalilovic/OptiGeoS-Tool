@@ -1,0 +1,170 @@
+/* Anlagenkonfiguration: green + black. Layout and logic stay in Python. */
+
+QDialog#configDialog,
+QDialog#configDialog QScrollArea,
+QDialog#configDialog QScrollArea > QWidget,
+QWidget#configBody {
+    background: @canvas-grey;
+}
+
+QLabel#sectionTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+/* Same text as the action buttons above it (e.g. "Edit BHE layout"). */
+QLabel#depthLabel {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QLabel#fieldLabel,
+QLabel#unitLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+QLineEdit#formInput {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 13px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+QLineEdit#formInput:focus {
+    border: 1px solid @brand;
+}
+QLineEdit#formInput[state="warn"] {
+    border: 1px solid #CA8A04;
+    background: #FFF9C4;
+}
+QLineEdit#formInput[state="error"] {
+    border: 1px solid #DC2626;
+    background: #FFCDD2;
+}
+QLabel#fieldNote {
+    background: transparent;
+    font-size: 11px;
+}
+QLabel#fieldNote[state="warn"] { color: #854D0E; }
+QLabel#fieldNote[state="error"] { color: #DC2626; }
+
+QLabel#groupTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Muted state line under the buttons of the left column (the saved start layout and
+   sensor locations); warnings in their colour.  Shown only while it has text. */
+QLabel#hintLabel {
+    background: transparent;
+    color: @muted;
+    font-size: 11px;
+}
+QLabel#hintLabel[state="warn"] { color: #854D0E; }
+
+QPushButton#mintButton {
+    background: @brand;
+    color: @surface;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 0 14px;
+    text-align: left;
+    font-weight: 600;
+}
+QPushButton#mintButton:hover {
+    background: @brand-dark;
+    border: 1px solid @brand-dark;
+}
+
+QPushButton#neutralButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 0 12px;
+    text-align: left;
+    font-weight: 600;
+}
+QPushButton#neutralButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+    color: @brand-ink;
+}
+
+QLabel#hintChip {
+     background: @warn;
+    color: @brand-ink;
+    border: 1px solid @brand-chip-line;
+    border-radius: 8px;
+    padding: 0 12px;
+    font-size: 11px;
+}
+
+QTabWidget#mapTabs::pane {
+    border: 1px solid @line;
+    border-radius: 8px;
+    background: @surface;
+    top: -1px;
+}
+QTabWidget#mapTabs QTabBar::tab {
+    background: @surface;
+    color: @ink-2;
+    border: 1px solid @line;
+    border-bottom: none;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QTabWidget#mapTabs QTabBar::tab:selected {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: 1px solid @brand;
+    border-bottom: 1px solid @brand-soft;
+}
+
+QTableWidget#configTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    gridline-color: @line;
+    selection-background-color: @chip;
+    selection-color: @ink;
+}
+QTableWidget#configTable QHeaderView::section {
+    background: @surface;
+    color: @ink;
+    border: none;
+    border-bottom: 1px solid @line;
+    border-right: 1px solid @line;
+    padding: 6px 8px;
+    font-weight: 700;
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+

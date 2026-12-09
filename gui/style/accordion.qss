@@ -1,0 +1,32 @@
+/* Reusable exclusive accordion. Load beside the screen that uses it. */
+
+QFrame#accordionItem {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QFrame#accordionItem[open="true"] {
+    border-color: @brand-chip-line;
+}
+
+QWidget#accordionHeader {
+    background: transparent;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+QLabel#accordionChevron,
+QLabel#accordionTitle {
+    background: transparent;
+}
+
+QLabel#accordionTitle {
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QWidget#accordionBody {
+    background: transparent;
+}

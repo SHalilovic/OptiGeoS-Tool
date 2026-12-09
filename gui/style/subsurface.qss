@@ -1,0 +1,249 @@
+/* Untergrund dialog: green + black cards. Logic stays in the Python file. */
+
+QDialog#subsurfaceDialog {
+    background: @canvas;
+}
+
+QFrame#hpCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QWidget#profileCanvas {
+    background: @surface;
+    border: none;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#fieldLabel,
+QLabel#unitLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+QLineEdit#formInput,
+QLineEdit#libSearch {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 13px;
+    min-height: 22px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+QLineEdit#formInput:hover,
+QLineEdit#libSearch:hover {
+    border: 1px solid @line-hover;
+}
+QLineEdit#formInput:focus,
+QLineEdit#libSearch:focus {
+    border: 1px solid @brand;
+}
+QLineEdit#formInput[state="warn"] {
+    border: 1px solid #CA8A04;
+    background: #FFF9C4;
+}
+QLineEdit#formInput[state="error"] {
+    border: 1px solid #DC2626;
+    background: #FFCDD2;
+}
+QLabel#fieldNote {
+    background: transparent;
+    font-size: 11px;
+}
+QLabel#fieldNote[state="warn"] { color: #854D0E; }
+QLabel#fieldNote[state="error"] { color: #DC2626; }
+
+QComboBox#formSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    min-height: 20px;
+}
+QComboBox#formSelect:hover,
+QComboBox#formSelect:focus,
+QComboBox#formSelect:on {
+    border: 1px solid @line;
+}
+/* a layer without conductivity / heat capacity (after the hover rules: stays red) */
+QComboBox#formSelect[state="error"] {
+    border: 1px solid #DC2626;
+}
+/* a layer with an unusual conductivity / heat capacity (plausibility note, not blocking) */
+QComboBox#formSelect[state="warn"] {
+    border: 1px solid #CA8A04;
+    background: #FFF9C4;
+}
+QComboBox#formSelect::drop-down {
+    border: none;
+    width: 22px;
+}
+QComboBox#formSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+QComboBox#formSelect QAbstractItemView {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 0;
+    padding: 0;
+    outline: none;
+    selection-background-color: @brand-soft;
+    selection-color: @ink;
+}
+QComboBox#formSelect QAbstractItemView::item {
+    border: 1px solid transparent;
+    padding: 6px 10px;
+}
+QComboBox#formSelect QAbstractItemView::item:selected {
+    border: 1px solid @brand;
+    background: @brand-soft;
+    color: @ink;
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @brand-ink;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    background: @brand-soft;
+}
+
+QPushButton#libItem {
+    background: transparent;
+    color: transparent;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 0;
+    font-size: 13px;
+    text-align: left;
+}
+QPushButton#libItem:hover {
+    background: transparent;
+    border: 1px solid @line-hover;
+}
+QPushButton#libItem:checked {
+    background: @brand-soft;
+    border: 1px solid @brand;
+    color: transparent;
+}
+QLabel#libItemText {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+QPushButton#libItem:checked QLabel#libItemText {
+    color: @brand-ink;
+}
+/* the user's own materials (not supplied with the program): italic, a small "own" tag */
+QPushButton#libItem[own="true"] QLabel#libItemText {
+    font-style: italic;
+}
+QLabel#libOwnTag {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: 1px solid @brand;
+    border-radius: 6px;
+    padding: 0 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:disabled {
+    background: @surface;
+    color: @muted;
+    border: 1px solid @line;
+}
+
+/* "Include groundwater flow": a clearly visible box (PE-17); no grey strip behind it */
+QCheckBox#gwCheck {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QCheckBox#gwCheck::indicator {
+    width: 18px;
+    height: 18px;
+    border: 2px solid @brand;
+    border-radius: 4px;
+    background: @surface;
+}
+QCheckBox#gwCheck::indicator:hover {
+    background: @brand-soft;
+}
+QCheckBox#gwCheck::indicator:checked {
+    image: url("@images/check.png");
+}
+QWidget#gwFlow {
+    background: transparent;
+}
+QLabel#compassLabel {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QScrollArea#libScroll,
+QScrollArea#libScroll > QWidget > QWidget,
+QWidget#libList {
+    background: transparent;
+    border: none;
+}
+
+QLabel#mutedHint {
+    background: transparent;
+    color: @muted;
+    font-size: 11px;
+}
+
+QLabel#gradientLabel {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+QLabel#effectiveLabel {
+    background: @brand-soft;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+
+QTableWidget#dataTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    gridline-color: @line;
+}
+QTableWidget#dataTable QHeaderView::section {
+    background: @canvas;
+    color: @ink;
+    border: none;
+    border-bottom: 1px solid @line;
+    padding: 8px;
+    font-weight: 600;
+}

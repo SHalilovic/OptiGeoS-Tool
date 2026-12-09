@@ -1,0 +1,236 @@
+/* Optimierung – Durchführung: green + black. Run logic stays in Python. */
+
+QDialog#optRunDialog,
+QDialog#runNotesDialog {
+    background: @canvas;
+}
+
+QWidget#pageHeading {
+    background: transparent;
+    border: none;
+}
+
+QLabel#pageTitle {
+    background: transparent;
+    border: none;
+    color: @ink;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QLabel#pageSubtitle {
+    background: transparent;
+    color: @muted;
+    font-size: 13px;
+}
+
+QLabel#cardTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#kpiLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+}
+
+QLabel#kpiValue {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+QLabel#fieldLabel {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+
+QLabel#hintLabel {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+/* while the run goes on: the turning circle and its line */
+QFrame#runIndicator {
+    background: @brand-wash;
+    border: 1px solid @brand-mid;
+    border-radius: 10px;
+}
+
+QLabel#runningLabel {
+    background: transparent;
+    color: @brand-ink;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* when the run has ended: the short result (state: ok / partial / limits / cancelled / error) */
+QFrame#resultCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 10px;
+}
+QFrame#resultCard[state="ok"] {
+    background: @ok-wash;
+    border: 1px solid @ok-fill;
+}
+QFrame#resultCard[state="partial"] {
+    background: @warn-pale;
+    border: 1px solid @warn-gold;
+}
+QFrame#resultCard[state="limits"],
+QFrame#resultCard[state="error"] {
+    background: @danger-bg;
+    border: 1px solid @danger-line;
+}
+
+QLabel#resultHeadline {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 800;
+}
+QLabel#resultHeadline[state="ok"] {
+    color: @ok-text;
+}
+QLabel#resultHeadline[state="partial"] {
+    color: @warn-text;
+}
+QLabel#resultHeadline[state="limits"],
+QLabel#resultHeadline[state="error"] {
+    color: @danger-dark;
+}
+
+QLabel#resultReason {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QLabel#resultLengths {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+
+/* the result in the "Details and notes" window */
+QLabel#resultText {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+
+QLabel#warnLabel {
+    background: transparent;
+    color: @warn-text;
+    font-size: 11px;
+}
+
+QFrame#sideCard,
+QWidget#sideCard,
+QFrame#plotCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QGroupBox#infoGroup {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+    margin-top: 10px;
+    padding-top: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: @ink;
+}
+QGroupBox#infoGroup::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 6px;
+}
+
+QTableWidget#layoutTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    gridline-color: @line;
+}
+QTableWidget#layoutTable QHeaderView::section {
+    background: @brand-soft;
+    color: @brand-ink;
+    border: none;
+    border-bottom: 1px solid @line;
+    padding: 6px 8px;
+    font-weight: 700;
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+    color: @brand-ink;
+}
+QPushButton#outlineButton:disabled {
+    color: @muted-2;
+    border: 1px solid @line;
+}
+
+QComboBox#systemSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QComboBox#systemSelect:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+QComboBox#systemSelect::drop-down {
+    border: none;
+    background: transparent;
+    width: 24px;
+}
+QComboBox#systemSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+
+QPushButton#exportButton {
+    background: @kpi;
+    color: @brand-ink;
+    border: 1px solid @brand-mid;
+    border-radius: 8px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#exportButton:hover {
+    background: @kpi-hot;
+    border: 1px solid @brand;
+}
+QPushButton#exportButton:disabled {
+    background: @mute-fill;
+    color: @muted-2;
+    border: 1px solid @line;
+}
+

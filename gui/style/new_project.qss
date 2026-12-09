@@ -1,0 +1,175 @@
+/* New-project dialog: rounded card, form fields, footer. */
+
+QFrame#dialogCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 16px;
+}
+
+QWidget#dialogTitleBar {
+    background: @canvas;
+    border-bottom: 1px solid @line;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+QLabel#dialogTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+QLabel#dialogTitleIcon {
+    background: transparent;
+}
+
+QToolButton#dialogClose {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+QToolButton#dialogClose:hover {
+    background: @line;
+}
+
+QWidget#dialogBody,
+QWidget#formSection,
+QScrollArea#dialogScroll,
+QScrollArea#dialogScroll > QWidget > QWidget {
+    background: @surface;
+}
+
+QLabel#sectionTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#sectionHint {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QLabel#fieldLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* read-only value of the Project details view */
+QLabel#fieldValue {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+}
+
+QLineEdit#formInput,
+QTextEdit#formArea {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+
+QLineEdit#formInput {
+    min-height: 22px;
+}
+
+QLineEdit#formInput:focus,
+QTextEdit#formArea:focus {
+    border: 1px solid @brand;
+}
+
+QComboBox#formSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13px;
+    min-height: 22px;
+}
+
+QComboBox#formSelect:hover,
+QComboBox#formSelect:focus,
+QComboBox#formSelect:on {
+    border: 1px solid @line;
+}
+
+QComboBox#formSelect::drop-down {
+    border: none;
+    width: 30px;
+}
+
+QComboBox#formSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+
+QComboBox#formSelect QAbstractItemView {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 0;
+    padding: 0;
+    outline: none;
+    selection-background-color: @brand-soft;
+    selection-color: @ink;
+}
+
+QComboBox#formSelect QAbstractItemView::item {
+    border: 1px solid transparent;
+    padding: 6px 10px;
+}
+
+QComboBox#formSelect QAbstractItemView::item:selected {
+    border: 1px solid @brand;
+    background: @brand-soft;
+    color: @ink;
+}
+
+QCheckBox#formCheck {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+    spacing: 8px;
+}
+
+QCheckBox#formCheck::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid @line-hover;
+    border-radius: 4px;
+    background: @surface;
+}
+
+QCheckBox#formCheck::indicator:hover {
+    border: 1px solid @brand;
+}
+
+QCheckBox#formCheck::indicator:checked {
+    border: 1px solid @brand;
+    image: url("@images/check.png");
+}
+
+QWidget#dialogFooter {
+    background: @canvas;
+    border-top: 1px solid @line;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+QPushButton#dialogPrimary:pressed {
+    background: @brand-ink;
+    border: 1px solid @brand-ink;
+}

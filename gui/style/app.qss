@@ -1,0 +1,97 @@
+/* OptiGeoS global chrome. Button variants live in buttons.qss. */
+
+QWidget {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+    background-color: @canvas-old;
+    color: @black;
+}
+
+QGroupBox {
+    border: 1px solid @ink-3;
+    margin-top: 1.5ex;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    font-size: 20px;
+}
+
+QLineEdit {
+    background-color: @surface;
+    border: 1px solid @black;
+    padding: 4px;
+    min-height: 20px;
+}
+
+QComboBox {
+    background-color: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    padding: 4px 8px;
+    min-height: 20px;
+}
+
+QComboBox:hover,
+QComboBox:focus,
+QComboBox:on {
+    border: 1px solid @line;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+QComboBox QAbstractItemView {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 0;
+    padding: 0;
+    outline: none;
+    selection-background-color: @brand-soft;
+    selection-color: @ink;
+}
+
+QComboBox QAbstractItemView::item {
+    border: 1px solid transparent;
+    padding: 6px 10px;
+}
+
+QComboBox QAbstractItemView::item:selected {
+    border: 1px solid @brand;
+    background: @brand-soft;
+    color: @ink;
+}
+
+QComboBoxPrivateContainer {
+    border: 1px solid @line;
+    background: @surface;
+}
+
+QLabel#headerText,
+QLabel#columnHeader {
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}
+
+QLabel#hintChip {
+    background-color: @warn;
+    border: 1px solid @warn-gold;
+    border-radius: 6px;
+    padding: 0 12px;
+    font-size: 11px;
+}
+
+QToolButton#settingsMenuButton,
+QToolButton#libraryMenuButton {
+    border: none;
+    background: transparent;
+    padding: 4px 8px;
+}

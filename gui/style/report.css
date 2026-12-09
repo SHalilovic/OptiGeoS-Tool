@@ -1,0 +1,323 @@
+/* Report document. Inlined into the HTML <style> tag.
+   Rules after the @preview marker are for the dialog preview only. */
+
+.ogs-report {
+    --ogs-ink: #1A1D21;
+    --ogs-muted: #5C6672;
+    --ogs-line: #C9D0D9;
+    --ogs-head: #F0F2F5;
+    --ogs-row: #FAFBFC;
+    --ogs-pass: #2E7D32;
+    --ogs-fail: #C62828;
+    --ogs-na: #8A93A0;
+    --ogs-note-bg: #FFF8E1;
+    --ogs-note-edge: #E6A700;
+    --ogs-todo: #B26A00;
+    --ogs-recommended: #EEF4E2;
+    --ogs-validity-bg: #F3F6EC;
+    --ogs-validity-edge: #3E6313;
+    --ogs-font: "Segoe UI", Arial, sans-serif;
+    --ogs-text: 10.5pt;
+    --ogs-small: 9.5pt;
+    --ogs-caption: 8.5pt;
+    font-family: var(--ogs-font);
+    font-size: var(--ogs-text);
+    color: var(--ogs-ink);
+    line-height: 1.45;
+    margin: 0;
+    /* a word longer than its cell breaks rather than widening the page */
+    overflow-wrap: break-word;
+}
+
+/* The page rule (A4, the margins, the running footer) is written by
+   gui/core/report_layout.page_css; report_builder.document_css adds it. */
+
+/* Headings */
+.ogs-report h1 {
+    font-size: 20pt;
+    margin: 0 0 2mm 0;
+}
+
+.ogs-report h2 {
+    font-size: 13pt;
+    margin: 7mm 0 2mm 0;
+    padding-bottom: 1mm;
+    border-bottom: 1px solid var(--ogs-line);
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+.ogs-report h3 {
+    font-size: 11pt;
+    margin: 4mm 0 1.5mm 0;
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+/* A line that names the table below it stays on its page */
+.ogs-report .keep-next {
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+.ogs-report p {
+    margin: 0 0 2mm 0;
+}
+
+.ogs-report .titlebar {
+    border-bottom: 2px solid var(--ogs-ink);
+    padding-bottom: 3mm;
+    margin-bottom: 5mm;
+}
+
+.ogs-report .sub {
+    color: var(--ogs-muted);
+    font-size: 10pt;
+    margin-bottom: 4mm;
+}
+
+/* Tables */
+.ogs-report table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 2mm 0 3mm 0;
+    font-size: var(--ogs-small);
+    /* long tables may break between rows; the header row repeats */
+    page-break-inside: auto;
+    break-inside: auto;
+}
+
+/* A short table (report_layout.KEEP_ROWS rows), the title and the release table
+   stay on one page */
+.ogs-report table.keep {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.ogs-report tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.ogs-report thead {
+    display: table-header-group;
+}
+
+.ogs-report th,
+.ogs-report td {
+    border: 1px solid var(--ogs-line);
+    padding: 1.4mm 2mm;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: break-word;
+}
+
+/* The font steps of report_layout.fit_tables: compact padding at 8.5 / 7.5 pt; words
+   broken anywhere only when nothing else fits */
+.ogs-report table.compact th,
+.ogs-report table.compact td {
+    padding: 1mm 1.2mm;
+}
+
+.ogs-report table.breakall th,
+.ogs-report table.breakall td {
+    overflow-wrap: anywhere;
+}
+
+.ogs-report th {
+    background: var(--ogs-head);
+    font-weight: 600;
+}
+
+.ogs-report tbody tr:nth-child(even) td {
+    background: var(--ogs-row);
+}
+
+/* Figures: a figure and its caption are never split by a page break */
+.ogs-report figure {
+    margin: 3mm 0 5mm 0;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    text-align: center;
+}
+
+.ogs-report img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Charts are shown at their own width in mm (their fonts in pt as drawn) */
+.ogs-report figure.chart img {
+    display: block;
+    margin: 0 auto;
+}
+
+.ogs-report .cap {
+    font-size: var(--ogs-caption);
+    color: var(--ogs-muted);
+    margin-top: 1.5mm;
+}
+
+/* Photos and plans: a portrait photo stays on one page with its caption */
+.ogs-report figure.photo img {
+    max-height: 120mm;
+    border: 1px solid var(--ogs-line);
+}
+
+/* Status and notes */
+.ogs-report .muted {
+    color: var(--ogs-muted);
+    font-style: italic;
+}
+
+.ogs-report .pass {
+    color: var(--ogs-pass);
+    font-weight: 600;
+}
+
+.ogs-report .fail {
+    color: var(--ogs-fail);
+    font-weight: 600;
+}
+
+.ogs-report .na {
+    color: var(--ogs-na);
+}
+
+.ogs-report .note {
+    background: var(--ogs-note-bg);
+    border-left: 3px solid var(--ogs-note-edge);
+    padding: 2mm 3mm;
+    margin: 3mm 0;
+    font-size: var(--ogs-small);
+}
+
+/* Batch T2: the Bericht and the Kurzbericht (gui/core/report_document.py) */
+.ogs-report .company {
+    font-size: 11pt;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    margin-bottom: 2mm;
+}
+
+/* the project partner's table under the title: Firma | Version | Stand | Status */
+.ogs-report table.titletable {
+    margin: 0 0 4mm 0;
+}
+
+.ogs-report table.titletable td {
+    font-weight: 600;
+}
+
+/* Table captions above, figure captions below; numbered by the writer */
+.ogs-report .tcap {
+    font-size: var(--ogs-caption);
+    color: var(--ogs-muted);
+    margin: 3mm 0 0 0;
+}
+
+/* A text the report details still need: a marked gap in a draft */
+.ogs-report .todo {
+    color: var(--ogs-todo);
+    font-style: italic;
+}
+
+/* The recommended variant in the variant tables (a row, or a column of the transposed
+   variant table) */
+.ogs-report tr.recommended td {
+    font-weight: 600;
+    background: var(--ogs-recommended) !important;
+}
+
+.ogs-report td.recommended,
+.ogs-report th.recommended {
+    font-weight: 600;
+    background: var(--ogs-recommended) !important;
+}
+
+/* A BHE system's rows in a table of several systems: its name on a shaded row */
+.ogs-report tr.group th {
+    background: var(--ogs-head);
+    font-weight: 700;
+}
+
+/* The validity conditions: a box of their own */
+.ogs-report .validity {
+    border: 1px solid var(--ogs-validity-edge);
+    border-left: 4px solid var(--ogs-validity-edge);
+    background: var(--ogs-validity-bg);
+    padding: 2mm 4mm 1mm 4mm;
+    margin: 3mm 0 4mm 0;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.ogs-report .validity .vtitle {
+    font-weight: 700;
+    margin-bottom: 1mm;
+}
+
+/* The validity conditions of several BHE systems: one paragraph per system */
+.ogs-report .validity p.vsys {
+    margin: 1mm 0 0 0;
+}
+
+.ogs-report .validity ul,
+.ogs-report ul.notes {
+    margin: 0 0 1mm 0;
+    padding-left: 5mm;
+}
+
+.ogs-report ul.notes {
+    font-size: var(--ogs-small);
+    color: var(--ogs-muted);
+}
+
+/* The release of the Kurzbericht: room for the signatures */
+.ogs-report table.release td {
+    height: 7mm;
+    vertical-align: bottom;
+}
+
+.ogs-report table.release td:first-child {
+    font-weight: 600;
+    width: 22%;
+}
+
+/* The annexes of the Bericht start on a new page */
+.ogs-report h2.annex-start {
+    page-break-before: always;
+    break-before: page;
+}
+
+/* Footer */
+.ogs-report footer {
+    margin-top: 8mm;
+    padding-top: 2mm;
+    border-top: 1px solid var(--ogs-line);
+    font-size: var(--ogs-caption);
+    color: var(--ogs-muted);
+}
+
+/* @preview */
+html,
+body {
+    background: #3A3F46 !important;
+}
+
+body {
+    padding: 20px 12px 36px 12px !important;
+}
+
+.ogs-preview-page {
+    --ogs-stage: #3A3F46;
+    --ogs-sheet: #FFFFFF;
+    width: min(210mm, 100%);
+    max-width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    background: var(--ogs-sheet);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.38);
+    padding: 18mm 16mm 20mm 16mm;
+    box-sizing: border-box;
+}

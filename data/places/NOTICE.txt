@@ -1,0 +1,24 @@
+Offline list of towns and postal codes (Germany, Austria, Switzerland)
+=====================================================================
+
+places_dach.tsv.gz and postal_dach.tsv.gz are made from GeoNames data by
+scripts/build_places.py (2026-11-25).  The Project location window uses them for the
+suggestions while typing and for the search without an internet connection
+(gui/core/places.py).
+
+Source: GeoNames, https://www.geonames.org (data of 2026-11-25)
+    https://download.geonames.org/export/dump/DE.zip, AT.zip, CH.zip
+    https://download.geonames.org/export/dump/alternatenames/DE.zip, AT.zip, CH.zip
+    https://download.geonames.org/export/zip/DE.zip, AT.zip, CH.zip
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0),
+    https://creativecommons.org/licenses/by/4.0/
+
+Changes made: filtered to the populated places (feature class P without historical,
+abandoned and destroyed places and religious centres) and the postal codes of DE, AT and
+CH (without the rows of large customers and post office boxes that name no place); names
+limited to German, English, French, Italian, Romansh, Swiss German, Bavarian and
+abbreviations; the German states given their German names; names folded into search keys
+(lower case, without accents, umlauts also as ae/oe/ue); coordinates rounded (places 5,
+postal codes 4 decimals); reformatted as tab-separated text.
+
+116,443 places, 39,303 postal code rows.

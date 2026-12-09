@@ -1,0 +1,129 @@
+/* Original OptiGeoS button colors. One object name per look. */
+
+QPushButton#actionButton {
+    background-color: @select;
+    border: 1px solid @black;
+    padding: 6px 20px;
+    color: @black;
+}
+QPushButton#actionButton:hover {
+    background-color: @ok-mid-3;
+}
+
+QPushButton#cancelButton {
+    background-color: @idle-4;
+    border: 1px solid @black;
+    padding: 6px 20px;
+}
+
+QPushButton#backButton {
+    background-color: @idle-4;
+    border: 1px solid @black;
+    border-radius: 6px;
+    padding: 6px 16px;
+}
+QPushButton#backButton:hover {
+    background-color: @idle-2;
+}
+
+QPushButton#mintButton {
+    background-color: @select;
+    border: 1px solid @ok-legacy;
+    border-radius: 6px;
+    padding: 0 12px;
+    text-align: left;
+}
+QPushButton#mintButton:hover {
+    background-color: @ok-mid-4;
+}
+
+QPushButton#neutralButton {
+    background-color: @idle-5;
+    border: 1px solid @idle;
+    border-radius: 6px;
+    padding: 0 12px;
+    text-align: left;
+}
+QPushButton#neutralButton:hover {
+    background-color: @idle-3;
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    border: 1px solid @line-cool;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+QPushButton#outlineButton:hover {
+    background: @canvas-cool;
+}
+
+QPushButton#qgisButton {
+    background-color: @select;
+    border: 1px solid @ok-mid-2;
+    padding: 6px 12px;
+    min-height: 28px;
+}
+
+QPushButton#exportButton {
+    background-color: @select;
+    border: 1px solid @select;
+    border-radius: 4px;
+    color: @brand-teal-dark;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton#exportButton:hover,
+QPushButton#exportButton:pressed {
+    background-color: @select;
+}
+
+QPushButton#generateButton {
+    background-color: @select;
+    border: 1px solid @ok-text;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: @brand-forest;
+}
+QPushButton#generateButton:hover {
+    background-color: @ok-mid-4;
+}
+QPushButton#generateButton:pressed {
+    background-color: @ok-mid;
+}
+
+QPushButton#workflowButton {
+    background-color: @idle-4;
+    border: 1px solid @black;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+QPushButton#workflowButton[done="true"] {
+    background-color: @select;
+}
+
+QPushButton#permitButton {
+    background-color: @idle-4;
+    border: 1px solid @black;
+    padding: 10px;
+}
+QPushButton#permitButton[state="pass"] {
+    background-color: @select;
+}
+QPushButton#permitButton[state="fail"] {
+    background-color: @error-mid;
+}
+
+QPushButton#linkButton {
+    background-color: transparent;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    color: @ink-3;
+    padding: 5px 0px;
+}
+QPushButton#linkButton:hover {
+    text-decoration: underline;
+    color: @black;
+}

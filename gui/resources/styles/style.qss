@@ -1,0 +1,65 @@
+/* OptiGeoS Global Stylesheet based on Mockups */
+
+QWidget {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+    background-color: #F4F5F5; /* Light gray background from mockups */
+    color: #000000;
+}
+
+/* Big bounding boxes around sections */
+QGroupBox {
+    border: 1px solid #333333;
+    margin-top: 1.5ex;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    font-size: 20px;
+}
+
+/* Standard Inputs */
+QLineEdit, QComboBox {
+    background-color: #FFFFFF;
+    border: 1px solid #000000;
+    padding: 4px;
+    min-height: 20px;
+}
+
+/* The distinct Mint-Green Action Buttons (Berechnung, Speichern, etc.) */
+QPushButton#actionButton {
+    background-color: #A2E4B8; /* Mint green */
+    border: 1px solid #000000;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #000000;
+}
+
+QPushButton#actionButton:hover {
+    background-color: #8DDBA6;
+}
+
+/* Plain text links for the Start Page */
+QPushButton#linkButton {
+    background-color: transparent;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    color: #333333;
+    padding: 5px 0px;
+}
+
+QPushButton#linkButton:hover {
+    color: #000000;
+}
+
+/* Section Headers inside windows */
+QLabel#headerText {
+    font-size: 20px;
+    font-weight: normal;
+}

@@ -1,0 +1,100 @@
+/* Projektübersicht: intro, section cards, OK / Hinweis badges. */
+
+QLabel#summaryIntro {
+    background: @ok-mint;
+    color: @ink-2;
+    border: 1px solid @ok-fill;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 13px;
+}
+
+QLabel#summaryPlant {
+    background: transparent;
+    color: @ink;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+QLabel#summaryMode {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QFrame#summaryCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QLabel#summaryTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLabel#summaryLabel {
+    background: transparent;
+    color: @muted;
+    font-size: 13px;
+}
+
+QLabel#summaryValue {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QLabel#summaryIssue {
+    background: transparent;
+    color: @warn-text;
+    font-size: 12px;
+}
+
+/* a note that blocks the calculation */
+QLabel#summaryIssue[state="block"] {
+    color: @danger-dark;
+    font-weight: 600;
+}
+
+QLabel#summaryBadge {
+    border-radius: 10px;
+    padding: 3px 10px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QLabel#summaryBadge[state="ok"] {
+    background: @ok-wash;
+    color: @ok-text;
+}
+
+QLabel#summaryBadge[state="warn"] {
+    background: @warn-pale;
+    color: @warn-text;
+}
+
+QLabel#summaryEmpty {
+    background: transparent;
+    color: @muted;
+    font-size: 13px;
+}
+
+/* the button of a section that opens its window (ID 163) */
+QPushButton#summaryOpen {
+    background: @surface;
+    color: @brand;
+    border: 1px solid @brand-chip-line;
+    border-radius: 8px;
+    padding: 3px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#summaryOpen:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}

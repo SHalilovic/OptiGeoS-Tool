@@ -1,0 +1,73 @@
+/* Shared page chrome. Screen QSS may override title size, hover, or footer padding. */
+
+QPushButton#backPill {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 10px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+}
+QPushButton#backPill:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+
+QPushButton#detailsButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 10px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#detailsButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+    color: @brand-ink;
+}
+
+QLabel#pageTitle {
+    background: transparent;
+    border: none;
+    color: @ink;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+QLabel#pageSubtitle {
+    background: transparent;
+    border: none;
+    color: @muted;
+    font-size: 13px;
+}
+
+QPushButton#dialogCancel {
+    background: @surface;
+    color: @ink-2;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#dialogCancel:hover {
+    background: @mute-fill;
+}
+
+QPushButton#dialogPrimary {
+    background: @brand;
+    color: @surface;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+QPushButton#dialogPrimary:hover {
+    background: @brand-dark;
+    border: 1px solid @brand-dark;
+}

@@ -1,0 +1,336 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66719037683253,
+     48.261461013295005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-2"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.667595188416264,
+     48.261461013295005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-3"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668,
+     48.261461013295005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-4"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668404811583734,
+     48.261461013295005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-5"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66880962316747,
+     48.261461013295005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-6"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66719037683253,
+     48.2617305066475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-7"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.667595188416264,
+     48.2617305066475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-8"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668,
+     48.2617305066475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-9"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668404811583734,
+     48.2617305066475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66880962316747,
+     48.2617305066475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66719037683253,
+     48.262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.667595188416264,
+     48.262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-13"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668,
+     48.262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-14"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668404811583734,
+     48.262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-15"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66880962316747,
+     48.262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-16"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66719037683253,
+     48.2622694933525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-17"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.667595188416264,
+     48.2622694933525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-18"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668,
+     48.2622694933525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-19"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668404811583734,
+     48.2622694933525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-20"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66880962316747,
+     48.2622694933525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-21"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66719037683253,
+     48.262538986704996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-22"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.667595188416264,
+     48.262538986704996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-23"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668,
+     48.262538986704996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-24"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.668404811583734,
+     48.262538986704996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BHE-25"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66880962316747,
+     48.262538986704996
+    ]
+   }
+  }
+ ]
+}

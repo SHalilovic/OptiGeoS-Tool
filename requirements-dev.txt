@@ -1,0 +1,17 @@
+# OptiGeoS BHE Planning Tool: tools for the code checks (developers only)
+#
+#   python -m pip install -r requirements-dev.txt
+#   python scripts/code_review.py
+#
+# Minimum versions; the settings are in pyproject.toml and .flake8.
+# The app packages are needed too: pylint imports the app modules.
+
+-r requirements.txt
+
+black>=24.10            # formatter, run with --check; target-version py313
+flake8>=7.1             # style
+pylint>=3.3             # static analysis
+bandit>=1.8             # security checks
+
+# not an app dependency:
+ghetool==2.4.1          # only for test/checks/ghetool_reference_check.py

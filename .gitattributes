@@ -1,0 +1,4 @@
+# Bundled web libraries of the maps (scripts/fetch_web_assets.py checks their SHA-256)
+# and the GeoNames place lists: kept byte for byte, no line-ending conversion
+gui/resources/web/** -text
+data/places/*.gz binary

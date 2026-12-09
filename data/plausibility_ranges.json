@@ -1,0 +1,204 @@
+{
+  "about": [
+    "Typical ranges for the plausibility warnings (batch 10, to-do ID 178), read by gui/core/plausibility.py.",
+    "A value outside its range is marked yellow with a note in its form and listed in the project summary as a note.",
+    "A warning never blocks saving or a calculation. The hard limits that refuse a value (library limits, temperature limits) are separate and unchanged.",
+    "Edit 'min' / 'max' here (null: no bound on that side). Units as in 'unit'. Each entry names its source; 'comment' explains the choice.",
+    "The values are not calculation inputs: changing this file changes no result."
+  ],
+  "status": "Draft of 2026-11-22, compiled from VDI 4640 and usual practice. To be reviewed by the project partner.",
+  "ranges": {
+    "soil_lambda": {
+      "what": "Thermal conductivity λ of each subsurface layer",
+      "unit": "W/(m·K)",
+      "min": 0.2,
+      "max": 6.6,
+      "source": "VDI 4640 Blatt 1, table of rock properties: the ranges of the rock and loose-rock rows shipped in the material library (database/materials_seed.py), from peat 0.2 to quartzite 6.6.",
+      "comment": "Outside every rock and loose-rock range of the table. The 'other materials' rows (air 0.02, steel 60) are outside on purpose: they are no ground layer."
+    },
+    "soil_cv": {
+      "what": "Volumetric heat capacity cᵥ of each subsurface layer",
+      "unit": "MJ/(m³·K)",
+      "min": 0.5,
+      "max": 3.8,
+      "source": "VDI 4640 Blatt 1, table of rock properties: the ranges of the rock and loose-rock rows of the material library, from peat 0.5 to peat 3.8 (water-saturated clay/silt up to 3.4).",
+      "comment": "Values in J/(m³·K) or kJ/(m³·K) instead of MJ/(m³·K) fall outside and are caught."
+    },
+    "grout_lambda": {
+      "what": "Thermal conductivity of the grout",
+      "unit": "W/(m·K)",
+      "min": 0.5,
+      "max": 2.6,
+      "source": "Usual practice and manufacturers' data sheets: bentonite-cement grouts about 0.6-0.8, thermally enhanced grouts about 1.6-2.4 W/(m·K); VDI 4640 Blatt 1 lists bentonite with 0.5-0.8 W/(m·K).",
+      "comment": "The library refuses values outside 0.1-5.0 W/(m·K) (db_manager.GROUT_LIMITS); this range is the narrower typical one."
+    },
+    "grout_cp": {
+      "what": "Specific heat capacity of the grout",
+      "unit": "J/(kg·K)",
+      "min": 700,
+      "max": 2000,
+      "source": "Usual practice and manufacturers' data sheets (hardened grouts about 800-1500 J/(kg·K)).",
+      "comment": "The supplied grouts have 1000-1200 J/(kg·K)."
+    },
+    "grout_density": {
+      "what": "Density of the grout",
+      "unit": "kg/m³",
+      "min": 1200,
+      "max": 2200,
+      "source": "Usual practice and manufacturers' data sheets (suspensions about 1.3-2.0 g/cm³).",
+      "comment": "The supplied grouts have 1500-1800 kg/m³."
+    },
+    "fluid_lambda": {
+      "what": "Thermal conductivity of the heat carrier fluid",
+      "unit": "W/(m·K)",
+      "min": 0.35,
+      "max": 0.65,
+      "source": "Property tables of water and water-glycol mixtures (water about 0.58-0.60, 25-40 % glycol about 0.40-0.50 W/(m·K)).",
+      "comment": "The supplied fluids have 0.45-0.6 W/(m·K)."
+    },
+    "fluid_cp": {
+      "what": "Specific heat capacity of the heat carrier fluid",
+      "unit": "J/(kg·K)",
+      "min": 3300,
+      "max": 4250,
+      "source": "Property tables of water (about 4190 J/(kg·K)) and water-glycol or water-ethanol mixtures used in BHEs (about 3500-4000 J/(kg·K)).",
+      "comment": "Values in kJ/(kg·K) are refused by the library limits already."
+    },
+    "fluid_density": {
+      "what": "Density of the heat carrier fluid",
+      "unit": "kg/m³",
+      "min": 960,
+      "max": 1100,
+      "source": "Property tables of water, water-glycol (up to about 1060 kg/m³ at 0 °C) and water-ethanol mixtures (about 970 kg/m³).",
+      "comment": "Salt brines (for example potassium carbonate) are denser and would be marked."
+    },
+    "fluid_viscosity": {
+      "what": "Dynamic viscosity of the heat carrier fluid",
+      "unit": "mPa·s",
+      "min": 0.5,
+      "max": 15,
+      "source": "Property tables: water about 1.0-1.8 mPa·s at 0-20 °C, 25-30 % glycol about 3-10 mPa·s at -5 to 5 °C.",
+      "comment": "A library value in Pa·s (below 0.1) is read as Pa·s and converted, as in the calculation."
+    },
+    "flow_per_borehole": {
+      "what": "Volume flow per borehole",
+      "unit": "m³/h",
+      "min": 0.5,
+      "max": 4.0,
+      "source": "Usual practice for single- and double-U BHEs with 32-40 mm pipes (about 1-3 m³/h per borehole, turbulent flow).",
+      "comment": "Checked per borehole for every flow option (a flow per borehole field is divided by the number of boreholes)."
+    },
+    "borehole_depth": {
+      "what": "Borehole depth (system configuration; min. and max. depth of the optimization)",
+      "unit": "m",
+      "min": 30,
+      "max": 400,
+      "source": "VDI 4640 Blatt 2 covers BHEs down to 400 m; BHEs shorter than about 30 m are rare (usual practice 40-200 m).",
+      "comment": "Deeper systems are no longer shallow geothermal energy."
+    },
+    "d_min": {
+      "what": "BHE distance: min. distance between boreholes (d_min)",
+      "unit": "m",
+      "min": 5,
+      "max": 20,
+      "source": "VDI 4640 Blatt 2: at least 5 m between BHEs up to 50 m deep and 6 m for deeper ones; usual layouts 5-10 m.",
+      "comment": "The bound is the 5 m of shallow BHEs; the project partner may raise it to 6 m (the tool's default for new systems)."
+    },
+    "boundary_distance": {
+      "what": "Property distance: min. distance to the property boundary (only when entered; blank uses half the BHE distance)",
+      "unit": "m",
+      "min": 3,
+      "max": 30,
+      "source": "Usual practice in the German state guidelines (often at least 3 m from the property boundary); to be confirmed by the project partner.",
+      "comment": "0 m was the old way of drawing a buffer outside and is unusual now that the polygon is the property."
+    },
+    "peak_load_per_metre": {
+      "what": "Peak ground load per metre of borehole (simulated systems: boreholes × depth)",
+      "unit": "W/m",
+      "min": 5,
+      "max": 100,
+      "source": "VDI 4640 Blatt 2 (2001), specific heat extraction of small systems: 20-84 W/m depending on the ground and the hours of use; peaks above it are possible.",
+      "comment": "Below 5 W/m a load in kW entered as W, or an empty profile, is likely. The 2019 edition asks for a calculation instead of the table."
+    },
+    "annual_extraction_per_metre": {
+      "what": "Annual heat extracted from the ground per metre of borehole (simulated systems)",
+      "unit": "kWh/(m·a)",
+      "min": null,
+      "max": 150,
+      "source": "VDI 4640 Blatt 2 (2001): an annual extraction of 100-150 kWh/(m·a) should not be exceeded (small systems, heating only).",
+      "comment": "No lower bound: a cooling-dominated system extracts little."
+    },
+    "annual_injection_per_metre": {
+      "what": "Annual heat injected into the ground per metre of borehole (simulated systems)",
+      "unit": "kWh/(m·a)",
+      "min": null,
+      "max": 150,
+      "source": "Usual practice, by analogy with the extraction limit of VDI 4640 Blatt 2 (2001).",
+      "comment": "No lower bound: a heating-only system injects nothing."
+    },
+    "spread_at_peak": {
+      "what": "Temperature spread of the fluid at the peak ground load (from the flow, the number of boreholes and the fluid)",
+      "unit": "K",
+      "min": 1.5,
+      "max": 8.0,
+      "source": "Usual practice: heat pump evaporators are designed for a spread of about 3-5 K. Meeting of 19 Nov 2026: a tiny spread at peak load (371-borehole demo, 1.2 m³/h per borehole) should be flagged.",
+      "comment": "Below the range the flow is large for the load (pumping energy); above it the flow is small. With 'Fixed temperature spread' the entered spreads are checked (heating, and cooling when entered)."
+    },
+    "min_flow_percent": {
+      "what": "Minimum flow of the variable flow at a fixed spread, in % of the design flow (BHE window; blank: 10 %)",
+      "unit": "%",
+      "min": 10,
+      "max": 50,
+      "source": "Usual practice for speed-controlled circulation pumps of heat pump brine circuits (lowest speed about 10-50 % of the design flow); the soil and flow batch, default 10 %.",
+      "comment": "Below 10 % the transit time through a borehole grows to hours and the flow is laminar; above 50 % the pump hardly modulates. The calculation accepts any value above 0 and up to 100 %."
+    },
+    "qgeo": {
+      "what": "Geothermal heat flux qGEO (Subsurface window; 0 = no gradient is not marked)",
+      "unit": "W/m²",
+      "min": 0.03,
+      "max": 0.15,
+      "source": "Continental mean about 0.065 W/m² (Pollack et al. 1993); Germany mostly 0.05-0.09, locally up to 0.12 W/m² (Norden et al. 2020, Solid Earth; LIAG GeotIS). Batch P1, PE-03.",
+      "comment": "The input rules refuse values above 0.5 W/m² (a value in mW/m² typed as W/m², 65 instead of 0.065, gets a hint). 0 is used by benchmark comparisons and is not marked."
+    },
+    "t0": {
+      "what": "Undisturbed ground temperature T0 at the surface (Subsurface window)",
+      "unit": "°C",
+      "min": 5,
+      "max": 20,
+      "source": "Germany about 8-12 °C in rural areas, up to 15-18 °C under city centres (Menberg et al. 2013; Benz et al. 2015); VDI 4640 Blatt 1 uses about 10 °C. Batch P1, PE-03.",
+      "comment": "The input rules refuse values below 0 °C (frozen ground is outside the model) and above 40 °C (a value above 200 gets a Kelvin hint)."
+    },
+    "kf": {
+      "what": "Hydraulic conductivity k_f of the aquifer (information beside the Darcy velocity)",
+      "unit": "m/s",
+      "min": 1e-9,
+      "max": 0.01,
+      "source": "Hölting & Coldewey, Hydrogeologie: clay below 1e-9, silt 1e-9-1e-6, sand 1e-6-1e-3, gravel 1e-3-1e-2 m/s. Batch P1, V-25.",
+      "comment": "Information only: the calculation uses the heat-transport velocity v."
+    },
+    "hydraulic_gradient": {
+      "what": "Hydraulic gradient i of the groundwater (information beside the Darcy velocity)",
+      "unit": "",
+      "min": 0.0001,
+      "max": 0.05,
+      "source": "Usual practice: 0.1-10 ‰ in porous aquifers of plains, up to a few % on slopes. Batch P1, V-25.",
+      "comment": "Information only: q = k_f · i; e.g. 0.002 = 2 ‰ = 2 m per km."
+    },
+    "bore_diameter": {
+      "what": "Borehole diameter (BHE window)",
+      "unit": "mm",
+      "min": 110,
+      "max": 220,
+      "source": "Usual practice and VDI 4640 Blatt 2: single- and double-U BHEs are drilled with about 115-200 mm. Batch P1.",
+      "comment": "The input rules refuse values outside 50-400 mm."
+    },
+    "r_b": {
+      "what": "Borehole thermal resistance R_b (computed from the BHE inputs)",
+      "unit": "m·K/W",
+      "min": 0.04,
+      "max": 0.2,
+      "source": "Typical double-U with enhanced grout about 0.06-0.10, single-U with bentonite up to 0.15 m·K/W (VDI 4640 Blatt 2; Javed & Spitler 2017). Batch P1.",
+      "comment": "A computed value: for the checks of the results (summary warning only)."
+    }
+  }
+}

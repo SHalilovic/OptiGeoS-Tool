@@ -1,0 +1,138 @@
+/* Image documentation: photos and plans of one system (gui/dialogs/photo_dialog.py). */
+
+QDialog#photoDialog {
+    background: @canvas;
+}
+
+QLabel#photoHint {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QPushButton#photoAdd {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @brand;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 700;
+}
+QPushButton#photoAdd:hover {
+    background: @brand-soft;
+}
+
+QListWidget#photoList {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 12px;
+    padding: 6px;
+    font-size: 13px;
+    outline: none;
+}
+QListWidget#photoList::item {
+    border-radius: 8px;
+    padding: 4px;
+    margin: 1px 0;
+}
+QListWidget#photoList::item:selected {
+    background: @brand-soft;
+    color: @brand-ink;
+}
+QListWidget#photoList::item:hover:!selected {
+    background: @canvas;
+}
+
+QFrame#photoCard {
+    background: @surface;
+    border: 1px solid @line;
+    border-radius: 12px;
+}
+
+QLabel#photoPreview {
+    background: @mute-fill;
+    color: @muted;
+    border: 1px solid @line;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+QLabel#photoFieldLabel {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+QLineEdit#photoCaption {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 13px;
+    min-height: 22px;
+    selection-background-color: @select;
+    selection-color: @ink;
+}
+QLineEdit#photoCaption:focus {
+    border: 1px solid @brand;
+}
+QLineEdit#photoCaption:disabled {
+    background: @mute-fill;
+}
+
+QLabel#photoInfo {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QPushButton#photoButton,
+QPushButton#photoDelete {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+QPushButton#photoButton:hover {
+    background: @brand-soft;
+    border: 1px solid @brand;
+}
+QPushButton#photoDelete {
+    color: @danger-dark;
+}
+QPushButton#photoDelete:hover {
+    background: @danger-bg;
+    border: 1px solid @danger-line;
+}
+QPushButton#photoButton:disabled,
+QPushButton#photoDelete:disabled {
+    color: @idle;
+    background: @canvas;
+}
+
+QLabel#photoSize {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+/* all photos make the project file large */
+QLabel#photoSize[state="warn"] {
+    color: @warn-text;
+    font-weight: 600;
+}
+
+/* the large view of one image: a click on the preview or a double-click in the list (PR #7) */
+QDialog#photoViewer {
+    background: @surface;
+}
+
+QLabel#photoView {
+    background: transparent;
+}

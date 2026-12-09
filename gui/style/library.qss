@@ -1,0 +1,97 @@
+/* Library: the same green form language as the other settings windows. */
+
+QDialog#libraryDialog {
+    background: @canvas;
+}
+
+QLabel#pageTitle {
+    background: transparent;
+    color: @ink;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QLabel#fieldLabel {
+    background: transparent;
+    color: @ink-2;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QLabel#sectionHint {
+    background: transparent;
+    color: @muted;
+    font-size: 12px;
+}
+
+QLineEdit#formInput,
+QComboBox#formSelect {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 13px;
+}
+QLineEdit#formInput:focus,
+QComboBox#formSelect:focus,
+QComboBox#formSelect:on {
+    border: 1px solid @brand;
+}
+/* a value the library does not accept (controls.mark_input) */
+QLineEdit#formInput[state="error"] {
+    border: 1px solid @danger;
+    background: @error-fill;
+}
+QLabel#fieldNote {
+    background: transparent;
+    font-size: 11px;
+}
+QLabel#fieldNote[state="error"] {
+    color: @danger;
+}
+QComboBox#formSelect::drop-down {
+    border: none;
+    width: 28px;
+}
+QComboBox#formSelect::down-arrow {
+    image: url("@images/chevron_down.png");
+    width: 11px;
+    height: 11px;
+}
+QComboBox#formSelect QAbstractItemView {
+    background: @surface;
+    border: 1px solid @line;
+    selection-background-color: @brand-soft;
+    selection-color: @ink;
+}
+
+QTableWidget#libraryTable {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    gridline-color: @line;
+    font-size: 13px;
+}
+QTableWidget#libraryTable::item:selected {
+    background: @brand-soft;
+    color: @ink;
+}
+
+QPushButton#outlineButton {
+    background: @surface;
+    color: @ink;
+    border: 1px solid @line;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+QPushButton#outlineButton:hover {
+    border: 1px solid @brand;
+    color: @brand-ink;
+}
+QPushButton#outlineButton:disabled {
+    color: @muted;
+}

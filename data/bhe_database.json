@@ -1,0 +1,143 @@
+{
+  "ews_types": [
+    {
+      "name": "Doppel-U PE100 32x2.9mm (Standard)",
+      "aussen_durchmesser": 32.0,
+      "wandstaerke": 2.9,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_adjacent",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Doppel-U PE100 40x3.7mm",
+      "aussen_durchmesser": 40.0,
+      "wandstaerke": 3.7,
+      "mittenabstand": 50.0,
+      "pipe_distance_definition": "centre_adjacent",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Single-U PE DN32 SDR-11",
+      "aussen_durchmesser": 32.0,
+      "wandstaerke": 3.0,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_opposite",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Double-U PE DN32 SDR-11",
+      "aussen_durchmesser": 32.0,
+      "wandstaerke": 3.0,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_adjacent",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Single-U PE DN40 SDR-11",
+      "aussen_durchmesser": 40.0,
+      "wandstaerke": 3.7,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_opposite",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Double-U PE DN40 SDR-11",
+      "aussen_durchmesser": 40.0,
+      "wandstaerke": 3.7,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_adjacent",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Single-U PE DN45 SDR-11",
+      "aussen_durchmesser": 45.0,
+      "wandstaerke": 4.1,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_opposite",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Double-U PE DN45 SDR-11",
+      "aussen_durchmesser": 45.0,
+      "wandstaerke": 4.1,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_adjacent",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Single-U PE DN50 SDR-11",
+      "aussen_durchmesser": 50.0,
+      "wandstaerke": 4.6,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_opposite",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    },
+    {
+      "name": "Double-U PE DN50 SDR-11",
+      "aussen_durchmesser": 50.0,
+      "wandstaerke": 4.6,
+      "mittenabstand": 70.0,
+      "pipe_distance_definition": "centre_adjacent",
+      "waermeleitfaehigkeit": 0.42,
+      "bohrloch_durchmesser": 152.0
+    }
+  ],
+  "grouts": [
+    {
+      "name": "Standard Bentonit (aus CSV)",
+      "waermeleitfaehigkeit": 0.69,
+      "waermekapazitaet": 1200,
+      "dichte": 1500
+    },
+    {
+      "name": "Thermally Enhanced Grout (aus CSV)",
+      "waermeleitfaehigkeit": 1.9,
+      "waermekapazitaet": 1000,
+      "dichte": 1800
+    },
+    {
+      "name": "Stüwa Therm 2.0",
+      "waermeleitfaehigkeit": 2.0,
+      "waermekapazitaet": 1100,
+      "dichte": 1600
+    }
+  ],
+  "fluids": [
+    {
+      "name": "Reines Wasser",
+      "waermeleitfaehigkeit": 0.6,
+      "waermekapazitaet": 4182,
+      "dichte": 998.0,
+      "viskositaet": 0.001,
+      "gefrierpunkt": 0.0,
+      "gefrierpunkt_quelle": "Gefrierpunkt von Wasser bei Normaldruck (0 °C)."
+    },
+    {
+      "name": "Monoethylenglykol (MEG) 25%",
+      "waermeleitfaehigkeit": 0.48,
+      "waermekapazitaet": 3800,
+      "dichte": 1040.0,
+      "viskositaet": 0.003,
+      "gefrierpunkt": -10.8,
+      "gefrierpunkt_quelle": "Lineare Interpolation für 25 % zwischen 20 % (-7,9 °C) und 30 % (-13,7 °C) der Tabelle 'Freezing points of ethylene glycol based water solutions' (Engineering ToolBox, Ethylene Glycol Heat-Transfer Fluid Properties, Volumenanteile). Ob 25 % Volumen- oder Massenanteil gemeint ist, sagt der Name nicht (mit der Fluidliste der Projektpartner prüfen)."
+    },
+    {
+      "name": "Monopropylenglykol (MPG) 25%",
+      "waermeleitfaehigkeit": 0.45,
+      "waermekapazitaet": 3900,
+      "dichte": 1030.0,
+      "viskositaet": 0.004,
+      "gefrierpunkt": -10.9,
+      "gefrierpunkt_quelle": "Lineare Interpolation für 25 Gew.-% zwischen 20 Gew.-% (17,9 °F = -7,8 °C) und 30 Gew.-% (6,7 °F = -14,1 °C) von ASHRAE Handbook - Fundamentals (2025), Kap. 31, Tabelle 6 (inhibiertes Propylenglykol, Quelle Dow Chemical 2024; aus den ASHRAE Additions and Corrections 2022-2025). Inhibitoren verschieben den Wert leicht."
+    }
+  ]
+}

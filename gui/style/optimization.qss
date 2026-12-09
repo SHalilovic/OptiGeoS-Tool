@@ -1,0 +1,42 @@
+/* Optimierungsparameter: the form look is param_form.qss (shared with the
+   simulation parameters); here only what that form does not have. */
+
+QDialog#optSettingsDialog {
+    background: @canvas;
+}
+
+QFrame#goalExtra {
+    background: @brand-wash;
+    border: 1px solid @line;
+    border-radius: 10px;
+}
+
+QLabel#nbNoteOk,
+QLabel#nbNoteWarn {
+    background: transparent;
+    border: none;
+    font-size: 11px;
+}
+QLabel#nbNoteOk {
+    color: @ok-text;
+}
+QLabel#nbNoteWarn {
+    color: @warn-text;
+}
+
+QRadioButton#hpRadio {
+    background: transparent;
+    color: @ink;
+    font-size: 13px;
+    font-weight: 600;
+    spacing: 8px;
+}
+QRadioButton#hpRadio::indicator {
+    width: 16px;
+    height: 16px;
+    border: none;
+    image: url("@images/radio_off.png");
+}
+QRadioButton#hpRadio::indicator:checked {
+    image: url("@images/radio_on.png");
+}
