@@ -48,8 +48,8 @@ projects (`*.optigeos` files) and your own library entries are kept.
 ### From source
 
 ```
-git clone <repository URL>
-cd <repository folder>
+git clone https://github.com/SHalilovic/OptiGeoS-Tool.git
+cd OptiGeoS-Tool
 python -m venv .venv
 .venv\Scripts\activate            (Windows; on Linux or macOS: source .venv/bin/activate)
 python -m pip install -r requirements.txt
