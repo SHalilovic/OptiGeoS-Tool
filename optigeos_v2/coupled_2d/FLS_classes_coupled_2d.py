@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 r"""
 FLS_classes_coupled_2d.py -- optigeos field solver with the flux free in depth
 AND per borehole (variant 2).

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Vector icons drawn with QPainter.
 
 No image assets: each glyph is stroked in a 24×24 logical box and rendered at

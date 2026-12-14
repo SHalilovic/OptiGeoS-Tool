@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Coordinate helpers: keep the GUI's web maps in true lat/lon (EPSG:4326).
 
 The solver works in a *local metric* frame (metres), and several data files use

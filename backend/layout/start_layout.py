@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Start layouts of the system design, computed before the run (batch 7, 2026-11-15).
 
 The system design starts from a layout made in the plant configuration (a

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Uniform model: analytic Jacobians against central differences (run from the repository root).
 
     python test/gradient_checks/uniform_jacobian_fd.py

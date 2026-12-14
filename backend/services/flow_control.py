@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Fixed-spread variable flow and the laminar warning (the soil and flow batch).
 
 The pump holds a fixed temperature spread every hour (:class:`backend.models.flow.

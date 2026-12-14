@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the soil evaluation of joint runs (40-90 s, about 400 MB).
 
     python test/checks/soil_separable_check.py

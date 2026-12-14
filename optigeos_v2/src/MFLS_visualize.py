@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 from optigeos_v2.src.FLS_classes import BHEFieldSolver
 import numpy as np
 import matplotlib.pyplot as plt

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Export of the demand window's table (CSV, XLSX) and chart (PNG, SVG, PDF) (batch T2).
 
 Qt-free apart from the translations (context "DemandExport"); the demand window asks for

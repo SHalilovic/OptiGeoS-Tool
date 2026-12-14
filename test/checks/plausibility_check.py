@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Plausibility tests PL-01 ... PL-10 of the partners' test protocol (batch P1, PL-CHECK;
 headless, about 1 min; with --limits about 1 min more).
 

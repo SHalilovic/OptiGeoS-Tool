@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Checks of the project location (T2, T3): geo functions, place search, the Project
 location window and New project / Project details (offscreen, about 35 s, no internet),
 and the native runs of the T3 freeze fix and of the offline maps.

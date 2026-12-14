@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the data hygiene of batch T3 (offscreen; about 1-2 min for every part).
 
     python -B test/checks/data_hygiene_check.py                       # every part

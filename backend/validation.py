@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Validation of every run input in the backend (batch P1, PE-04 / PE-03b / PE-03c).
 
 The windows check what the user types; the backend checks again what reaches a run, so a

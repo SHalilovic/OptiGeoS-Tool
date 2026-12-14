@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Check of the report's output (batch T3): page, PDF printing, table fit, DOCX, language.
 
     python -B test/checks/report_output_check.py [--part layout,lang,document,fit,pdf,preview,docx,details,requirements]

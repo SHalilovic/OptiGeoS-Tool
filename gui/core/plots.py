@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """One drawing function per plot: the results windows and the report draw with the same code.
 
 Each function draws into a Matplotlib axes (or figure) it is given, so a window draws on

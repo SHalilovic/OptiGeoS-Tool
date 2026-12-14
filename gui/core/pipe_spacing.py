@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Definition of the pipe distance of a borehole heat exchanger (batch T2).
 
 The BHE window stores the pipe distance as typed (``ews["ews"]["Mittenabstand U-Rohr"]``)

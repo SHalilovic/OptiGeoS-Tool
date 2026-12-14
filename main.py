@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Start OptiGeoS: the app log, the display scale, a splash screen, then the app window.
 
 The splash screen (:func:`show_splash`) is on screen right after the QApplication exists,

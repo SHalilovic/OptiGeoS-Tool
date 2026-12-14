@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the soil map refined around the boreholes (batch P2, item 4): rings of
 points around every borehole and a grid between them, drawn and read through a
 triangulation (about 20 s, of which the S1 simulation takes about 10 s).

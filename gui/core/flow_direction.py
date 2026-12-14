@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The groundwater flow direction as the GUI shows it (batch P1, PE-08 / V-24).
 
 Storage stays as it is: the subsurface key ``adv_direction_deg`` holds the direction in the

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the overflow-free groundwater advection (batch P1, U1 and U5; about 4 min).
 
     python -B test/checks/groundwater_numerics_check.py [part ...]

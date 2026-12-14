@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Translate GUI parameter values <-> the ``parameters.yaml`` schema.
 
 The scientific core consumes a nested YAML with four sections (``fluid``,

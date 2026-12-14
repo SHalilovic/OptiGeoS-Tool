@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 r"""
 coupled2d_optimization.py -- length (and joint) optimisation on the
 coupled-2D closure ("flux free in depth AND borehole", CLAUDE.md's

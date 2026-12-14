@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """A small "i" next to an input: its note shows on hover and on a click (batch 17).
 
 ``InfoTip(text)``: ``text`` is the note in the current language.  Pass a callable written

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Notes on peak loads read on a joint run's common time step (batch T3).
 
 A BHE system with a monthly load table runs on 730-h steps; its peaks are added as

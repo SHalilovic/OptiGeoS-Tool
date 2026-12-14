@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Write the stage-check project ``S5_monthly_peaks.optigeos`` (batch 13) from ``S1_simulation``.
 
     python test/stage_checks/make_s5_monthly_peaks.py           # write the project

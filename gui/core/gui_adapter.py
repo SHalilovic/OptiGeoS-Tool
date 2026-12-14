@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Build backend configs from the GUI's per-array state.
 
 Values the user actually enters in the input dialogs drive the run.  Where a

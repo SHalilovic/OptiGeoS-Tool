@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless checks of the stage-check projects (run from the repository root).
 
     python test/stage_checks/run_checks.py                 # all cases

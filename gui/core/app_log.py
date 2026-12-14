@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """App-wide error log: uncaught exceptions, thread errors, Qt warnings, native crashes.
 
 Errors outside a run (a failing button, a background thread, a Qt warning,

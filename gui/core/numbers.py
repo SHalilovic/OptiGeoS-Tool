@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """One number parser for the GUI (batch P1, ROB-16): every form field, table cell and
 stored text is read by :func:`parse_number`, so the forms, the project summary, the cards of
 a system page and the run set-up (``gui_adapter``) agree on what is a number.

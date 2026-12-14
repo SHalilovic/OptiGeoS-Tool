@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the project shell of batch P1 (units U10 and U16; about 2 min):
 reopening shows the saved state, Ctrl+S in the forms, the "Not saved" badge, new projects
 ask, damaged files and failed saves get plain messages, Enter moves on in the forms, the

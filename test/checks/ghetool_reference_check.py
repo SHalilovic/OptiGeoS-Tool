@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Independent reference check of the length search with GHEtool (batch P1, PL-REF; about 1 min).
 
     python -B test/checks/ghetool_reference_check.py               # the three criteria

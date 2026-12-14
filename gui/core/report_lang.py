@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The language of a report document (batch T3): German or English, chosen per project.
 
 Every text of the report documents is an inline pair ``T("Deutsch", "English")``

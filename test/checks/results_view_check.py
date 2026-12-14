@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the results pages of batch P1, unit U13 (about 40 s, of which the S1
 simulation takes about 10 s).
 

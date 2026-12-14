@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Colours, QSS files and the text size of the app (:mod:`gui.style.loader`); the live text
 size change is :func:`gui.style.live.change_text_size`; the light palette whatever the
 system's colour scheme (:func:`force_light_palette`, batch P1 B-10)."""

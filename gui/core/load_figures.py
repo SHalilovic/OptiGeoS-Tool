@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Load figures of a BHE system for the results pages (batch P1, WF-06b).
 
 The results pages showed one summed "Ground energy (extraction + injection)" and the largest

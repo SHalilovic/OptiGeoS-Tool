@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the demand window, its monthly table and the BHE window keys (batch 13,
 the soil and flow batch, batch T2; about 60 s).
 

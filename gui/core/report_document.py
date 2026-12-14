@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The two report documents of batch T2: "Bericht" and "Kurzbericht" from one data basis.
 
 :func:`build_html` collects the facts once (:func:`gui.core.report_facts.collect_report`)

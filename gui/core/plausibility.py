@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Plausibility warnings (batch 10, to-do ID 178): values the calculation accepts, but that
 are unusual for a borehole heat exchanger field (a soil λ of 8 W/(m·K), 10 m³/h per
 borehole, 2 m between the boreholes).

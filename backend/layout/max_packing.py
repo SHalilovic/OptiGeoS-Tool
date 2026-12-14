@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Automatic placement of the maximum number of BHEs in an available area.
 
 Used by the plant configuration ("BHE layout templates" -> "Maximum in area")

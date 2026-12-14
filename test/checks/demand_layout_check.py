@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the demand window's layout (batch P1, PE-16; batch P3; about 30 s).
 
     python -B test/checks/demand_layout_check.py [--png DIR]

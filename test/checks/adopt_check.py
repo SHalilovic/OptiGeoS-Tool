@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of "Adopt into the project" (batch P1, V-04, unit U16; about 1 min).
 
     python -B test/checks/adopt_check.py

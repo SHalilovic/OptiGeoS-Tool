@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """OptiGeoS backend integration layer.
 
 This package is the *service layer* that connects the OptiGeoS PySide6 GUI to the

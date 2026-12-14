@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The app language: translators, marked widget texts and language-neutral notes.
 
 :func:`apply_language` installs the app's translation (``translations/app_<code>.qm``)

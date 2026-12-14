@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Read small tables (materials, grouts, T-logs) from CSV or text files.
 
 No Qt here: the dialogs pass a ``parse_row`` function that turns the cells of one

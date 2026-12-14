@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Texts for the limits a finished optimization breaks (``result.metadata["violations"]``).
 
 The backend checks the final design against every limit the run used (see

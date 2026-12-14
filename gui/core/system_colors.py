@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The colour of each BHE system (in the code: plant / array / Anlage).
 
 Each system of a project has one colour of :data:`PALETTE`, chosen in the project

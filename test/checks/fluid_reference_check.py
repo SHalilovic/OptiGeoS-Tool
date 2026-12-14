@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of where the fluid limits apply (batch P1, OW-01 / V-03; about 1.5 min).
 
     python test/checks/fluid_reference_check.py            # every part

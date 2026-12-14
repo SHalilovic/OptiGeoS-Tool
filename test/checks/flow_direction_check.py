@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the flow direction as an azimuth in the Subsurface window (batch P1,
 unit U9, items PE-08 / V-24; offscreen, about 20 s).
 

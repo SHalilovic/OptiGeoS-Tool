@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Choice of the optigeos_v2 computation model (simulation and optimization settings).
 
 The field models differ in how the heat load of the boreholes is distributed:

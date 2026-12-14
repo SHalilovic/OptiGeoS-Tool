@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The Markdown of the user manual as HTML, for the PDF and for the in-app manual.
 
 One text per language, ``docs/manual/pdf/user_manual_en.md`` and ``handbuch_de.md``

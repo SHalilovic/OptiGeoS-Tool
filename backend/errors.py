@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Errors for users: one place where any exception becomes a plain message (batch P1, PE-01).
 
 A run, a set-up or a file operation can fail anywhere: in the services, in the vendored

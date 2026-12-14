@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Export of the project summary (the inputs of the active BHE systems) as PDF or HTML.
 
 The document is built like the report: one self-contained HTML file with the report's CSS

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The user's own library entries (for example grouts) in the per-user SQLite file.
 
 The entries supplied with the program stay in ``data/bhe_database.json``; what a

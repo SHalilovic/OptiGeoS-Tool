@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Run logs in the GUI: start the log of a run, failure boxes.
 
 Every calculation writes a log file (``backend/io/run_log.py``) for support: it lies

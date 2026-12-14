@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the convergence thresholds (about 40 s, about 300 MB).
 
     python test/checks/stop_threshold_check.py           # logic checks + S3_multi_length

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the responsive forms and their (i) notes (batch T2) and of the guarded
 forms, the Darcy helper and the small-screen fixes of the forms (batch T3; about 1-2 min).
 

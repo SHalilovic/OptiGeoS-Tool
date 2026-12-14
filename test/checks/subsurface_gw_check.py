@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the groundwater and ground-temperature inputs of the Subsurface window
 (batch P1, unit U15: PE-03 / PE-03-QGEO / PE-05 / PE-07 / ROB-14 field marks, PE-03b and
 V-26b velocity class, PE-10 negative velocity, V-25 k_f and i, PE-03-GRAD heat flux only

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Printing the report documents to PDF (batch T3): the page of :mod:`gui.core.report_layout`.
 
 The HTML of a report is printed by Qt WebEngine (Chromium) with the page layout

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The offline list of towns and postal codes of the place search (batch T3).
 
 The Project location window searches with Nominatim (:mod:`gui.core.geocoder`, online,

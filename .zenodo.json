@@ -1,0 +1,28 @@
+{
+  "title": "OptiGeoS BHE Planning Tool",
+  "upload_type": "software",
+  "description": "<p>Desktop program for planning borehole heat exchanger (BHE) fields for shallow geothermal energy: simulation of fluid and ground temperatures, optimization of borehole lengths and positions under fluid and ground temperature limits, several BHE systems in a shared ground with groundwater flow, and reports in German and English.</p><p>If you use OptiGeoS in a publication, please cite: Heinzel, O., Halilovic, S., Hamacher, T., &amp; Ulbrich, M. (2026). Fast Gradient-Based Framework for Spatial and Length Optimization of Geothermal Borehole Fields. arXiv:2611.30496, and this software.</p>",
+  "creators": [
+    {"name": "Halilovic, Smajil", "affiliation": "Technical University of Munich (TUM)"},
+    {"name": "Heinzel, Oliver", "affiliation": "Technical University of Munich (TUM)"},
+    {"name": "Haider, Syed Bilal", "affiliation": "Technical University of Munich (TUM)"},
+    {"name": "Novak, Petr", "affiliation": "geoENERGIE Konzept GmbH"},
+    {"name": "Zschoke, Konstanze", "affiliation": "geoENERGIE Konzept GmbH"},
+    {"name": "Ribbers, Mona", "affiliation": "BauGrund Süd ErdEnergie Management GmbH"},
+    {"name": "Frühschütz, Lena", "affiliation": "BauGrund Süd ErdEnergie Management GmbH"},
+    {"name": "Asad, Muhammad", "affiliation": "Technical University of Munich (TUM)"},
+    {"name": "Zosseder, Kai", "affiliation": "Technical University of Munich (TUM)"},
+    {"name": "Rao, Moke", "affiliation": "Technical University of Munich (TUM)"},
+    {"name": "Hamacher, Thomas", "affiliation": "Technical University of Munich (TUM)"},
+    {"name": "Ulbrich, Michael", "affiliation": "Technical University of Munich (TUM)"}
+  ],
+  "license": "gpl-3.0-or-later",
+  "access_right": "open",
+  "keywords": ["shallow geothermal energy", "borehole heat exchanger", "optimization", "ground source heat pump"],
+  "related_identifiers": [
+    {"identifier": "10.48550/arXiv.2611.30496", "relation": "isDocumentedBy", "scheme": "doi", "resource_type": "publication-preprint"},
+    {"identifier": "10.48550/arXiv.2603.24957", "relation": "isDocumentedBy", "scheme": "doi", "resource_type": "publication-conferencepaper"},
+    {"identifier": "https://github.com/SHalilovic/OptiGeoS-Tool", "relation": "isSupplementTo", "scheme": "url"}
+  ],
+  "notes": "Funded by the German Federal Ministry for Economic Affairs and Energy (BMWE) on the basis of a decision by the German Bundestag, joint research project OptiGeoS – Optimization of Closed-Loop Shallow Geothermal Systems (grant number 03EE4053). Partners: Technical University of Munich, geoENERGIE Konzept GmbH, BauGrund Süd ErdEnergie Management GmbH."
+}

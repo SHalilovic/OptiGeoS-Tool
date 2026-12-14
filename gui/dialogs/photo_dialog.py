@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Image documentation: the photos and plans of one BHE system.
 
 Opened from the 'Image documentation' card of the system page.  The user adds photos

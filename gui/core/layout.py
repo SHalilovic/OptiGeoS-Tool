@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Shared window breakpoints and grid helpers (SRP / OCP).
 
 Dialogs keep their own column recipes. Width thresholds live here so a new

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Convex decomposition of an available area and borehole cells that respect d_min.
 
 The v2 system design keeps every borehole in its buffered Voronoi cell.  Those

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Einstellungen (global settings) — mockup 16 of GUI_Anforderungen_V0.1.
 
 The language of the interface (a report starts in it; each project's report can choose its

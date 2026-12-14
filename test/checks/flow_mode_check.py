@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the fixed-spread variable flow (the soil and flow batch).
 
     python test/checks/flow_mode_check.py                       # every part

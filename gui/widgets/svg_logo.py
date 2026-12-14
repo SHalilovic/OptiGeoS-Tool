@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Brand logo drawn from its SVG, so it stays sharp at every display scale.
 
 The image is rendered once per device pixel ratio into a cached pixmap; moving

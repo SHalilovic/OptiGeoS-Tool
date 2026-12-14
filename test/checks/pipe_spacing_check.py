@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the pipe distance definition (batch T2, the project partner's EED question; about 10 s).
 
     python -B test/checks/pipe_spacing_check.py [--png DIR]

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Peak loads of a monthly load profile (batch 13): one short peak per month and load type.
 
 A monthly profile gives the mean power of each month (730 h).  The monthly table of the

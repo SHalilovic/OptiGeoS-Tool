@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Load data for the demand window: reading files, the import assistant's guesses and the
 demand keys of an import or a template (batch T2).
 

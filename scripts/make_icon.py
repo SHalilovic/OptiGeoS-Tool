@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Render the OptiGeoS logo mark to a Windows .ico file for the desktop shortcut.
 
 Used by install_windows.bat:  python -B scripts/make_icon.py <target.ico>

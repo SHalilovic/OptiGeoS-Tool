@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Ergebnisse — summarized results of the last simulation / optimization: the page of the
 Results card, titled "Results and borehole layout", for a run with an optimization
 "Optimization results" (decision 14, WF-06e: the page that opens right after a simulation,

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Questions before something unsaved or running is lost (batch T3).
 
 Three questions, each a message box with its own translated buttons (context

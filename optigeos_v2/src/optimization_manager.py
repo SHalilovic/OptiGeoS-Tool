@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 import numpy as np
 #from Test_Daten.test_II.parameters import constraint_parameters
 from optigeos_v2.src.FLS_classes import BHEFieldSolver  

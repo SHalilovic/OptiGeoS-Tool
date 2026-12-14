@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Check boxes whose text wraps (batch T3).
 
 A ``QCheckBox`` draws its text on one line and cannot wrap it, so a long text sets the

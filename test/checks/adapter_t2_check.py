@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Check of the GUI adapter part of batch T2: demand conversion, pipe distance definition,
 BHE distance check in the project summary, wording (no window, no run; about 20 s).
 

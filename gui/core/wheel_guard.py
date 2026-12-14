@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The mouse wheel scrolls the page, not the value of a field the user has not selected.
 
 Qt lets the wheel change a spin box, a combo box or a slider as soon as the mouse is over

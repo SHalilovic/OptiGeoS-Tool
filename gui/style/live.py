@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Change the text size of the open windows at once (batch T3).
 
 :func:`change_text_size` sets the size (:func:`gui.style.loader.set_text_size`), scales the

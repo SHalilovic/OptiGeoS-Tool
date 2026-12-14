@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The forward model, shared by every entry point.
 
 `run_model` is pure: no plotting, no file IO. It is what the regression tests call.

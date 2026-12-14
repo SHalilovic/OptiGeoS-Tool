@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Window-sizing helpers so windows adapt to whatever screen they open on.
 
 Problem: dialogs used hardcoded sizes (e.g. 1400x850) that exceed small/laptop

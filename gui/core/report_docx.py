@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The report as a Word document (batch T3): rendered from the same HTML as the PDF.
 
 The finished HTML of a report (``report_document.build_html``) is the one document model.

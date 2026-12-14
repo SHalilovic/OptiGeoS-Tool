@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """One place to view the library and to change the user's own entries.
 
 Ground materials, grouts, fluids, BHE types and load templates. Entries supplied

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Building load -> ground load: the conversion model of the demand window (batch T2).
 
 Qt-free apart from the translations (``QCoreApplication.translate`` / ``QT_TRANSLATE_NOOP``,

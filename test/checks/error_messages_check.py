@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the error layer (batch P1, PE-01): ``backend.errors.explain``, the run
 manager's job fields and the failure box.
 

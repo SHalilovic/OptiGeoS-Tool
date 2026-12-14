@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the per-sensor soil depths on the separable form (3-5 min, < 600 MB).
 
     python test/checks/soil_depth_check.py

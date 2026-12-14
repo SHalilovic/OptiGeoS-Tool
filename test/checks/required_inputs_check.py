@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the inputs a run needs (batch P2, unit U6_17a; offscreen, under 1 min).
 
     python -B test/checks/required_inputs_check.py                 # every part

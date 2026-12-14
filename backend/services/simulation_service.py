@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Simulation façade: run a BHE-field thermal simulation.
 
 The computation core is ``optigeos_v2`` (vendored next to ``backend/``): the

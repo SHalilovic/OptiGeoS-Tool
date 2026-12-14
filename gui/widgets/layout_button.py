@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """A push button that holds a layout of labels (batch P1, PE-20b).
 
 A ``QPushButton`` asks for the size of its own text and icon; a button whose text sits in

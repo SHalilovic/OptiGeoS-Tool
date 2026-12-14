@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """A small, fast XLSX writer (batch T3): tables of numbers and texts, nothing else.
 
 openpyxl builds an object per cell even in its write-only mode: a demand export of 50

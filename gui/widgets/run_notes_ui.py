@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Notes of a run in the GUI: what the set-up decided and what happened during the run.
 
 The set-up notes come from ``gui_adapter`` (``cfg.metadata["notes"]``), the run

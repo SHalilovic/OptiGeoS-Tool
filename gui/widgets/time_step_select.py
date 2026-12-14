@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Choice of a BHE system's time step (simulation parameters and optimization settings).
 
 Each BHE system has one time step: the drop-down is in both forms and shows the same

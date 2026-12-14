@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of groundwater only in the aquifer layers (batch P2, decision 6): the velocity
 scaling v_eff = v · h_aq / L at the averaging depth, again at the final length, the joint run's one
 velocity and the report (offscreen; the part ``run`` optimizes S2_length once, about a minute).

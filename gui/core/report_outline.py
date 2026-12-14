@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The outlines of the two report documents (batch T2): "Bericht" and "Kurzbericht".
 
 Both follow the project partner's outlines (``Struktur_Bericht_…`` / ``Struktur_Kurzbericht_…``): the

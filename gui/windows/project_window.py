@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The project page of the app window: the overview, the system pages and the pages opened
 over them (forms, results, report, scenarios, the live optimization).
 

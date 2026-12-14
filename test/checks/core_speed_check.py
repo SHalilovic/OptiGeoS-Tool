@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the T3 core speed-ups and cancel points (about 6 min, < 0.8 GB).
 
     python test/checks/core_speed_check.py [--part cancel,a,e,f,g]

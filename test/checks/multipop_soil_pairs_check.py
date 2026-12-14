@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the per-pair soil and the layered ground temperature in the core (about 2 min).
 
     python test/checks/multipop_soil_pairs_check.py

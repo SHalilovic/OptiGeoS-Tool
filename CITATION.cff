@@ -1,0 +1,94 @@
+cff-version: 1.2.0
+message: "If you use OptiGeoS in a publication, please cite the paper below (preferred citation) and the software."
+type: software
+title: "OptiGeoS BHE Planning Tool"
+version: "1.0.1"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/SHalilovic/OptiGeoS-Tool"
+url: "https://github.com/SHalilovic/OptiGeoS-Tool"
+abstract: "Desktop program for planning borehole heat exchanger (BHE) fields for shallow geothermal energy: simulation, optimization of borehole lengths and positions, several BHE systems in a shared ground with groundwater flow, and reports."
+keywords:
+  - shallow geothermal energy
+  - borehole heat exchanger
+  - optimization
+  - ground source heat pump
+authors:
+  - given-names: Smajil
+    family-names: Halilovic
+    affiliation: "Technical University of Munich (TUM)"
+  - given-names: Oliver
+    family-names: Heinzel
+    affiliation: "Technical University of Munich (TUM)"
+  - given-names: Syed Bilal
+    family-names: Haider
+    affiliation: "Technical University of Munich (TUM)"
+  - given-names: Petr
+    family-names: Novak
+    affiliation: "geoENERGIE Konzept GmbH"
+  - given-names: Konstanze
+    family-names: Zschoke
+    affiliation: "geoENERGIE Konzept GmbH"
+  - given-names: Mona
+    family-names: Ribbers
+    affiliation: "BauGrund Süd ErdEnergie Management GmbH"
+  - given-names: Lena
+    family-names: Frühschütz
+    affiliation: "BauGrund Süd ErdEnergie Management GmbH"
+  - given-names: Muhammad
+    family-names: Asad
+    affiliation: "Technical University of Munich (TUM)"
+  - given-names: Kai
+    family-names: Zosseder
+    affiliation: "Technical University of Munich (TUM)"
+  - given-names: Moke
+    family-names: Rao
+    affiliation: "Technical University of Munich (TUM)"
+  - given-names: Thomas
+    family-names: Hamacher
+    affiliation: "Technical University of Munich (TUM)"
+  - given-names: Michael
+    family-names: Ulbrich
+    affiliation: "Technical University of Munich (TUM)"
+preferred-citation:
+  type: article
+  title: "Fast Gradient-Based Framework for Spatial and Length Optimization of Geothermal Borehole Fields"
+  authors:
+    - given-names: Oliver
+      family-names: Heinzel
+    - given-names: Smajil
+      family-names: Halilovic
+    - given-names: Thomas
+      family-names: Hamacher
+    - given-names: Michael
+      family-names: Ulbrich
+  year: 2026
+  journal: "arXiv preprint"
+  doi: "10.48550/arXiv.2611.30496"
+  url: "https://arxiv.org/abs/2611.30496"
+references:
+  - type: conference-paper
+    title: "Optimization of Closed-Loop Shallow Geothermal Systems Using Analytical Models"
+    authors:
+      - given-names: Oliver
+        family-names: Heinzel
+      - given-names: Smajil
+        family-names: Halilovic
+      - given-names: Thomas
+        family-names: Hamacher
+      - given-names: Michael
+        family-names: Ulbrich
+    year: 2026
+    collection-title: "Proceedings, 51st Workshop on Geothermal Reservoir Engineering"
+    conference:
+      name: "51st Workshop on Geothermal Reservoir Engineering"
+      city: "Stanford, California"
+      date-start: 2026-02-09
+      date-end: 2026-02-11
+    publisher:
+      name: "Stanford University"
+    number: "SGP-TR-230"
+    url: "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2026/Heinzel.pdf"
+    identifiers:
+      - type: doi
+        value: "10.48550/arXiv.2603.24957"
+        description: "arXiv version"

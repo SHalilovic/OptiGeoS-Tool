@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Bericht (report) generation — builds a real document from real project data.
 
 The report is assembled as a **self-contained HTML document**: charts are

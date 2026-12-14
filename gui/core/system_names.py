@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The name of each BHE system (in the code: plant / array / Anlage), batch P1 (V-18).
 
 A system is called "BHE system 1", "BHE system 2", ... (:func:`default_name`, in the

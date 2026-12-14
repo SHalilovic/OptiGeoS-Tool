@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the System configuration of batch T2: the BHE distance check, the
 renamed texts, the dashboard card and where the maps of the BHE systems open (about 30 s).
 

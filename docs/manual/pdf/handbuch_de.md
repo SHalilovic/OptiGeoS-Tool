@@ -45,6 +45,14 @@ Hilfe gibt es im Menü **Hilfe** (@fig-help), hinter den kleinen **i**-Symbolen 
 4. Mit **Zusammenfassung** die Eingaben prüfen (Kapitel 10), mit **Berechnung** rechnen (11) und die **Ergebnisse** ansehen (12).
 5. Den **Bericht** erstellen (Kapitel 13) und das Projekt speichern.
 
+## Autoren, Förderung und Zitieren
+
+OptiGeoS wird vom OptiGeoS-Projektteam entwickelt: Smajil Halilovic, Oliver Heinzel, Syed Bilal Haider, Petr Novak, Konstanze Zschoke, Mona Ribbers, Lena Frühschütz, Muhammad Asad, Kai Zosseder, Moke Rao, Thomas Hamacher und Michael Ulbrich (Technische Universität München, geoENERGIE Konzept GmbH, BauGrund Süd ErdEnergie Management GmbH).
+
+Entwickelt wurde es im Verbundvorhaben OptiGeoS – Optimierung von geschlossenen oberflächennahen geothermischen Systemen, gefördert durch das Bundesministerium für Wirtschaft und Energie (BMWE) aufgrund eines Beschlusses des Deutschen Bundestages (Förderkennzeichen 03EE4053).
+
+Wenn Sie OptiGeoS in einer Veröffentlichung verwenden, zitieren Sie bitte: Heinzel, O., Halilovic, S., Hamacher, T., & Ulbrich, M. (2026). Fast gradient-based framework for spatial and length optimization of geothermal borehole fields. arXiv:2611.30496, sowie die Software (siehe „How to cite“ unter github.com/SHalilovic/OptiGeoS-Tool).
+
 # Startseite
 
 Auf der Startseite legen Sie ein neues Projekt an, öffnen eine Projektdatei oder setzen ein zuletzt verwendetes Projekt fort.

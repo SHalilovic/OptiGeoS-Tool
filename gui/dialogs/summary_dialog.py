@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Zusammenfassung / Summary (batch P1, V-19; before: "Projektübersicht") — saved inputs for
 every active Anlage, before Berechnung."""
 

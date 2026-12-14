@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Time step of a calculation and the resolution of a load profile.
 
 Each plant has one time step setting (:data:`STEP_HOURS`; 1 h is the smallest

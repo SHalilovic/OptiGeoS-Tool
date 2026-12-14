@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Report details (batch T2): what the report needs and the tool cannot know.
 
 Company, version, status, people, task, scope and assumptions, the list of documents,

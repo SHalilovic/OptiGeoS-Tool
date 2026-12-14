@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Pictures of the PDF user manual (``docs/manual/pdf/img/<lang>/<nn>_<name>.png``).
 
     python -B scripts/manual/make_screenshots.py de

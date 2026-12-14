@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Place search for the Project location window: Nominatim (OpenStreetMap) over QtNetwork.
 
 The search runs asynchronously in the GUI thread (``QNetworkAccessManager``, the system

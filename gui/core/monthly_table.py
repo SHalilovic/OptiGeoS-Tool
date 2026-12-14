@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The monthly table of the demand window (batch 13): monthly energies and peak loads.
 
 Qt-free apart from the translations (``QCoreApplication.translate``, context

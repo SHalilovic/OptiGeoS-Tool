@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the project files and app basics of batch P1 (ROB-20, ROB-21, B-10,
 V-07, PE-15; about 10 s).
 

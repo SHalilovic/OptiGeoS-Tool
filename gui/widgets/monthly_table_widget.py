@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The monthly table of the demand window (batch 13): energies and peak loads per month.
 
 Thirteen rows (January … December and the year) and eleven columns: the month, then for

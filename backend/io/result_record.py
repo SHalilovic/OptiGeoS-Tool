@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Compact, JSON-ready records of finished results (the results a scenario keeps).
 
 A record holds what the results windows, the project map and the report read

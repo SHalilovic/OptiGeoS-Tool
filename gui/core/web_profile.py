@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The browser profile of the web maps and the native window a web view needs (batch T3).
 
 **Map profile.**  The web maps (project map, System configuration, Project location window,

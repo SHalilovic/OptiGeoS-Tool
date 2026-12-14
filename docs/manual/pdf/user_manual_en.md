@@ -91,6 +91,22 @@ program does not start.
 The pictures in this manual show a project with three BHE systems on a research campus near
 Garching.
 
+## Authors, funding and citation
+
+OptiGeoS is developed by the OptiGeoS project team: Smajil Halilovic, Oliver Heinzel, Syed
+Bilal Haider, Petr Novak, Konstanze Zschoke, Mona Ribbers, Lena Frühschütz, Muhammad Asad, Kai
+Zosseder, Moke Rao, Thomas Hamacher and Michael Ulbrich (Technical University of Munich,
+geoENERGIE Konzept GmbH, BauGrund Süd ErdEnergie Management GmbH).
+
+It was developed within the joint research project OptiGeoS – Optimization of Closed-Loop
+Shallow Geothermal Systems, funded by the German Federal Ministry for Economic Affairs and
+Energy (BMWE) on the basis of a decision by the German Bundestag (grant number 03EE4053).
+
+If you use OptiGeoS in a publication, please cite: Heinzel, O., Halilovic, S., Hamacher, T., &
+Ulbrich, M. (2026). Fast gradient-based framework for spatial and length optimization of
+geothermal borehole fields. arXiv:2611.30496, and the software (see "How to cite" at
+github.com/SHalilovic/OptiGeoS-Tool).
+
 # The start page
 
 The start page creates a new project or opens an existing one. It opens when OptiGeoS starts

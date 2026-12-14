@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """A scroll area that fits its widget to the visible part (batch T3, shared in batch P1).
 
 :class:`FitScrollArea` was ``project_window._FitScroll`` (the overview's middle part); the

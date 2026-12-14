@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the single manual source (batch P2, decision 13 C; about 15 s, no
 Qt WebEngine): the manual window and the PDF manual come from the same Markdown.
 

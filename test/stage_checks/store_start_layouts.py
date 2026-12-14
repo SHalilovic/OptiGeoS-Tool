@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Store the start layout of every system design in the stage-check projects (batch 7).
 
     python test/stage_checks/store_start_layouts.py            # compute and store

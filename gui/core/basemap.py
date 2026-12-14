@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The background map under the ground temperature maps (batch T2): OpenStreetMap tiles in
 the run's own metric frame.
 

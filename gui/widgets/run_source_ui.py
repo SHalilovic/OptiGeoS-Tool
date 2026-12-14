@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Which run a display shows: the source line of the results windows and the report.
 
 The texts are made when they are shown (context "RunSource"), so they follow a

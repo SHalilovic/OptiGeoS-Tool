@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the project chrome of batch T2: the read-only Project details, the
 status button of the most recent calculation and (``--final``) the wording and the
 translations (about 20 s).

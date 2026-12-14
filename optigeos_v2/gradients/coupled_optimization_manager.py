@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 r"""
 coupled_optimization_manager.py -- optimisation on the COUPLED-1D model with
 analytic Jacobians for both the fluid- and the soil-temperature constraints.

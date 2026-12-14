@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The heating / cooling demand window of a system: load data, conversion and view (batch T2).
 
 Left, two cards.  **Load data**: "Import from file" (the import assistant,

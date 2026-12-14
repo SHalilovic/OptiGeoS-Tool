@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Texts the backend shows to the user (notes, run messages, set-up errors).
 
 The backend has no Qt.  The app sets a translate hook at start-up

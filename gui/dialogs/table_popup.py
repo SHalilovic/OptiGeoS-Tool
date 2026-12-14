@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Pop-out table: editable (subsurface, plant configuration) or read-only (optimization).
 
 Editable (batch P1, V-13 / B-05 / ROB-12; the layer table and the T-log of the Subsurface

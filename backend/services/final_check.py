@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The final check of an optimized design and the length correction (the soil and flow batch).
 
 The optimizer sizes a design with the soil averaged down to the reference depth (else the

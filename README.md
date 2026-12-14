@@ -83,6 +83,68 @@ In the program: **Help > User manual** (F1) and **Help > User manual (PDF)**.
 Developers find the program's structure, the checks and the translations in
 [`docs/DEVELOPER_GUIDE.md`](docs/DEVELOPER_GUIDE.md).
 
+## Team
+
+Smajil Halilovic (TUM), Oliver Heinzel (TUM), Syed Bilal Haider (TUM), Petr Novak (geoENERGIE
+Konzept GmbH), Konstanze Zschoke (geoENERGIE Konzept GmbH), Mona Ribbers (BauGrund Süd
+ErdEnergie Management GmbH), Lena Frühschütz (BauGrund Süd ErdEnergie Management GmbH),
+Muhammad Asad (TUM), Kai Zosseder (TUM), Moke Rao (TUM), Thomas Hamacher (TUM), Michael Ulbrich
+(TUM); TUM: Technical University of Munich.  The copyright note: [`AUTHORS.md`](AUTHORS.md).
+
+## Funding
+
+OptiGeoS was developed within the joint research project OptiGeoS – Optimization of
+Closed-Loop Shallow Geothermal Systems, funded by the German Federal Ministry for Economic
+Affairs and Energy (BMWE) on the basis of a decision by the German Bundestag (grant number
+03EE4053).  Partners: Technical University of Munich, geoENERGIE Konzept GmbH, BauGrund Süd
+ErdEnergie Management GmbH.
+
+## Publications
+
+- O. Heinzel, S. Halilovic, T. Hamacher, M. Ulbrich (2026): Fast Gradient-Based Framework for
+  Spatial and Length Optimization of Geothermal Borehole Fields.  arXiv:2611.30496,
+  https://doi.org/10.48550/arXiv.2611.30496
+- O. Heinzel, S. Halilovic, T. Hamacher, M. Ulbrich (2026): Optimization of Closed-Loop
+  Shallow Geothermal Systems Using Analytical Models.  Proceedings, 51st Workshop on Geothermal
+  Reservoir Engineering, Stanford University, Stanford, California, February 9–11, 2026,
+  SGP-TR-230.  https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2026/Heinzel.pdf (also
+  arXiv:2603.24957, https://doi.org/10.48550/arXiv.2603.24957)
+
+## How to cite
+
+If you use OptiGeoS in a publication, please cite the paper and the software:
+
+> Heinzel, O., Halilovic, S., Hamacher, T., & Ulbrich, M. (2026). Fast gradient-based framework
+> for spatial and length optimization of geothermal borehole fields. arXiv preprint
+> arXiv:2611.30496. https://doi.org/10.48550/arXiv.2611.30496
+
+> Halilovic, S., Heinzel, O., Haider, S. B., Novak, P., Zschoke, K., Ribbers, M., Frühschütz,
+> L., Asad, M., Zosseder, K., Rao, M., Hamacher, T., & Ulbrich, M. (2026). OptiGeoS BHE
+> Planning Tool (Version 1.0.1) [Computer software]. https://github.com/SHalilovic/OptiGeoS-Tool
+
+GitHub's **Cite this repository** button (from [`CITATION.cff`](CITATION.cff)) gives these in
+other formats.
+
+```bibtex
+@misc{heinzel2026optigeos,
+  author        = {Heinzel, Oliver and Halilovic, Smajil and Hamacher, Thomas and Ulbrich, Michael},
+  title         = {Fast Gradient-Based Framework for Spatial and Length Optimization of Geothermal Borehole Fields},
+  year          = {2026},
+  eprint        = {2611.30496},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.OC},
+  doi           = {10.48550/arXiv.2611.30496}
+}
+
+@software{halilovic2026optigeostool,
+  author  = {Halilovic, Smajil and Heinzel, Oliver and Haider, Syed Bilal and Novak, Petr and Zschoke, Konstanze and Ribbers, Mona and Frühschütz, Lena and Asad, Muhammad and Zosseder, Kai and Rao, Moke and Hamacher, Thomas and Ulbrich, Michael},
+  title   = {OptiGeoS BHE Planning Tool},
+  version = {1.0.1},
+  year    = {2026},
+  url     = {https://github.com/SHalilovic/OptiGeoS-Tool}
+}
+```
+
 ## Contact
 
 OptiGeoS Project Team.  Contact: Smajil Halilovic (smajil.halilovic@tum.de).

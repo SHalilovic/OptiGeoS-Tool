@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the report: "Bericht" and "Kurzbericht" from one data basis (batch T2),
 in German or English and for several BHE systems of a joint run (batch T3).
 

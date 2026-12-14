@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The map of the Project location window: OpenStreetMap with one draggable pin.
 
 A small folium page (Leaflet and the OpenStreetMap tile layer, as the System

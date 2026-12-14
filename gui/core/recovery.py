@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Recovery copies of a project with unsaved changes (batch P2, decision 15).
 
 While the open project has changes its file does not hold (or has no file yet), the

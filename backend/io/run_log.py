@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """One plain-text log file per run, written for debugging.
 
 Every calculation started in the app writes a log into ``logs/`` (next to

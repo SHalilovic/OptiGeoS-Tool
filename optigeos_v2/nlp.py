@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Backend-agnostic NLP driver: one problem, two solvers.
 
 The joint (L + positions) problem is built once -- a linear objective, simple

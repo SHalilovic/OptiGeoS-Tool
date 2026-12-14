@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Where the fluid temperature limits T_min / T_max apply (batch P1, OW-01 / V-03).
 
 Three points of the fluid loop can carry the limits (the "reference"):

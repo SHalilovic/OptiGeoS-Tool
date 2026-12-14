@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Build the installation package: a zip of the program folder (batch P2, item 8; the asset
 of a GitHub release since the public release).
 

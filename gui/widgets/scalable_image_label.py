@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Label that keeps one image fitted inside a viewer window (PR #7, adapted).
 
 The image is scaled down to the label's size in device pixels (sharp on a scaled

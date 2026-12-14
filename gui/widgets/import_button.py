@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The import buttons of the demand window: a document icon and a text, styled as a link."""
 
 from PySide6.QtCore import QSize, Qt

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Several coupled BHE systems on neighbouring plots: simulation and optimization.
 
 The plants share one ground, so their fields interact; v2's multi-population

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The read-only load table of the demand window (batch T2).
 
 The demand window shows its view (resolution and period) as a table: the monthly table

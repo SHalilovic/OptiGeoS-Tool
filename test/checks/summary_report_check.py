@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of batch P1 unit U14: the new inputs and results in the Summary and in the
 report (Bericht / Kurzbericht, German and English).
 

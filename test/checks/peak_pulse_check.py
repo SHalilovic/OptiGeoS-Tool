@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the peak pulses of the monthly table (Batch 13; about 2 min).
 
     python test/checks/peak_pulse_check.py

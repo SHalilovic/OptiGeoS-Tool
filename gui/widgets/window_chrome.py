@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Menu bar, toolbar and status bar of the start page and of the project.
 
 The menu bar holds File, Calculation (project) and Help.  There is no Home or
@@ -54,7 +57,15 @@ def _about(parent):
         + "<br><br>"
         + _tr("Licence: GNU General Public License, version 3 or later (GPL-3.0-or-later).")
         + "<br>"
-        + _tr("This licence is preliminary and will be reviewed; it will most likely be updated in a future release."),
+        + _tr("This licence is preliminary and will be reviewed; it will most likely be updated in a future release.")
+        + "<br><br>"
+        + _tr("Funded by the German Federal Ministry for Economic Affairs and Energy (BMWE), joint research project OptiGeoS (grant number 03EE4053).")
+        + "<br><br>"
+        + _tr("If you use OptiGeoS in a publication, please cite Heinzel et al. (2026), arXiv:2611.30496, and the software (see %1).").replace(
+            "%1",
+            "<a href='https://github.com/SHalilovic/OptiGeoS-Tool#how-to-cite'>"
+            "github.com/SHalilovic/OptiGeoS-Tool</a>",
+        ),
     )
 
 

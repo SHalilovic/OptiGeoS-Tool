@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The facts of the report (batch T2): every number of both documents, computed once.
 
 :func:`collect` reads the project, the reported system's inputs and the run the report

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the UI foundations of batch T3 (about 10 s).
 
     python -B test/checks/ui_base_check.py [--part guard,boxes,wrap,textsize,popup,canvas]

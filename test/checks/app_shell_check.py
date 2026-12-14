@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Offscreen check of the app shell of batch T3 (about 2 min): start-up, the questions before
 something is lost, the simulation cancel texts, the live text size and the small-screen
 layouts of the start page, the project overview and the Scenarios page.

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The flow control of a BHE system: fixed-spread flow, constant or variable (the soil and flow batch).
 
 With a fixed temperature spread the tool sizes the design flow at the largest ground load:

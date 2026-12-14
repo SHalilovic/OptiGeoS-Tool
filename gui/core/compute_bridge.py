@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Thread-safe bridge between the Qt GUI and the backend ``RunManager``.
 
 The backend runs simulations/optimizations on worker threads and reports back

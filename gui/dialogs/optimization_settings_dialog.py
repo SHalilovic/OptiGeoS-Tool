@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Optimierungsparameter (configuration only).
 
 Opened from the array's 'Bearbeiten' dashboard ("Optimization parameters"), in

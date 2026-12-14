@@ -132,7 +132,7 @@ rot („Inputs to fix“) und die Karte *Calculation* gesperrt; bei Hinweisen, d
 nicht sperren, ist sie gelb („Notes to check“).
 
 Ungewöhnliche Werte (außerhalb der typischen Bereiche in
-`data/plausibility_ranges.json`, ein Entwurf zur Durchsicht durch the project partner) markieren
+`data/plausibility_ranges.json`, ein Entwurf zur Durchsicht durch Petr) markieren
 die Formulare gelb mit einem Hinweis: λ / cᵥ der Schichten, Verfüllmaterial,
 Fluid, Volumenstrom je Sonde, Sondentiefe, d_min, Abstand zur Grundstücksgrenze,
 Min. / Max. Tiefe, Lasten je Meter (nur bei fester Länge, also simulierten

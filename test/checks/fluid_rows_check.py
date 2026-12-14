@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the optimizers' fluid rows (speed-up D; about 3 min, < 600 MB).
 
     python test/checks/fluid_rows_check.py

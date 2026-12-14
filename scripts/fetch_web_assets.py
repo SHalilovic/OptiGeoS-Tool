@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Download the web libraries of the maps into ``gui/resources/web`` (batch T3).
 
 The four web maps of the app (project map, System configuration, Project location window,

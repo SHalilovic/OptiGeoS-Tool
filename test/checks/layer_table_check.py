@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the layer editing of the Subsurface window and of the shared table
 pop-up (batch P1, unit U9: V-13, B-05, ROB-12 / B-08, V-02, WF-02 / WF-02b, V-21;
 offscreen, about 40 s).

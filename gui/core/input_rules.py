@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The input rules of the GUI (batch P1): one table of what each input may hold, used by the
 forms, the project summary, the cards of a system page and the strict check at the start of
 every run set-up (``gui_adapter``).

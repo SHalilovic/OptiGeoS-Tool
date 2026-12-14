@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """The page of the report documents (batch T3): one set of page dimensions and the table fit.
 
 **Page.**  A4 portrait with the margins :data:`PAGE_MARGINS_MM` (top 18, right 16, bottom

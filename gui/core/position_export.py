@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Export of borehole positions in a chosen coordinate reference system (CRS).
 
 One row per borehole: its name, its system, its length, the local X/Y (metres east and

@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Headless check of the backend of batch T3 (offscreen; about 2-3 min for every part).
 
     python -B test/checks/backend_t3_check.py                        # every part

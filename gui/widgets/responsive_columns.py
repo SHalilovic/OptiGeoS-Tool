@@ -1,3 +1,6 @@
+# OptiGeoS BHE Planning Tool
+# Copyright (C) 2026 The OptiGeoS authors (see AUTHORS.md)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Cards of a form in 1, 2 or 3 columns by the width the form gets (batch T2).
 
 :class:`ResponsiveColumns` holds keyed cards (the framed boxes of
