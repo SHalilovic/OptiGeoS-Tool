@@ -4,6 +4,11 @@ type: software
 title: "OptiGeoS BHE Planning Tool"
 version: "1.0.1"
 license: GPL-3.0-or-later
+doi: "10.5281/zenodo.25195800"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25195800"
+    description: "Zenodo concept DOI (all versions)"
 repository-code: "https://github.com/SHalilovic/OptiGeoS-Tool"
 url: "https://github.com/SHalilovic/OptiGeoS-Tool"
 abstract: "Desktop program for planning borehole heat exchanger (BHE) fields for shallow geothermal energy: simulation, optimization of borehole lengths and positions, several BHE systems in a shared ground with groundwater flow, and reports."

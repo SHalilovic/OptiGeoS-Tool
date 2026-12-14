@@ -1,5 +1,7 @@
 # OptiGeoS BHE Planning Tool
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25195800.svg)](https://doi.org/10.5281/zenodo.25195800)
+
 OptiGeoS is a desktop program for planning borehole heat exchanger (BHE) fields for shallow
 geothermal energy.  You describe the subsurface, the borehole heat exchanger, the property and
 the borehole layout on a map, and the heating and cooling demand of the building.  OptiGeoS
@@ -120,7 +122,9 @@ If you use OptiGeoS in a publication, please cite the paper and the software:
 
 > Halilovic, S., Heinzel, O., Haider, S. B., Novak, P., Zschoke, K., Ribbers, M., Frühschütz,
 > L., Asad, M., Zosseder, K., Rao, M., Hamacher, T., & Ulbrich, M. (2026). OptiGeoS BHE
-> Planning Tool (Version 1.0.1) [Computer software]. https://github.com/SHalilovic/OptiGeoS-Tool
+> Planning Tool [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25195800
+
+The DOI stands for all versions; each version has its own DOI on Zenodo.
 
 GitHub's **Cite this repository** button (from [`CITATION.cff`](CITATION.cff)) gives these in
 other formats.
@@ -138,10 +142,11 @@ other formats.
 
 @software{halilovic2026optigeostool,
   author  = {Halilovic, Smajil and Heinzel, Oliver and Haider, Syed Bilal and Novak, Petr and Zschoke, Konstanze and Ribbers, Mona and Frühschütz, Lena and Asad, Muhammad and Zosseder, Kai and Rao, Moke and Hamacher, Thomas and Ulbrich, Michael},
-  title   = {OptiGeoS BHE Planning Tool},
-  version = {1.0.1},
-  year    = {2026},
-  url     = {https://github.com/SHalilovic/OptiGeoS-Tool}
+  title     = {OptiGeoS BHE Planning Tool},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25195800},
+  url       = {https://github.com/SHalilovic/OptiGeoS-Tool}
 }
 ```
 
